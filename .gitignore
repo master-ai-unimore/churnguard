@@ -9,4 +9,8 @@ __pycache__/
 # Modelli addestrati: sono artefatti, non codice (vedi pillola 8: Model Registry)
 modelli/
 *.pkl
+
+# Tracking MLflow: le run sono locali, non si versionano in git
+mlruns/
+mlflow.db
 /dati_churn.csv
