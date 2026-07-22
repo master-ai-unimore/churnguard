@@ -12,4 +12,7 @@ __pycache__/
 # Tracking MLflow: le run sono locali, non si versionano in git
 mlruns/
 mlflow.db
+
+# Modello esportato per la build dell'immagine (rigenerabile dal registry)
+artefatti/champion/
 /dati_churn.csv
