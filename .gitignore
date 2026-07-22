@@ -15,4 +15,8 @@ mlflow.db
 
 # Modello esportato per la build dell'immagine (rigenerabile dal registry)
 artefatti/champion/
+
+# Report di monitoraggio: artefatto rigenerabile
+report_drift.html
 /dati_churn.csv
+/dati_correnti.csv

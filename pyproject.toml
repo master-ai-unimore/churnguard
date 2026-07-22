@@ -20,6 +20,7 @@ valuta = "churnguard.valuta:main"
 promuovi = "churnguard.promuovi:main"
 gate = "churnguard.gate:main"
 servi = "churnguard.api:main"
+monitora = "churnguard.monitora:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -31,6 +32,7 @@ packages = ["src/churnguard"]
 [dependency-groups]
 dev = [
     "dvc>=3.67.1",
+    "evidently>=0.7",
     "httpx>=0.28",
     "pytest>=8",
 ]
