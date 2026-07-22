@@ -1,0 +1,11 @@
+# Ambiente virtuale
+.venv/
+
+# Artefatti di esecuzione
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Modelli addestrati: sono artefatti, non codice (vedi pillola 8: Model Registry)
+modelli/
+*.pkl
