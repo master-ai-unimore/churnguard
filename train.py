@@ -10,7 +10,6 @@ nella UI invece che negli appunti:
 """
 
 import argparse
-import pickle
 from pathlib import Path
 
 import mlflow
@@ -25,8 +24,8 @@ TEST_SIZE = 0.25
 CARTELLA_PROGETTO = Path(__file__).parent
 PERCORSO_DATI = CARTELLA_PROGETTO / "dati_churn.csv"
 PERCORSO_PUNTATORE_DVC = CARTELLA_PROGETTO / "dati_churn.csv.dvc"
-PERCORSO_MODELLO = CARTELLA_PROGETTO / "modelli" / "churn_rf.pkl"
 ESPERIMENTO = "churnguard"
+MODELLO_REGISTRATO = "churnguard"
 
 
 def versione_dati() -> str:
@@ -89,14 +88,15 @@ def main() -> None:
 
         accuratezza = accuracy_score(y_test, modello.predict(X_test))
         mlflow.log_metric("accuracy", accuratezza)
-        mlflow.sklearn.log_model(modello, name="modello", input_example=X_train.head(3))
+        info = mlflow.sklearn.log_model(
+            modello,
+            name="modello",
+            input_example=X_train.head(3),
+            registered_model_name=MODELLO_REGISTRATO,
+        )
 
         print(f"accuracy: {accuratezza:.4f}")
-
-    PERCORSO_MODELLO.parent.mkdir(exist_ok=True)
-    with open(PERCORSO_MODELLO, "wb") as f:
-        pickle.dump(modello, f)
-    print(f"modello salvato in {PERCORSO_MODELLO.relative_to(CARTELLA_PROGETTO)}")
+        print(f"registrato: '{MODELLO_REGISTRATO}' v{info.registered_model_version}")
 
 
 if __name__ == "__main__":

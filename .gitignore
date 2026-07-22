@@ -6,8 +6,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Modelli addestrati: sono artefatti, non codice (vedi pillola 8: Model Registry)
-modelli/
+# Modelli addestrati: sono artefatti e vivono nel Model Registry, non in git
 *.pkl
 
 # Tracking MLflow: le run sono locali, non si versionano in git
