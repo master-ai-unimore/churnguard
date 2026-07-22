@@ -1,0 +1,54 @@
+# CI del progetto: su ogni PR girano test e pipeline, il report metriche
+# arriva come commento nella PR e il quality gate decide rosso o verde.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Serve tutta la storia: metriche e parametri si confrontano con origin/main
+          fetch-depth: 0
+
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Installa l'ambiente
+        run: uv sync
+
+      - name: Test
+        run: uv run pytest
+
+      - name: Scarica i dati (DVC)
+        run: uv run dvc pull
+
+      - name: Esegui la pipeline
+        run: uv run dvc repro
+
+      - uses: iterative/setup-cml@v2
+        if: github.event_name == 'pull_request'
+
+      - name: Pubblica il report metriche nella PR
+        if: github.event_name == 'pull_request'
+        env:
+          REPO_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "## Report pipeline" > report.md
+          echo "### Metriche (confronto con main)" >> report.md
+          uv run dvc metrics diff origin/main --md >> report.md
+          echo "### Parametri modificati" >> report.md
+          uv run dvc params diff origin/main --md >> report.md
+          cml comment create report.md
+
+      - name: Quality gate sulle metriche
+        if: github.event_name == 'pull_request'
+        run: uv run gate origin/main

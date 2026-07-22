@@ -28,9 +28,10 @@ uv run dvc pull
 scarica `dati_churn.csv` dal remote, alla versione esatta puntata da
 `dati_churn.csv.dvc` — git versiona il **puntatore**, DVC il **contenuto**.
 
-> In questo progetto didattico il remote è una cartella dentro il repository
-> (`remote-dvc/`) che simula lo storage aziendale: in azienda al suo posto
-> trovereste S3, GCS o Azure Blob — cambia solo l'URL nella config.
+> In questo progetto didattico il remote è la cartella `remote-dvc/` **dentro il
+> repo stesso**: il dataset è piccolo e sintetico, e così fork e CI funzionano
+> senza credenziali. In azienda il remote è S3, GCS o Azure Blob — cambia solo
+> l'URL nella config — e **non** sta mai dentro git.
 
 ## Pipeline
 
@@ -71,6 +72,24 @@ uv run pytest
 
 Coprono lo schema dei dati (i dati sbagliati vengono respinti), le trasformazioni
 di preparazione e la conformità del CSV reale allo schema.
+
+## CI
+
+Su ogni pull request (`.github/workflows/ci.yml`):
+
+1. girano i **test**;
+2. gira l'intera **pipeline** (`dvc pull` + `dvc repro`);
+3. il **report metriche** — confronto con `main`, parametri modificati inclusi —
+   arriva come commento nella PR (CML);
+4. il **quality gate** boccia la PR se la recall peggiora: i numeri si discutono
+   nella PR, non a voce.
+
+Il gate si può provare in locale contro qualunque ref:
+
+```bash
+uv run gate            # confronto con origin/main
+uv run gate HEAD       # confronto con l'ultimo commit
+```
 
 ## Esperimenti
 
@@ -137,7 +156,7 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
   massimizzavano un'accuracy indistinguibile dalla baseline. Serve gestire lo
   sbilanciamento delle classi (es. `class_weight`) e scegliere la soglia in base
   ai costi di business.
-- La pipeline gira solo in locale: nessuna CI che imponga test e metriche
-  sulle pull request.
+- Il modello si consulta solo da Python: nessun servizio di predizione per gli
+  altri sistemi aziendali.
 
 Questi limiti verranno affrontati nelle prossime iterazioni.
