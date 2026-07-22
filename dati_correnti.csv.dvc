@@ -1,0 +1,5 @@
+outs:
+- md5: 03749f97a2591dd4a4aa9fd530560ecc
+  size: 111104
+  hash: md5
+  path: dati_correnti.csv

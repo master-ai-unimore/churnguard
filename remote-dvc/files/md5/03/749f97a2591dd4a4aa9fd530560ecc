@@ -1,0 +1,2001 @@
+id_cliente,eta,mesi_contratto,tipo_contratto,canone_mensile,servizio_fibra,num_reclami,ritardi_pagamento,metodo_pagamento,minuti_mensili,churn
+C100000,46,82,biennale,31.49,1,4,0,addebito SEPA,199,1
+C100001,48,1,mensile,51.69,0,0,0,carta di credito,467,0
+C100002,86,23,mensile,55.53,1,2,1,addebito SEPA,395,0
+C100003,22,21,mensile,52.02,1,0,0,carta di credito,224,0
+C100004,57,6,mensile,65.03,1,0,0,carta di credito,330,0
+C100005,53,40,annuale,17.25,1,1,0,carta di credito,237,0
+C100006,59,12,mensile,38.59,1,0,1,bollettino postale,415,0
+C100007,50,1,mensile,40.23,0,0,0,bonifico,405,0
+C100008,32,8,mensile,54.88,0,0,0,carta di credito,425,0
+C100009,48,33,mensile,50.26,1,0,0,bollettino postale,434,0
+C100010,38,3,biennale,28.29,0,0,0,carta di credito,220,0
+C100011,24,61,mensile,48.08,1,0,1,addebito SEPA,404,0
+C100012,55,137,mensile,61.73,0,1,0,bollettino postale,477,0
+C100013,47,10,mensile,52.87,0,0,0,addebito SEPA,261,0
+C100014,46,47,mensile,29.35,1,0,0,addebito SEPA,191,0
+C100015,21,15,biennale,19.67,1,0,0,carta di credito,292,0
+C100016,42,6,mensile,51.58,1,0,0,bonifico,98,0
+C100017,33,52,mensile,59.22,1,0,0,carta di credito,217,0
+C100018,23,1,mensile,49.57,0,0,1,carta di credito,395,0
+C100019,29,30,mensile,59.86,0,0,0,bollettino postale,108,0
+C100020,32,81,mensile,42.89,0,0,0,addebito SEPA,509,0
+C100021,29,56,biennale,11.79,1,2,0,bollettino postale,340,0
+C100022,58,7,annuale,26.66,1,1,0,bollettino postale,378,0
+C100023,53,82,biennale,30.91,0,1,0,addebito SEPA,232,0
+C100024,62,69,mensile,48.76,0,0,0,bonifico,281,0
+C100025,32,59,mensile,57.89,1,0,1,addebito SEPA,485,0
+C100026,52,3,mensile,36.76,0,0,0,addebito SEPA,275,0
+C100027,65,18,mensile,42.47,1,0,0,carta di credito,458,0
+C100028,44,100,annuale,24.43,1,0,0,bollettino postale,278,0
+C100029,54,6,mensile,50.59,1,0,0,bonifico,,0
+C100030,66,74,mensile,44.95,1,0,0,bonifico,447,0
+C100031,41,1,biennale,25.67,1,0,0,bonifico,558,0
+C100032,55,19,biennale,26.44,1,0,0,carta di credito,274,0
+C100033,31,2,biennale,15.27,1,1,0,carta di credito,269,1
+C100034,59,66,mensile,50.89,1,0,0,carta di credito,430,0
+C100035,41,35,biennale,20.15,0,0,0,addebito SEPA,456,0
+C100036,61,129,mensile,51.85,1,1,0,carta di credito,429,0
+C100037,58,46,mensile,64.04,1,0,0,addebito SEPA,302,0
+C100038,82,1,mensile,53.45,1,1,0,bonifico,513,0
+C100039,52,30,mensile,45.48,1,0,0,addebito SEPA,661,0
+C100040,43,12,mensile,39.58,0,0,1,addebito SEPA,424,0
+C100041,53,59,annuale,27.54,1,1,0,carta di credito,470,0
+C100042,18,13,annuale,26.73,1,0,0,bonifico,435,0
+C100043,49,44,mensile,38.81,1,0,0,addebito SEPA,470,0
+C100044,39,5,mensile,55.68,0,1,0,bollettino postale,75,0
+C100045,49,39,mensile,47.87,0,1,0,carta di credito,244,0
+C100046,50,86,mensile,43.1,0,0,0,addebito SEPA,323,0
+C100047,46,32,biennale,20.09,1,3,1,addebito SEPA,124,0
+C100048,34,28,annuale,38.77,0,0,0,carta di credito,213,0
+C100049,42,25,biennale,26.44,0,3,0,bonifico,147,1
+C100050,46,8,mensile,52.54,0,0,0,bollettino postale,179,0
+C100051,21,47,mensile,52.29,1,0,0,carta di credito,212,0
+C100052,88,3,annuale,34.77,0,0,0,addebito SEPA,135,0
+C100053,56,104,mensile,50.16,1,0,0,bollettino postale,210,0
+C100054,62,45,annuale,28.77,1,0,1,addebito SEPA,272,0
+C100055,54,42,annuale,24.33,0,0,0,bonifico,397,0
+C100056,44,20,mensile,59.51,1,0,0,bonifico,324,0
+C100057,42,55,mensile,50.68,1,1,0,bonifico,372,0
+C100058,38,8,annuale,20.96,0,2,0,addebito SEPA,416,1
+C100059,37,7,mensile,50.73,0,1,0,bollettino postale,105,0
+C100060,46,16,annuale,28.26,0,0,1,bollettino postale,436,0
+C100061,48,51,annuale,34.45,1,0,1,bonifico,453,0
+C100062,43,83,biennale,30.44,1,0,0,carta di credito,291,0
+C100063,39,13,mensile,54.1,1,0,0,bonifico,231,0
+C100064,67,20,biennale,15.51,0,1,0,bonifico,398,0
+C100065,34,6,mensile,43.98,1,0,0,bonifico,415,0
+C100066,53,83,annuale,19.48,1,1,0,bollettino postale,393,0
+C100067,45,14,mensile,57.16,1,0,1,bollettino postale,315,1
+C100068,43,20,mensile,49.41,1,0,0,carta di credito,284,0
+C100069,52,9,mensile,57.89,1,0,0,bonifico,183,0
+C100070,55,7,mensile,41.74,1,0,0,bollettino postale,375,0
+C100071,69,20,annuale,25.1,0,0,0,bollettino postale,472,0
+C100072,34,5,mensile,48.87,1,0,0,bollettino postale,314,0
+C100073,38,12,mensile,56.26,1,0,0,bonifico,183,0
+C100074,47,38,annuale,25.84,1,0,0,bollettino postale,343,0
+C100075,61,2,annuale,30.89,0,0,0,addebito SEPA,385,0
+C100076,40,8,mensile,58.62,1,2,0,addebito SEPA,360,0
+C100077,40,1,mensile,59.74,1,0,0,bollettino postale,749,0
+C100078,47,30,mensile,68.49,0,0,0,bonifico,390,0
+C100079,68,45,biennale,32.57,0,0,0,addebito SEPA,346,0
+C100080,35,19,mensile,47.51,1,0,0,bollettino postale,251,0
+C100081,29,5,mensile,42.99,0,1,0,bollettino postale,325,1
+C100082,60,3,annuale,42.21,0,1,0,bonifico,141,0
+C100083,58,2,mensile,50.88,1,0,0,bonifico,342,0
+C100084,55,85,annuale,17.6,1,0,0,addebito SEPA,449,0
+C100085,67,64,mensile,56.86,1,5,0,bonifico,63,1
+C100086,37,22,mensile,39.64,1,0,3,addebito SEPA,0,1
+C100087,31,2,biennale,14.88,0,0,0,bollettino postale,196,0
+C100088,25,92,mensile,62.89,0,0,0,bollettino postale,137,0
+C100089,46,12,biennale,39.55,1,0,0,carta di credito,341,0
+C100090,41,3,mensile,38.86,1,0,0,bonifico,93,0
+C100091,42,12,mensile,57.78,0,0,0,addebito SEPA,135,0
+C100092,61,7,mensile,63.11,0,0,0,bollettino postale,592,0
+C100093,33,1,mensile,51.14,1,0,0,addebito SEPA,165,0
+C100094,52,37,mensile,61.17,1,0,0,bollettino postale,396,0
+C100095,52,135,mensile,43.51,1,0,0,bollettino postale,573,0
+C100096,65,94,biennale,18.79,1,0,1,bonifico,,0
+C100097,62,28,biennale,18.44,1,1,0,carta di credito,322,0
+C100098,59,17,mensile,55.62,1,0,0,bollettino postale,305,1
+C100099,23,36,biennale,9.9,1,1,0,bonifico,217,0
+C100100,28,32,biennale,25.61,1,0,0,addebito SEPA,292,0
+C100101,51,66,mensile,46.51,1,1,0,addebito SEPA,447,0
+C100102,18,3,mensile,54.37,1,0,2,carta di credito,385,0
+C100103,18,31,mensile,49.12,1,0,0,addebito SEPA,509,0
+C100104,47,47,mensile,44.35,1,0,0,bollettino postale,449,0
+C100105,32,55,mensile,48.95,1,0,1,addebito SEPA,542,0
+C100106,56,12,mensile,55.88,1,0,0,bonifico,465,0
+C100107,54,43,mensile,58.9,1,1,0,addebito SEPA,218,0
+C100108,39,1,mensile,68.31,1,0,0,bollettino postale,167,0
+C100109,,37,mensile,52.24,1,1,0,bonifico,341,0
+C100110,32,7,mensile,55.51,1,0,0,bollettino postale,350,0
+C100111,64,24,biennale,36.95,1,0,0,bonifico,273,0
+C100112,54,38,mensile,40.24,0,0,0,bollettino postale,118,0
+C100113,29,62,mensile,56.09,0,0,0,carta di credito,,0
+C100114,35,6,mensile,62.99,1,0,1,addebito SEPA,173,0
+C100115,64,2,mensile,54.59,1,0,0,bollettino postale,419,0
+C100116,52,73,annuale,29.09,1,1,1,bonifico,202,0
+C100117,49,45,biennale,24.7,1,2,0,addebito SEPA,647,0
+C100118,41,49,mensile,52.27,1,0,0,bonifico,416,0
+C100119,53,2,mensile,64.7,1,0,0,carta di credito,241,0
+C100120,55,7,mensile,46.53,1,0,0,bollettino postale,304,0
+C100121,78,28,annuale,25.88,1,2,0,bollettino postale,273,0
+C100122,55,21,mensile,44.13,1,0,0,bollettino postale,664,0
+C100123,46,21,annuale,25.63,0,0,0,carta di credito,531,0
+C100124,51,17,annuale,25.52,0,0,0,carta di credito,464,1
+C100125,56,49,mensile,57.83,1,0,1,bollettino postale,195,0
+C100126,45,31,annuale,38.07,1,1,0,bollettino postale,250,0
+C100127,60,4,mensile,43.92,1,0,0,addebito SEPA,249,0
+C100128,42,15,mensile,41.54,1,0,0,addebito SEPA,257,0
+C100129,35,33,mensile,31.07,1,0,1,bonifico,447,0
+C100130,52,28,mensile,39.96,1,1,0,carta di credito,388,0
+C100131,,25,annuale,20.72,1,0,0,addebito SEPA,488,0
+C100132,50,7,mensile,59.84,1,1,1,carta di credito,315,0
+C100133,23,58,annuale,34.05,1,0,0,carta di credito,401,0
+C100134,41,29,mensile,42.8,1,0,1,bollettino postale,341,1
+C100135,57,7,annuale,27.67,1,1,0,carta di credito,335,0
+C100136,50,7,mensile,59.8,1,1,0,bonifico,393,1
+C100137,48,8,annuale,38.56,1,1,0,bonifico,280,0
+C100138,36,1,mensile,61.06,0,0,0,carta di credito,268,1
+C100139,47,32,mensile,50.1,1,0,1,carta di credito,71,0
+C100140,18,7,mensile,37.78,1,1,0,carta di credito,444,0
+C100141,53,23,mensile,58.82,0,1,0,carta di credito,373,0
+C100142,45,9,annuale,20.98,1,1,0,bonifico,497,1
+C100143,,4,mensile,48.38,1,0,0,bonifico,394,0
+C100144,33,28,mensile,54.57,1,0,0,addebito SEPA,170,0
+C100145,18,41,mensile,45.43,1,0,0,bonifico,453,0
+C100146,67,31,biennale,23.58,1,1,0,bollettino postale,235,0
+C100147,66,7,mensile,65.1,0,0,1,carta di credito,145,1
+C100148,27,24,biennale,25.64,1,0,0,bollettino postale,487,0
+C100149,21,16,biennale,22.8,1,2,0,addebito SEPA,484,0
+C100150,36,57,mensile,38.73,1,1,0,bollettino postale,221,0
+C100151,36,3,mensile,39.44,1,0,0,carta di credito,419,0
+C100152,39,18,mensile,43.67,1,1,0,bollettino postale,271,0
+C100153,33,45,mensile,62.81,0,0,0,addebito SEPA,586,0
+C100154,18,6,mensile,53.31,0,0,2,bollettino postale,118,0
+C100155,49,10,mensile,59.14,1,1,0,carta di credito,161,1
+C100156,20,18,annuale,39.16,1,1,0,bollettino postale,182,0
+C100157,58,160,mensile,29.74,0,1,0,carta di credito,504,0
+C100158,51,1,mensile,39.17,1,1,1,bollettino postale,268,0
+C100159,35,39,mensile,41.33,1,0,0,bonifico,280,0
+C100160,38,26,mensile,48.6,1,0,0,bonifico,232,1
+C100161,27,1,annuale,33.83,1,0,0,carta di credito,289,0
+C100162,45,33,biennale,27.6,1,0,0,bonifico,280,0
+C100163,51,51,mensile,53.22,1,0,1,bonifico,191,0
+C100164,46,1,biennale,23.58,1,0,0,carta di credito,220,0
+C100165,65,51,mensile,65.69,1,0,1,bonifico,315,0
+C100166,46,1,mensile,69.76,1,0,0,bollettino postale,577,0
+C100167,44,4,mensile,53.94,0,0,0,bonifico,465,0
+C100168,,20,annuale,32.86,0,0,0,addebito SEPA,502,0
+C100169,48,14,annuale,29.55,1,0,0,bonifico,208,0
+C100170,66,46,mensile,40.15,1,0,0,bonifico,346,0
+C100171,73,44,mensile,49.54,1,0,0,bonifico,339,0
+C100172,66,136,mensile,52.55,1,0,1,carta di credito,468,0
+C100173,74,5,annuale,31.25,0,0,0,bonifico,259,0
+C100174,52,26,mensile,64.29,0,0,0,carta di credito,352,0
+C100175,54,104,mensile,40.68,0,1,0,bollettino postale,190,0
+C100176,41,49,annuale,34.57,1,0,0,bonifico,511,0
+C100177,54,96,biennale,13.22,0,0,1,bollettino postale,313,0
+C100178,43,2,biennale,27.47,0,0,0,carta di credito,263,0
+C100179,66,13,mensile,57.08,0,0,0,carta di credito,117,0
+C100180,51,12,mensile,53.52,1,0,0,addebito SEPA,530,0
+C100181,29,1,biennale,22.77,1,0,0,carta di credito,193,1
+C100182,60,26,annuale,29.59,0,0,0,bonifico,250,0
+C100183,51,134,mensile,51.45,0,1,0,bonifico,361,0
+C100184,54,12,mensile,53.74,1,0,0,bollettino postale,347,0
+C100185,40,19,mensile,60.99,1,0,0,carta di credito,270,0
+C100186,56,8,biennale,14.18,0,0,0,bonifico,393,0
+C100187,23,3,annuale,24.75,1,0,0,addebito SEPA,492,0
+C100188,25,1,mensile,45.47,1,0,0,bonifico,406,0
+C100189,36,1,mensile,57.61,0,0,0,carta di credito,384,1
+C100190,38,38,biennale,19.23,0,0,0,carta di credito,241,0
+C100191,41,2,mensile,51.14,0,0,1,bonifico,436,0
+C100192,66,82,mensile,57.03,1,0,0,bonifico,630,0
+C100193,73,15,annuale,28.55,1,0,0,bonifico,450,0
+C100194,66,92,annuale,28.68,1,0,0,carta di credito,409,0
+C100195,80,11,mensile,53.22,1,1,0,bonifico,259,0
+C100196,35,19,annuale,29.64,1,0,0,addebito SEPA,240,0
+C100197,52,32,annuale,22.75,0,0,0,carta di credito,266,0
+C100198,36,38,biennale,34.15,1,0,0,addebito SEPA,334,0
+C100199,36,2,mensile,43.24,0,0,0,bonifico,116,0
+C100200,40,4,annuale,27.67,1,0,0,bonifico,81,0
+C100201,27,27,mensile,53.24,1,1,0,carta di credito,320,0
+C100202,53,24,mensile,53.54,1,1,0,bonifico,417,0
+C100203,19,211,biennale,19.01,1,0,0,bonifico,,0
+C100204,44,15,mensile,49.83,0,0,0,addebito SEPA,130,0
+C100205,18,45,biennale,15.61,0,0,1,addebito SEPA,415,0
+C100206,,1,mensile,52.58,1,0,0,bonifico,445,0
+C100207,64,20,mensile,47.71,1,0,0,carta di credito,213,0
+C100208,73,61,mensile,47.57,1,0,1,carta di credito,471,0
+C100209,37,11,mensile,46.26,1,0,0,bollettino postale,580,0
+C100210,51,62,mensile,57.12,1,0,0,bonifico,385,0
+C100211,30,16,mensile,41.52,0,0,0,addebito SEPA,499,0
+C100212,51,27,mensile,43.55,1,1,0,bollettino postale,182,0
+C100213,44,41,biennale,9.9,1,0,0,bonifico,339,0
+C100214,44,11,mensile,54.27,1,0,0,bollettino postale,477,0
+C100215,,96,annuale,32.61,1,0,0,addebito SEPA,295,0
+C100216,36,9,annuale,25.93,1,1,0,addebito SEPA,181,0
+C100217,33,32,annuale,14.09,1,2,0,bonifico,389,0
+C100218,44,16,mensile,73.82,1,1,0,bollettino postale,324,0
+C100219,33,39,mensile,48.35,1,0,0,bonifico,104,0
+C100220,49,8,mensile,40.33,1,0,0,bollettino postale,203,0
+C100221,45,1,mensile,52.88,0,0,0,bollettino postale,434,0
+C100222,34,5,mensile,47.2,1,0,0,bollettino postale,338,0
+C100223,18,10,annuale,25.2,0,1,2,addebito SEPA,375,1
+C100224,67,1,mensile,38.43,0,0,0,bollettino postale,275,1
+C100225,46,22,mensile,47.62,1,0,0,bollettino postale,292,1
+C100226,35,1,mensile,51.87,1,0,1,bollettino postale,307,1
+C100227,60,52,annuale,32.24,0,0,0,bonifico,502,0
+C100228,52,9,mensile,68.92,0,0,1,carta di credito,310,0
+C100229,56,65,mensile,44.96,0,0,0,bollettino postale,378,0
+C100230,44,4,mensile,45.2,1,0,0,bollettino postale,387,0
+C100231,32,13,mensile,59.33,1,0,0,bonifico,251,0
+C100232,45,16,mensile,57.22,1,0,1,carta di credito,439,0
+C100233,25,4,mensile,49.86,1,1,0,carta di credito,155,0
+C100234,51,52,mensile,42.08,0,1,0,carta di credito,313,0
+C100235,52,16,mensile,58.01,1,0,0,bollettino postale,430,1
+C100236,56,7,mensile,54.94,1,0,1,carta di credito,385,0
+C100237,,20,mensile,55.85,0,0,0,carta di credito,368,0
+C100238,53,1,mensile,42.76,1,2,0,bonifico,238,1
+C100239,83,27,mensile,46.88,1,0,1,addebito SEPA,357,0
+C100240,41,76,mensile,54.19,1,0,0,bonifico,402,0
+C100241,25,33,biennale,36.93,1,0,0,bonifico,334,0
+C100242,52,14,mensile,53.74,0,0,0,bollettino postale,310,0
+C100243,81,1,biennale,25.12,1,0,0,carta di credito,300,0
+C100244,67,45,biennale,28.03,1,0,0,bonifico,304,0
+C100245,57,30,mensile,60.91,0,0,0,bonifico,356,0
+C100246,18,33,mensile,60.51,1,2,0,carta di credito,170,1
+C100247,42,41,annuale,27.9,1,1,1,addebito SEPA,308,0
+C100248,31,17,mensile,62.41,1,1,0,addebito SEPA,386,0
+C100249,23,38,mensile,67.52,1,0,0,carta di credito,394,1
+C100250,18,18,biennale,12.5,0,0,0,bonifico,305,0
+C100251,35,2,mensile,57.15,1,0,0,addebito SEPA,421,0
+C100252,47,46,mensile,47.14,0,0,0,addebito SEPA,312,0
+C100253,64,5,annuale,31.15,1,1,1,carta di credito,755,0
+C100254,24,6,mensile,61.52,1,2,0,bollettino postale,368,0
+C100255,37,254,annuale,28.73,0,0,0,bollettino postale,503,0
+C100256,28,13,biennale,9.9,1,1,0,addebito SEPA,251,0
+C100257,37,17,biennale,24.35,1,1,0,carta di credito,246,0
+C100258,71,21,mensile,52.9,1,0,0,bonifico,62,0
+C100259,63,22,annuale,21.59,0,0,0,carta di credito,435,0
+C100260,31,13,mensile,58.03,1,1,1,carta di credito,324,0
+C100261,38,91,mensile,48.66,1,1,0,bollettino postale,208,0
+C100262,42,45,mensile,54.02,0,1,0,addebito SEPA,277,0
+C100263,28,27,mensile,54.95,1,0,0,addebito SEPA,381,0
+C100264,60,49,annuale,19.19,1,0,0,bonifico,490,1
+C100265,61,40,annuale,28.13,0,0,0,bonifico,238,0
+C100266,53,87,mensile,58.49,1,0,1,bonifico,365,0
+C100267,45,75,mensile,58.56,0,0,0,bonifico,334,0
+C100268,32,20,mensile,53.52,1,1,1,carta di credito,258,0
+C100269,66,21,mensile,64.56,1,0,0,bollettino postale,,0
+C100270,,17,mensile,64.53,0,0,0,bonifico,414,0
+C100271,34,13,mensile,39.52,0,0,0,bonifico,435,0
+C100272,23,46,annuale,28.18,1,0,0,carta di credito,275,0
+C100273,53,101,mensile,63.64,1,1,0,bonifico,193,0
+C100274,39,17,annuale,27.02,0,1,0,carta di credito,95,0
+C100275,49,8,biennale,14.3,1,0,0,addebito SEPA,423,0
+C100276,56,25,mensile,45.9,1,0,0,addebito SEPA,353,0
+C100277,,98,annuale,29.12,1,0,1,bonifico,375,0
+C100278,35,11,mensile,58.81,1,0,0,bonifico,383,0
+C100279,52,33,annuale,31.35,0,0,1,bollettino postale,158,0
+C100280,30,1,mensile,41.95,0,0,0,bonifico,335,0
+C100281,18,10,annuale,23.75,1,0,0,carta di credito,362,0
+C100282,50,28,annuale,18.7,0,0,0,bollettino postale,243,0
+C100283,39,3,mensile,31.18,1,1,1,bollettino postale,145,0
+C100284,69,8,mensile,55.53,1,0,0,addebito SEPA,351,0
+C100285,42,52,mensile,59.18,1,0,0,carta di credito,79,0
+C100286,47,19,mensile,36.09,1,0,0,carta di credito,320,0
+C100287,34,88,annuale,26.93,1,1,0,bonifico,308,0
+C100288,45,3,mensile,38.77,0,1,0,addebito SEPA,277,0
+C100289,43,1,mensile,47.13,1,0,0,addebito SEPA,389,0
+C100290,62,112,mensile,60.19,0,0,0,addebito SEPA,,0
+C100291,77,7,annuale,26.24,1,0,0,bollettino postale,440,0
+C100292,43,1,mensile,69.48,1,0,0,addebito SEPA,196,0
+C100293,50,35,mensile,45.55,1,0,0,addebito SEPA,320,0
+C100294,56,51,mensile,51.45,0,0,0,bonifico,389,0
+C100295,59,1,annuale,38.41,1,1,0,carta di credito,369,0
+C100296,56,59,mensile,38.48,1,0,0,carta di credito,274,0
+C100297,47,42,biennale,24.0,1,2,0,addebito SEPA,353,0
+C100298,68,28,mensile,48.92,1,0,1,bonifico,240,0
+C100299,50,46,biennale,25.38,1,1,1,carta di credito,339,0
+C100300,36,47,annuale,22.38,1,2,0,carta di credito,276,1
+C100301,47,70,mensile,54.45,0,1,0,carta di credito,407,0
+C100302,72,22,biennale,16.83,1,2,0,bonifico,345,0
+C100303,50,13,mensile,48.12,1,0,0,addebito SEPA,423,0
+C100304,49,62,annuale,23.36,1,0,1,carta di credito,323,0
+C100305,40,13,mensile,58.99,1,3,1,bonifico,273,0
+C100306,70,1,mensile,46.25,1,0,0,bonifico,259,0
+C100307,60,21,mensile,49.62,1,0,0,carta di credito,297,0
+C100308,27,1,annuale,24.78,0,0,0,bollettino postale,229,0
+C100309,58,1,mensile,55.71,1,2,0,bonifico,390,0
+C100310,18,17,annuale,33.56,0,0,0,carta di credito,249,0
+C100311,80,21,mensile,49.23,0,1,2,carta di credito,263,1
+C100312,34,37,biennale,42.89,1,0,0,addebito SEPA,220,0
+C100313,56,15,mensile,59.9,0,0,0,carta di credito,477,0
+C100314,46,27,mensile,47.23,1,0,0,bollettino postale,412,0
+C100315,44,4,mensile,52.3,0,0,0,carta di credito,415,0
+C100316,66,14,annuale,45.45,0,0,0,carta di credito,478,0
+C100317,50,175,annuale,15.54,1,0,0,addebito SEPA,424,0
+C100318,45,11,mensile,41.76,1,1,0,bollettino postale,367,0
+C100319,35,61,mensile,59.51,1,0,0,addebito SEPA,323,0
+C100320,57,6,biennale,36.01,0,0,0,addebito SEPA,405,0
+C100321,38,24,mensile,58.23,0,3,0,addebito SEPA,307,0
+C100322,51,23,mensile,36.59,1,0,0,addebito SEPA,458,0
+C100323,53,27,mensile,49.61,1,0,0,bollettino postale,81,0
+C100324,56,21,mensile,42.49,1,2,0,bonifico,524,1
+C100325,44,20,mensile,62.78,0,4,0,addebito SEPA,548,1
+C100326,47,30,biennale,35.62,1,0,0,addebito SEPA,0,0
+C100327,39,25,mensile,38.99,1,1,1,carta di credito,154,0
+C100328,44,5,mensile,60.77,1,0,1,addebito SEPA,519,0
+C100329,25,32,annuale,17.43,0,0,0,carta di credito,418,0
+C100330,43,25,mensile,52.15,1,0,0,bonifico,373,0
+C100331,45,13,annuale,23.1,1,1,0,bonifico,336,0
+C100332,,15,mensile,74.24,1,0,0,addebito SEPA,334,0
+C100333,53,56,annuale,18.96,0,0,0,bollettino postale,196,0
+C100334,37,13,biennale,21.89,1,0,0,carta di credito,377,1
+C100335,,8,mensile,46.76,1,2,0,addebito SEPA,441,0
+C100336,54,41,mensile,64.77,1,0,0,bonifico,318,1
+C100337,19,14,annuale,34.96,0,1,1,bollettino postale,245,0
+C100338,39,5,mensile,46.57,0,0,0,bollettino postale,482,0
+C100339,70,24,mensile,53.19,1,0,0,bonifico,106,0
+C100340,32,37,mensile,61.15,0,0,0,addebito SEPA,559,0
+C100341,57,100,annuale,37.57,0,1,0,carta di credito,,0
+C100342,52,71,mensile,66.35,1,0,2,carta di credito,383,0
+C100343,43,28,mensile,51.56,0,0,0,addebito SEPA,150,0
+C100344,71,115,mensile,39.1,0,3,1,addebito SEPA,220,0
+C100345,51,3,mensile,53.26,0,1,0,carta di credito,540,1
+C100346,30,57,annuale,28.89,1,0,0,bollettino postale,370,0
+C100347,31,4,mensile,45.27,1,1,0,carta di credito,323,0
+C100348,52,43,mensile,54.73,1,0,1,bonifico,725,0
+C100349,49,47,mensile,52.55,1,1,0,bonifico,328,0
+C100350,66,26,mensile,71.45,1,1,0,bonifico,168,0
+C100351,43,3,mensile,36.42,0,0,0,addebito SEPA,210,0
+C100352,35,88,biennale,24.75,0,0,0,bonifico,229,0
+C100353,55,93,mensile,58.2,0,0,0,bonifico,325,0
+C100354,38,4,biennale,25.81,0,0,0,bonifico,285,1
+C100355,46,131,mensile,56.29,0,1,0,addebito SEPA,176,0
+C100356,44,6,mensile,67.61,1,0,1,bonifico,329,0
+C100357,42,16,mensile,51.96,1,0,1,carta di credito,493,0
+C100358,40,1,annuale,34.32,0,1,0,bonifico,671,0
+C100359,45,55,mensile,66.1,0,1,0,carta di credito,350,0
+C100360,59,60,annuale,24.1,1,0,0,addebito SEPA,311,0
+C100361,23,6,mensile,50.66,1,0,0,bollettino postale,507,0
+C100362,42,37,annuale,21.2,1,0,0,bollettino postale,184,0
+C100363,56,2,annuale,30.22,0,0,1,addebito SEPA,59,0
+C100364,65,33,mensile,41.7,0,0,0,carta di credito,138,0
+C100365,31,5,mensile,61.14,1,0,0,bollettino postale,445,0
+C100366,36,100,mensile,51.23,0,1,0,bollettino postale,59,0
+C100367,31,80,mensile,47.75,1,0,0,bollettino postale,206,0
+C100368,80,64,mensile,64.05,1,1,1,bonifico,316,1
+C100369,54,65,mensile,68.64,0,0,0,addebito SEPA,55,0
+C100370,63,32,annuale,31.48,0,0,0,bonifico,306,0
+C100371,47,80,annuale,29.53,1,0,0,bollettino postale,501,0
+C100372,54,17,biennale,25.48,1,0,0,addebito SEPA,617,0
+C100373,24,1,mensile,44.54,1,0,0,bollettino postale,428,0
+C100374,36,3,biennale,18.53,1,2,0,bonifico,506,0
+C100375,76,46,mensile,50.69,1,2,0,addebito SEPA,486,1
+C100376,18,15,annuale,35.35,1,2,0,bollettino postale,399,0
+C100377,63,3,mensile,56.24,1,1,0,bonifico,403,0
+C100378,24,11,mensile,49.71,1,0,0,carta di credito,412,0
+C100379,42,11,mensile,55.83,1,1,0,bollettino postale,229,0
+C100380,60,10,mensile,57.21,1,1,0,bonifico,481,0
+C100381,18,68,mensile,55.97,0,0,0,addebito SEPA,454,0
+C100382,57,20,mensile,50.63,0,0,0,addebito SEPA,377,0
+C100383,74,23,annuale,28.39,1,0,0,bollettino postale,272,0
+C100384,25,2,mensile,55.3,1,0,0,bonifico,,0
+C100385,38,8,biennale,9.9,1,0,3,bollettino postale,127,1
+C100386,42,27,mensile,43.76,1,2,0,addebito SEPA,369,0
+C100387,57,41,mensile,68.05,0,0,0,bollettino postale,624,0
+C100388,39,23,mensile,46.63,0,0,0,bonifico,409,0
+C100389,,35,annuale,29.2,1,0,0,carta di credito,212,0
+C100390,47,10,mensile,58.23,1,1,0,bonifico,337,0
+C100391,67,20,biennale,31.18,1,0,0,bollettino postale,0,0
+C100392,57,67,mensile,50.96,1,0,0,addebito SEPA,121,0
+C100393,23,7,mensile,49.72,1,0,0,carta di credito,447,0
+C100394,34,36,mensile,49.76,1,1,0,addebito SEPA,365,0
+C100395,37,87,annuale,23.51,1,1,0,addebito SEPA,338,0
+C100396,57,30,biennale,9.9,1,0,0,addebito SEPA,442,0
+C100397,36,26,mensile,53.36,1,1,0,bollettino postale,309,0
+C100398,39,2,annuale,38.66,1,0,0,addebito SEPA,169,0
+C100399,29,83,biennale,16.77,0,0,0,bollettino postale,297,0
+C100400,66,18,mensile,49.71,0,0,0,bonifico,266,0
+C100401,30,2,annuale,37.0,1,0,0,bollettino postale,83,0
+C100402,27,3,mensile,61.11,1,0,0,bonifico,0,0
+C100403,34,6,biennale,25.97,1,2,0,bollettino postale,87,1
+C100404,38,8,mensile,41.64,1,0,0,carta di credito,282,0
+C100405,39,4,mensile,52.73,1,0,0,carta di credito,456,1
+C100406,44,5,annuale,21.48,1,2,0,bollettino postale,436,0
+C100407,52,25,annuale,35.26,1,0,0,bollettino postale,179,0
+C100408,63,45,biennale,16.55,1,0,0,addebito SEPA,307,0
+C100409,46,15,mensile,51.27,1,0,0,carta di credito,606,0
+C100410,27,10,mensile,60.56,1,1,0,carta di credito,131,0
+C100411,36,1,mensile,67.68,1,1,0,bollettino postale,427,1
+C100412,27,3,mensile,52.46,0,0,1,carta di credito,392,1
+C100413,40,28,mensile,66.62,1,0,0,bollettino postale,332,0
+C100414,35,72,mensile,60.78,1,1,0,bonifico,175,0
+C100415,30,40,mensile,53.23,0,3,0,addebito SEPA,252,0
+C100416,38,25,mensile,47.51,1,0,0,carta di credito,424,0
+C100417,61,36,annuale,22.33,0,0,0,carta di credito,284,0
+C100418,62,62,biennale,24.24,1,0,0,bonifico,328,0
+C100419,49,46,mensile,59.48,1,1,0,addebito SEPA,296,0
+C100420,74,39,mensile,52.65,0,1,0,carta di credito,145,0
+C100421,43,11,mensile,44.94,0,0,0,bonifico,277,0
+C100422,25,34,mensile,65.85,0,0,0,bollettino postale,419,0
+C100423,40,9,mensile,55.91,1,2,0,bonifico,319,0
+C100424,27,60,mensile,52.98,1,0,0,bollettino postale,265,0
+C100425,51,40,annuale,27.59,0,0,0,addebito SEPA,677,0
+C100426,37,29,biennale,39.91,1,1,0,addebito SEPA,501,0
+C100427,55,10,mensile,53.02,0,1,0,bollettino postale,427,0
+C100428,25,3,annuale,12.79,1,2,0,bonifico,508,0
+C100429,47,1,annuale,30.07,0,1,1,addebito SEPA,213,0
+C100430,55,181,mensile,45.66,1,1,0,bonifico,450,0
+C100431,34,6,mensile,55.13,1,0,0,bonifico,314,0
+C100432,43,40,annuale,35.77,1,1,0,bollettino postale,177,0
+C100433,50,2,annuale,14.15,0,0,0,bonifico,371,0
+C100434,51,11,mensile,46.8,1,0,0,addebito SEPA,235,0
+C100435,18,16,biennale,39.45,1,0,0,bonifico,182,0
+C100436,20,10,annuale,15.56,0,0,0,bonifico,138,0
+C100437,18,83,annuale,14.08,1,0,0,bonifico,409,0
+C100438,43,26,mensile,67.46,1,0,0,bollettino postale,425,0
+C100439,68,16,mensile,62.28,0,0,0,bonifico,565,0
+C100440,44,28,mensile,42.92,0,1,0,addebito SEPA,182,0
+C100441,36,12,annuale,20.81,0,0,1,bollettino postale,42,0
+C100442,65,21,mensile,55.66,1,0,0,carta di credito,219,0
+C100443,58,36,biennale,21.46,0,0,0,addebito SEPA,528,0
+C100444,32,24,annuale,33.6,1,0,0,bollettino postale,511,0
+C100445,44,15,mensile,47.19,0,0,0,carta di credito,231,0
+C100446,43,6,annuale,17.23,1,0,0,carta di credito,107,0
+C100447,88,1,annuale,21.86,1,0,0,carta di credito,310,0
+C100448,43,9,mensile,51.85,0,0,0,bonifico,166,0
+C100449,34,62,mensile,49.6,1,1,0,carta di credito,204,0
+C100450,49,15,mensile,42.46,1,0,0,carta di credito,285,0
+C100451,22,20,mensile,45.61,0,0,0,bonifico,440,0
+C100452,54,15,mensile,58.9,1,1,0,bonifico,142,0
+C100453,21,21,annuale,17.31,1,0,0,bonifico,414,0
+C100454,67,6,mensile,55.54,1,0,0,bollettino postale,271,0
+C100455,50,5,annuale,27.95,1,0,0,bonifico,52,0
+C100456,36,62,mensile,48.43,0,0,0,addebito SEPA,335,0
+C100457,26,12,mensile,55.44,1,0,0,carta di credito,400,0
+C100458,43,71,mensile,65.1,1,0,0,bollettino postale,574,0
+C100459,63,54,annuale,31.12,0,1,0,bonifico,422,1
+C100460,30,13,mensile,55.73,1,0,0,bonifico,424,0
+C100461,24,1,mensile,52.2,1,0,0,bonifico,335,0
+C100462,36,33,mensile,43.6,1,0,0,addebito SEPA,401,0
+C100463,34,121,annuale,38.98,0,0,1,addebito SEPA,,0
+C100464,32,2,mensile,48.06,1,0,0,addebito SEPA,352,0
+C100465,56,6,mensile,59.6,0,1,0,bollettino postale,480,1
+C100466,38,1,mensile,56.76,0,0,0,bollettino postale,515,0
+C100467,37,47,mensile,45.85,0,0,0,bonifico,358,0
+C100468,54,12,mensile,53.82,1,0,0,addebito SEPA,266,0
+C100469,25,4,mensile,43.26,1,0,0,bonifico,264,0
+C100470,61,25,biennale,16.46,0,1,2,carta di credito,556,0
+C100471,44,9,mensile,45.45,0,0,0,addebito SEPA,273,0
+C100472,66,15,mensile,39.98,1,0,0,bollettino postale,80,0
+C100473,73,6,biennale,42.9,0,0,0,carta di credito,142,0
+C100474,39,36,mensile,56.99,0,0,0,addebito SEPA,190,1
+C100475,62,27,mensile,40.28,0,0,0,addebito SEPA,500,0
+C100476,18,5,annuale,37.42,1,0,0,bollettino postale,434,0
+C100477,40,8,biennale,9.9,1,0,0,bollettino postale,256,0
+C100478,45,7,annuale,14.42,0,0,0,carta di credito,454,0
+C100479,55,11,mensile,47.61,1,0,0,bollettino postale,501,0
+C100480,48,12,annuale,26.5,0,0,0,addebito SEPA,30,0
+C100481,48,57,mensile,54.35,1,1,0,bollettino postale,668,0
+C100482,39,41,biennale,35.64,1,0,0,bollettino postale,142,0
+C100483,75,27,mensile,50.64,1,0,0,bonifico,,0
+C100484,28,23,annuale,24.01,0,0,0,bonifico,129,0
+C100485,,10,mensile,65.86,1,1,0,bonifico,483,0
+C100486,82,6,mensile,53.93,1,0,0,carta di credito,428,1
+C100487,36,13,mensile,62.92,0,0,0,carta di credito,218,0
+C100488,28,4,mensile,56.44,1,1,0,bollettino postale,289,0
+C100489,55,20,mensile,53.52,1,0,0,carta di credito,549,1
+C100490,18,10,annuale,18.74,0,0,0,addebito SEPA,237,0
+C100491,43,49,annuale,35.46,1,1,0,addebito SEPA,152,0
+C100492,34,23,mensile,55.96,0,0,1,bollettino postale,347,0
+C100493,43,16,mensile,43.2,1,0,0,bollettino postale,56,0
+C100494,,4,mensile,53.1,1,1,0,addebito SEPA,458,0
+C100495,56,102,annuale,28.36,1,0,0,carta di credito,314,0
+C100496,51,99,biennale,29.34,0,1,0,carta di credito,422,0
+C100497,54,3,biennale,21.63,0,0,0,addebito SEPA,353,0
+C100498,23,3,annuale,13.77,0,0,1,addebito SEPA,291,0
+C100499,52,16,mensile,54.34,1,2,0,addebito SEPA,,0
+C100500,47,23,mensile,43.57,1,4,0,addebito SEPA,444,0
+C100501,32,73,biennale,31.51,0,0,0,bonifico,126,0
+C100502,18,18,annuale,37.97,1,0,0,bonifico,558,0
+C100503,29,37,annuale,14.53,1,1,0,bonifico,497,0
+C100504,59,11,biennale,26.36,1,1,0,bollettino postale,215,0
+C100505,21,45,mensile,45.86,1,1,0,bonifico,167,0
+C100506,54,30,biennale,32.04,0,0,0,bonifico,441,0
+C100507,41,9,annuale,28.04,1,0,0,bollettino postale,516,0
+C100508,42,93,mensile,44.16,1,0,0,bollettino postale,438,0
+C100509,47,1,mensile,61.82,0,0,0,bonifico,313,0
+C100510,56,21,annuale,22.03,1,1,0,addebito SEPA,164,0
+C100511,37,79,mensile,48.79,1,0,0,bollettino postale,402,0
+C100512,18,72,mensile,51.64,0,0,0,addebito SEPA,416,0
+C100513,62,15,mensile,50.39,1,0,0,bonifico,430,0
+C100514,47,15,mensile,48.47,1,0,0,carta di credito,136,0
+C100515,46,18,mensile,45.45,1,0,0,carta di credito,141,0
+C100516,43,25,mensile,40.83,0,0,0,bonifico,496,0
+C100517,60,14,annuale,35.45,1,0,0,bollettino postale,498,0
+C100518,55,8,annuale,31.7,1,0,0,bollettino postale,303,1
+C100519,47,2,mensile,45.48,0,1,0,bollettino postale,208,0
+C100520,56,25,annuale,18.07,1,0,0,addebito SEPA,701,0
+C100521,54,3,annuale,29.99,1,0,0,bonifico,328,0
+C100522,69,13,biennale,27.79,1,0,0,addebito SEPA,537,0
+C100523,39,11,mensile,49.41,1,1,0,addebito SEPA,349,0
+C100524,28,1,mensile,64.99,1,2,0,carta di credito,226,1
+C100525,64,27,mensile,48.3,1,0,0,addebito SEPA,143,0
+C100526,18,16,mensile,56.64,0,0,0,addebito SEPA,319,0
+C100527,44,2,mensile,42.46,1,0,0,bollettino postale,260,0
+C100528,,35,biennale,28.62,1,0,0,addebito SEPA,262,0
+C100529,32,61,annuale,32.34,0,0,0,bollettino postale,442,0
+C100530,68,5,annuale,27.24,0,1,0,carta di credito,188,0
+C100531,23,13,annuale,28.85,1,0,1,bollettino postale,607,0
+C100532,30,6,mensile,49.32,0,1,0,carta di credito,368,0
+C100533,29,99,annuale,31.75,1,0,0,carta di credito,306,0
+C100534,18,58,annuale,39.4,1,1,0,bollettino postale,182,0
+C100535,59,74,mensile,60.69,0,0,0,bollettino postale,344,0
+C100536,58,50,annuale,20.2,0,0,0,bollettino postale,303,0
+C100537,26,53,annuale,33.33,1,0,1,bonifico,473,0
+C100538,53,16,mensile,51.95,1,0,0,carta di credito,247,0
+C100539,43,15,mensile,56.53,1,0,0,bollettino postale,321,0
+C100540,62,10,mensile,48.12,1,0,0,carta di credito,335,0
+C100541,32,11,mensile,62.05,0,1,0,bonifico,328,0
+C100542,38,18,mensile,54.8,0,0,0,carta di credito,411,0
+C100543,46,9,mensile,32.43,0,1,0,carta di credito,196,0
+C100544,47,20,mensile,57.63,1,0,0,carta di credito,164,0
+C100545,57,32,mensile,58.95,1,1,1,addebito SEPA,400,0
+C100546,32,1,mensile,51.99,0,0,0,addebito SEPA,219,0
+C100547,39,8,biennale,20.33,1,0,1,bollettino postale,157,0
+C100548,54,8,mensile,54.61,1,3,1,addebito SEPA,309,1
+C100549,54,50,mensile,55.08,0,0,0,carta di credito,58,1
+C100550,61,64,mensile,53.37,1,0,0,bollettino postale,80,0
+C100551,18,11,mensile,47.95,1,1,0,bollettino postale,123,0
+C100552,66,4,mensile,58.16,0,0,1,addebito SEPA,524,0
+C100553,45,38,biennale,28.6,0,0,0,addebito SEPA,0,0
+C100554,47,8,annuale,33.53,0,0,0,bollettino postale,313,0
+C100555,58,6,annuale,29.94,1,1,0,addebito SEPA,,0
+C100556,77,14,mensile,47.51,1,0,0,bonifico,518,0
+C100557,47,1,mensile,55.36,1,0,0,carta di credito,338,0
+C100558,42,75,annuale,23.44,1,0,0,addebito SEPA,212,0
+C100559,18,54,mensile,50.65,1,0,0,bollettino postale,238,0
+C100560,44,16,annuale,21.43,1,0,0,bonifico,172,0
+C100561,45,40,mensile,50.7,0,0,0,addebito SEPA,74,0
+C100562,46,33,biennale,18.59,1,0,0,bonifico,,0
+C100563,67,4,mensile,47.53,0,2,0,addebito SEPA,308,0
+C100564,34,34,annuale,30.24,1,0,0,bollettino postale,486,0
+C100565,50,12,annuale,29.84,1,2,1,carta di credito,443,0
+C100566,45,11,mensile,57.71,0,0,0,bollettino postale,297,0
+C100567,70,142,annuale,10.9,1,0,0,carta di credito,370,0
+C100568,52,34,mensile,52.2,1,0,0,carta di credito,437,1
+C100569,58,7,mensile,53.49,0,0,0,addebito SEPA,354,0
+C100570,,17,annuale,11.67,1,0,0,addebito SEPA,71,0
+C100571,50,9,mensile,56.85,1,0,1,addebito SEPA,339,0
+C100572,76,11,annuale,26.78,1,1,0,carta di credito,391,1
+C100573,37,14,mensile,48.68,1,2,0,bonifico,196,1
+C100574,55,23,mensile,42.93,1,1,0,addebito SEPA,398,0
+C100575,66,8,mensile,55.33,1,0,0,bollettino postale,457,0
+C100576,24,22,mensile,54.52,1,0,0,addebito SEPA,293,0
+C100577,36,17,mensile,45.76,1,1,0,carta di credito,487,0
+C100578,48,91,mensile,52.87,1,2,0,addebito SEPA,,0
+C100579,50,12,annuale,13.58,0,0,0,carta di credito,541,0
+C100580,27,11,mensile,50.77,1,1,0,carta di credito,66,1
+C100581,44,45,mensile,51.91,1,0,0,bollettino postale,238,0
+C100582,69,42,mensile,58.49,1,0,0,bonifico,88,0
+C100583,43,18,biennale,15.99,1,1,0,bonifico,192,0
+C100584,55,14,mensile,62.22,1,0,0,bollettino postale,432,0
+C100585,41,74,mensile,53.12,1,1,0,addebito SEPA,116,0
+C100586,51,31,mensile,50.72,1,1,1,addebito SEPA,522,0
+C100587,67,14,mensile,38.63,1,1,0,bonifico,311,0
+C100588,34,6,annuale,34.12,1,0,0,bollettino postale,286,0
+C100589,53,77,mensile,34.12,1,0,0,carta di credito,245,0
+C100590,56,18,mensile,55.85,1,1,0,bollettino postale,288,1
+C100591,,13,biennale,9.9,1,0,1,bonifico,288,0
+C100592,43,12,mensile,62.4,1,0,1,carta di credito,239,0
+C100593,87,46,annuale,42.15,1,1,0,bonifico,236,1
+C100594,23,12,mensile,46.28,1,0,0,bonifico,211,0
+C100595,47,6,mensile,53.6,1,0,0,carta di credito,327,0
+C100596,55,1,mensile,59.71,1,0,2,bollettino postale,511,0
+C100597,55,32,mensile,53.52,1,0,0,addebito SEPA,397,1
+C100598,26,18,annuale,27.85,0,0,1,bollettino postale,251,0
+C100599,50,1,mensile,50.16,1,0,0,carta di credito,454,0
+C100600,37,24,biennale,33.98,1,1,0,bonifico,373,1
+C100601,62,15,biennale,21.68,1,0,0,bonifico,474,0
+C100602,43,6,mensile,61.46,1,2,0,carta di credito,417,1
+C100603,18,129,mensile,47.15,1,0,0,addebito SEPA,373,0
+C100604,33,14,mensile,50.84,0,0,2,bollettino postale,286,0
+C100605,71,12,mensile,53.73,0,1,0,carta di credito,444,0
+C100606,41,8,annuale,15.32,1,1,0,addebito SEPA,743,0
+C100607,25,7,mensile,50.44,1,0,0,bonifico,186,0
+C100608,57,6,mensile,58.06,1,0,0,carta di credito,295,0
+C100609,44,28,mensile,57.98,0,0,0,bollettino postale,709,0
+C100610,62,14,mensile,49.47,1,0,0,bonifico,93,0
+C100611,25,33,annuale,36.95,1,1,0,carta di credito,432,1
+C100612,39,34,mensile,46.87,1,1,0,bollettino postale,139,0
+C100613,18,17,mensile,40.77,1,0,1,bonifico,254,1
+C100614,77,22,mensile,44.75,1,0,0,bollettino postale,250,0
+C100615,36,36,mensile,49.78,1,0,0,bollettino postale,593,0
+C100616,46,22,mensile,51.26,1,1,0,carta di credito,98,0
+C100617,75,167,biennale,23.56,1,1,0,bonifico,440,0
+C100618,44,18,mensile,57.13,1,1,0,bollettino postale,269,0
+C100619,46,30,mensile,50.97,1,1,0,bollettino postale,165,0
+C100620,38,137,annuale,32.4,0,0,1,addebito SEPA,368,0
+C100621,27,1,annuale,9.9,1,2,0,carta di credito,377,0
+C100622,26,175,mensile,56.48,0,0,1,bollettino postale,571,0
+C100623,72,102,annuale,30.29,1,0,0,bollettino postale,308,0
+C100624,45,41,annuale,31.32,1,0,0,bollettino postale,243,0
+C100625,25,61,biennale,20.49,1,1,0,addebito SEPA,90,0
+C100626,38,3,mensile,46.92,1,0,0,addebito SEPA,392,0
+C100627,45,11,mensile,52.16,1,0,0,addebito SEPA,360,0
+C100628,86,41,biennale,27.11,0,0,1,carta di credito,374,0
+C100629,74,10,mensile,55.3,1,0,0,bonifico,506,0
+C100630,,56,annuale,24.71,1,1,1,bollettino postale,359,0
+C100631,53,36,mensile,37.95,1,0,0,addebito SEPA,537,0
+C100632,65,6,mensile,60.38,1,0,0,carta di credito,321,0
+C100633,34,5,mensile,59.65,0,0,0,bonifico,445,1
+C100634,,69,biennale,9.9,1,0,1,addebito SEPA,278,0
+C100635,48,24,mensile,53.03,1,3,0,bonifico,424,1
+C100636,68,32,mensile,32.23,0,0,0,bonifico,326,0
+C100637,61,73,mensile,60.94,0,3,0,bonifico,606,1
+C100638,42,128,mensile,52.67,1,0,0,carta di credito,154,0
+C100639,27,28,mensile,47.09,1,1,0,bonifico,387,0
+C100640,,2,mensile,60.91,1,1,0,bonifico,409,0
+C100641,57,74,annuale,39.41,0,0,0,carta di credito,249,0
+C100642,40,18,mensile,57.37,1,0,0,carta di credito,406,0
+C100643,31,46,mensile,52.2,0,0,0,bonifico,520,0
+C100644,42,12,mensile,39.94,1,0,0,addebito SEPA,0,0
+C100645,47,22,biennale,18.9,1,0,0,bonifico,222,1
+C100646,66,65,mensile,43.87,1,0,0,bonifico,171,0
+C100647,48,48,biennale,27.91,0,0,0,bollettino postale,109,0
+C100648,64,16,mensile,49.01,1,0,0,bollettino postale,456,0
+C100649,22,27,mensile,44.54,1,0,0,bollettino postale,424,0
+C100650,57,84,annuale,37.38,1,0,0,bollettino postale,487,0
+C100651,71,19,mensile,44.05,1,0,1,bonifico,287,0
+C100652,18,24,mensile,38.47,1,0,0,bonifico,41,0
+C100653,60,1,mensile,57.06,1,0,0,addebito SEPA,298,0
+C100654,36,32,mensile,60.73,0,0,0,addebito SEPA,546,0
+C100655,27,7,mensile,45.17,1,0,0,bonifico,258,0
+C100656,49,30,biennale,28.59,0,0,0,bollettino postale,436,1
+C100657,64,12,mensile,41.5,1,0,0,bollettino postale,355,0
+C100658,38,26,mensile,41.66,0,0,0,bonifico,303,0
+C100659,78,103,mensile,57.31,0,0,0,bonifico,385,0
+C100660,66,111,mensile,67.65,1,0,1,carta di credito,32,0
+C100661,18,13,mensile,43.98,1,2,0,addebito SEPA,506,0
+C100662,49,5,mensile,55.54,1,1,0,bonifico,306,0
+C100663,42,66,mensile,50.9,0,2,0,carta di credito,283,0
+C100664,44,12,mensile,63.58,0,1,0,bollettino postale,512,1
+C100665,36,14,annuale,35.04,1,0,0,bollettino postale,508,0
+C100666,55,99,annuale,29.8,1,0,0,bollettino postale,328,0
+C100667,30,19,annuale,47.22,0,1,0,bollettino postale,155,0
+C100668,53,27,mensile,39.45,0,0,0,bonifico,246,0
+C100669,29,61,biennale,18.83,1,0,0,addebito SEPA,,0
+C100670,50,3,mensile,48.74,0,0,0,bonifico,502,0
+C100671,19,37,mensile,63.95,1,0,0,addebito SEPA,370,0
+C100672,47,28,mensile,64.28,1,0,0,carta di credito,372,0
+C100673,57,17,annuale,31.78,1,0,0,bollettino postale,530,0
+C100674,43,10,mensile,47.32,0,0,0,bollettino postale,514,0
+C100675,52,43,mensile,54.74,1,1,0,bollettino postale,414,0
+C100676,65,8,annuale,34.05,1,1,0,carta di credito,315,0
+C100677,74,75,mensile,64.35,1,1,0,bonifico,405,0
+C100678,41,6,mensile,59.28,1,0,0,addebito SEPA,441,0
+C100679,30,104,biennale,29.09,1,1,0,bonifico,293,0
+C100680,48,15,annuale,42.18,1,0,2,carta di credito,207,0
+C100681,53,1,mensile,52.58,1,0,0,bonifico,0,0
+C100682,42,69,annuale,22.38,0,0,0,bollettino postale,383,0
+C100683,49,6,annuale,9.93,1,0,0,addebito SEPA,241,0
+C100684,45,4,annuale,32.07,1,0,0,bonifico,391,0
+C100685,39,5,mensile,48.41,1,0,0,addebito SEPA,249,0
+C100686,34,29,mensile,54.3,0,0,0,bonifico,347,0
+C100687,57,9,mensile,45.6,1,1,0,bollettino postale,311,0
+C100688,60,8,mensile,42.23,1,1,0,bollettino postale,254,0
+C100689,18,70,mensile,70.38,0,0,0,bollettino postale,331,0
+C100690,25,37,mensile,44.11,0,0,0,bonifico,456,0
+C100691,51,41,annuale,19.58,1,3,1,bollettino postale,282,1
+C100692,33,152,biennale,17.09,0,0,0,addebito SEPA,232,0
+C100693,49,16,mensile,47.4,1,2,1,bonifico,174,0
+C100694,38,19,mensile,61.54,0,3,0,bonifico,293,0
+C100695,69,19,mensile,50.16,1,2,1,addebito SEPA,315,0
+C100696,57,23,mensile,63.92,0,0,1,carta di credito,427,0
+C100697,52,33,mensile,57.73,1,0,2,carta di credito,540,0
+C100698,57,33,mensile,58.66,1,0,1,bollettino postale,358,0
+C100699,76,12,mensile,44.15,1,2,0,carta di credito,327,0
+C100700,57,58,mensile,66.39,0,0,0,bollettino postale,111,0
+C100701,37,35,annuale,27.96,1,0,0,carta di credito,,0
+C100702,24,27,annuale,24.81,1,0,0,addebito SEPA,512,0
+C100703,46,9,biennale,24.48,1,0,1,addebito SEPA,361,0
+C100704,44,44,mensile,47.13,1,0,0,bonifico,116,0
+C100705,43,3,mensile,49.72,1,0,0,carta di credito,277,0
+C100706,52,9,annuale,20.67,0,0,0,bonifico,258,0
+C100707,49,1,mensile,42.51,1,1,0,bonifico,512,0
+C100708,51,91,mensile,55.98,0,0,1,addebito SEPA,547,0
+C100709,55,12,mensile,37.24,0,1,0,bonifico,287,1
+C100710,55,10,mensile,43.93,1,0,0,addebito SEPA,666,0
+C100711,63,12,mensile,59.08,1,0,0,carta di credito,242,1
+C100712,33,1,mensile,58.89,1,0,0,bonifico,299,0
+C100713,51,14,mensile,48.54,1,0,1,carta di credito,588,0
+C100714,52,14,mensile,52.1,1,0,0,bonifico,60,0
+C100715,34,9,mensile,52.32,1,0,0,addebito SEPA,84,0
+C100716,56,5,biennale,21.81,0,0,0,addebito SEPA,364,1
+C100717,58,12,mensile,58.84,1,0,0,bonifico,254,0
+C100718,,45,annuale,30.01,1,0,0,addebito SEPA,413,0
+C100719,61,85,biennale,19.56,1,1,2,addebito SEPA,306,0
+C100720,58,17,mensile,61.24,1,0,1,bonifico,165,0
+C100721,33,29,mensile,62.14,1,0,0,bollettino postale,414,0
+C100722,40,55,mensile,49.3,1,0,0,bonifico,214,0
+C100723,57,54,mensile,55.64,0,0,0,addebito SEPA,539,0
+C100724,33,52,annuale,24.63,0,0,0,carta di credito,493,0
+C100725,53,24,mensile,64.55,0,1,0,carta di credito,0,0
+C100726,29,1,mensile,52.26,1,0,0,addebito SEPA,265,1
+C100727,58,68,biennale,35.34,0,0,0,carta di credito,0,0
+C100728,40,86,mensile,41.26,1,0,0,addebito SEPA,448,0
+C100729,37,17,annuale,26.44,1,0,0,bonifico,519,0
+C100730,54,1,mensile,65.75,1,0,0,bollettino postale,386,0
+C100731,57,1,mensile,50.46,1,1,0,carta di credito,148,1
+C100732,67,67,annuale,20.73,1,1,0,addebito SEPA,579,0
+C100733,20,8,mensile,51.3,0,0,0,carta di credito,185,0
+C100734,36,16,annuale,39.6,0,0,0,carta di credito,286,0
+C100735,48,8,mensile,49.73,1,1,0,bonifico,489,0
+C100736,49,1,mensile,49.9,1,1,0,carta di credito,220,1
+C100737,43,7,annuale,22.28,1,1,1,carta di credito,346,1
+C100738,,25,mensile,58.57,1,1,0,bollettino postale,280,0
+C100739,46,25,mensile,39.87,0,1,0,carta di credito,195,0
+C100740,43,4,mensile,42.5,0,0,1,carta di credito,380,0
+C100741,77,5,biennale,18.86,1,2,0,addebito SEPA,355,0
+C100742,52,2,mensile,44.26,1,2,0,addebito SEPA,552,0
+C100743,54,18,mensile,50.5,1,0,0,addebito SEPA,429,0
+C100744,44,44,mensile,57.26,1,1,0,addebito SEPA,502,0
+C100745,45,43,mensile,56.06,1,0,0,bollettino postale,340,0
+C100746,20,1,mensile,70.93,1,1,0,bonifico,139,1
+C100747,87,85,mensile,63.94,1,0,0,carta di credito,293,0
+C100748,24,26,mensile,46.5,1,0,0,carta di credito,110,0
+C100749,68,13,annuale,28.2,1,0,0,bollettino postale,283,0
+C100750,26,49,mensile,68.27,1,2,0,bonifico,212,0
+C100751,33,2,annuale,27.65,1,0,0,bollettino postale,397,0
+C100752,26,40,mensile,52.09,1,0,0,addebito SEPA,236,0
+C100753,29,1,mensile,52.46,0,1,0,bollettino postale,480,0
+C100754,54,10,mensile,51.57,1,0,0,bollettino postale,107,0
+C100755,34,39,mensile,60.65,0,1,0,bollettino postale,367,0
+C100756,53,1,mensile,56.45,1,1,0,bonifico,186,0
+C100757,31,98,annuale,42.26,1,1,0,bollettino postale,456,0
+C100758,47,14,annuale,18.33,0,0,0,bonifico,187,0
+C100759,28,4,annuale,18.32,0,0,0,bollettino postale,396,0
+C100760,49,56,mensile,38.35,1,3,0,bollettino postale,440,0
+C100761,24,4,mensile,62.2,1,0,0,bollettino postale,372,0
+C100762,35,8,mensile,51.04,1,0,1,addebito SEPA,370,0
+C100763,18,48,mensile,58.22,1,0,0,carta di credito,442,0
+C100764,55,192,mensile,64.85,0,1,0,addebito SEPA,200,0
+C100765,34,80,mensile,57.78,0,0,0,bonifico,386,0
+C100766,44,12,annuale,29.25,1,0,0,bonifico,645,0
+C100767,58,16,mensile,46.44,1,0,0,bonifico,325,0
+C100768,63,21,annuale,33.52,0,1,1,bollettino postale,532,0
+C100769,26,27,mensile,56.81,0,0,0,carta di credito,382,1
+C100770,57,17,mensile,35.01,0,1,0,bollettino postale,308,0
+C100771,30,42,mensile,55.12,1,1,0,bollettino postale,179,0
+C100772,46,53,mensile,49.78,0,0,0,carta di credito,202,0
+C100773,47,27,mensile,54.69,1,0,0,bollettino postale,368,0
+C100774,63,11,annuale,14.93,1,0,0,addebito SEPA,217,0
+C100775,30,31,mensile,60.88,1,1,0,carta di credito,396,0
+C100776,18,70,mensile,47.98,1,0,0,carta di credito,74,0
+C100777,29,5,annuale,34.48,1,1,0,bollettino postale,228,0
+C100778,21,103,mensile,54.22,1,0,0,bollettino postale,168,0
+C100779,48,42,biennale,19.4,0,0,0,carta di credito,296,0
+C100780,33,38,mensile,56.37,1,0,0,carta di credito,199,0
+C100781,33,44,biennale,26.37,1,0,0,addebito SEPA,81,0
+C100782,40,11,mensile,65.35,1,0,0,bollettino postale,295,0
+C100783,59,19,biennale,30.62,1,1,0,bollettino postale,372,0
+C100784,35,15,biennale,30.76,0,1,0,bollettino postale,358,0
+C100785,30,53,biennale,19.82,1,0,0,bonifico,145,0
+C100786,68,4,annuale,28.44,0,0,0,bonifico,464,0
+C100787,65,32,mensile,48.74,1,0,0,bollettino postale,237,0
+C100788,46,43,mensile,45.49,1,1,1,bonifico,151,0
+C100789,,44,mensile,52.85,1,0,0,bollettino postale,552,0
+C100790,56,105,mensile,45.27,1,1,0,bollettino postale,335,0
+C100791,40,39,mensile,51.57,1,0,1,carta di credito,414,0
+C100792,30,2,mensile,49.64,1,0,0,carta di credito,333,0
+C100793,63,94,mensile,57.32,1,0,0,addebito SEPA,373,0
+C100794,33,110,mensile,55.65,0,0,0,addebito SEPA,0,0
+C100795,41,6,mensile,60.48,0,0,0,bollettino postale,0,0
+C100796,39,12,mensile,60.71,1,0,0,bollettino postale,310,0
+C100797,51,11,annuale,19.45,1,0,0,addebito SEPA,,0
+C100798,29,1,mensile,60.82,0,1,0,carta di credito,368,0
+C100799,53,18,mensile,57.63,1,3,0,carta di credito,483,0
+C100800,45,6,mensile,45.85,0,2,0,bonifico,368,1
+C100801,53,93,mensile,36.76,1,0,0,carta di credito,427,0
+C100802,59,25,annuale,45.69,1,0,0,addebito SEPA,607,0
+C100803,38,41,mensile,46.21,1,1,0,bollettino postale,144,0
+C100804,27,29,mensile,53.19,1,0,0,carta di credito,367,0
+C100805,53,46,annuale,21.85,0,0,0,bonifico,555,0
+C100806,25,24,annuale,27.99,0,2,0,addebito SEPA,135,0
+C100807,,9,mensile,68.95,1,0,0,carta di credito,310,0
+C100808,33,38,mensile,57.24,1,0,0,carta di credito,254,0
+C100809,59,2,mensile,43.57,1,0,0,carta di credito,350,0
+C100810,60,15,mensile,60.24,1,0,0,bonifico,406,0
+C100811,74,10,mensile,49.37,0,1,0,addebito SEPA,138,0
+C100812,39,46,mensile,33.37,0,0,0,addebito SEPA,158,0
+C100813,46,35,annuale,23.62,1,1,0,carta di credito,306,0
+C100814,56,94,mensile,46.29,0,0,0,addebito SEPA,374,0
+C100815,55,41,mensile,52.63,1,0,0,bonifico,352,0
+C100816,64,16,mensile,37.61,0,0,1,carta di credito,355,0
+C100817,61,51,mensile,34.69,1,0,0,bollettino postale,291,0
+C100818,32,9,mensile,49.97,1,1,0,addebito SEPA,485,0
+C100819,25,15,mensile,55.89,1,0,1,bollettino postale,267,0
+C100820,41,16,annuale,35.39,1,0,0,bonifico,438,0
+C100821,60,25,mensile,55.83,1,1,0,bonifico,152,0
+C100822,49,8,mensile,57.02,1,0,0,bollettino postale,319,0
+C100823,51,1,biennale,16.76,1,0,0,bollettino postale,165,0
+C100824,27,9,annuale,23.93,0,0,0,bollettino postale,279,0
+C100825,65,47,mensile,42.39,0,0,0,addebito SEPA,345,0
+C100826,37,93,mensile,63.14,0,0,1,bollettino postale,4,0
+C100827,,49,annuale,47.32,1,2,0,bollettino postale,320,1
+C100828,62,28,annuale,27.44,0,0,0,bonifico,373,0
+C100829,32,7,mensile,50.07,1,0,1,bollettino postale,324,0
+C100830,25,8,mensile,74.3,0,0,0,carta di credito,338,0
+C100831,59,5,mensile,50.58,1,0,0,bollettino postale,190,0
+C100832,53,15,mensile,56.53,1,0,0,bonifico,276,0
+C100833,47,6,annuale,34.08,1,0,0,addebito SEPA,308,0
+C100834,48,3,mensile,61.12,1,0,0,carta di credito,300,0
+C100835,30,23,annuale,43.92,1,1,1,addebito SEPA,498,0
+C100836,51,29,mensile,49.88,1,0,0,addebito SEPA,486,0
+C100837,49,1,mensile,52.74,0,0,0,carta di credito,139,0
+C100838,45,39,biennale,26.49,1,0,0,carta di credito,427,0
+C100839,43,6,mensile,50.54,1,1,0,bollettino postale,338,0
+C100840,44,13,mensile,39.86,0,0,0,bonifico,508,0
+C100841,35,29,mensile,44.99,1,0,0,bollettino postale,415,0
+C100842,61,7,annuale,15.84,0,0,0,bollettino postale,563,0
+C100843,32,71,mensile,47.69,1,0,0,addebito SEPA,421,0
+C100844,54,76,annuale,26.16,0,1,0,bonifico,218,0
+C100845,55,4,biennale,25.25,0,0,0,bonifico,605,0
+C100846,76,101,mensile,51.64,1,1,1,bollettino postale,434,0
+C100847,29,132,mensile,49.04,0,0,0,bollettino postale,218,0
+C100848,43,30,mensile,38.44,1,0,0,carta di credito,264,0
+C100849,58,11,mensile,49.26,1,1,1,addebito SEPA,261,0
+C100850,72,62,mensile,53.0,0,2,0,carta di credito,174,1
+C100851,41,26,annuale,32.48,0,0,0,carta di credito,375,0
+C100852,75,35,annuale,30.72,1,0,0,bollettino postale,502,0
+C100853,18,5,annuale,19.69,0,0,0,addebito SEPA,221,0
+C100854,34,41,mensile,50.98,1,0,3,addebito SEPA,222,0
+C100855,30,51,mensile,62.2,1,0,0,bonifico,614,0
+C100856,39,9,biennale,26.81,1,1,0,bollettino postale,310,0
+C100857,45,9,mensile,44.13,1,0,0,addebito SEPA,304,0
+C100858,56,31,biennale,40.01,1,0,0,addebito SEPA,409,0
+C100859,49,1,mensile,57.68,1,0,1,carta di credito,299,0
+C100860,55,14,mensile,54.0,1,0,0,addebito SEPA,459,0
+C100861,37,63,biennale,11.94,0,0,0,carta di credito,308,0
+C100862,50,129,mensile,47.89,1,0,0,bollettino postale,,0
+C100863,51,32,mensile,38.13,1,0,0,bonifico,276,0
+C100864,36,21,mensile,48.57,1,0,1,addebito SEPA,611,0
+C100865,42,64,mensile,47.28,0,2,0,bonifico,318,0
+C100866,40,55,mensile,43.36,1,0,0,bollettino postale,265,0
+C100867,42,20,mensile,57.41,0,0,0,addebito SEPA,313,1
+C100868,51,47,mensile,47.58,1,0,0,bollettino postale,173,0
+C100869,44,30,mensile,46.87,1,0,0,bonifico,213,0
+C100870,35,9,annuale,32.01,1,0,0,carta di credito,187,1
+C100871,56,9,mensile,41.32,0,0,1,bollettino postale,361,0
+C100872,36,10,mensile,52.93,1,1,0,bonifico,326,0
+C100873,52,49,mensile,41.29,0,0,0,bollettino postale,505,0
+C100874,30,9,biennale,17.35,1,1,0,carta di credito,196,0
+C100875,35,10,mensile,45.53,1,1,0,bollettino postale,16,0
+C100876,32,7,mensile,48.23,1,3,0,addebito SEPA,298,0
+C100877,28,10,mensile,50.97,1,0,0,bonifico,390,0
+C100878,38,2,biennale,24.02,1,0,0,bonifico,341,0
+C100879,26,20,mensile,55.94,1,0,0,addebito SEPA,431,0
+C100880,34,4,mensile,50.14,0,0,0,bollettino postale,240,0
+C100881,52,15,mensile,41.07,1,0,0,carta di credito,0,0
+C100882,42,4,mensile,48.4,0,0,0,bollettino postale,300,0
+C100883,18,1,mensile,55.35,1,0,0,bonifico,532,0
+C100884,59,23,biennale,20.53,1,0,0,bonifico,280,0
+C100885,40,7,annuale,24.81,1,0,0,bollettino postale,349,0
+C100886,32,40,mensile,48.73,0,0,0,carta di credito,343,0
+C100887,60,67,mensile,52.79,0,0,0,bonifico,419,0
+C100888,44,37,mensile,56.49,0,0,0,carta di credito,553,0
+C100889,37,14,mensile,46.56,1,1,0,carta di credito,334,0
+C100890,65,67,annuale,29.88,0,0,0,addebito SEPA,462,1
+C100891,21,36,annuale,27.06,0,0,0,bollettino postale,337,0
+C100892,46,16,biennale,31.03,1,2,0,addebito SEPA,466,1
+C100893,57,14,mensile,60.95,1,0,0,bollettino postale,173,0
+C100894,48,67,mensile,67.21,1,0,0,carta di credito,141,0
+C100895,22,17,mensile,55.62,1,0,0,addebito SEPA,433,0
+C100896,67,21,annuale,24.21,1,0,0,carta di credito,459,0
+C100897,49,10,annuale,15.46,0,1,1,carta di credito,154,0
+C100898,51,47,mensile,55.97,0,0,1,carta di credito,183,0
+C100899,50,12,mensile,47.05,1,0,0,carta di credito,197,0
+C100900,34,20,mensile,49.66,0,2,1,bollettino postale,347,1
+C100901,38,5,mensile,53.94,0,0,1,bonifico,376,0
+C100902,36,1,annuale,19.57,0,1,0,bollettino postale,282,1
+C100903,41,1,mensile,45.77,0,0,0,carta di credito,316,0
+C100904,49,30,mensile,50.47,0,0,0,bollettino postale,317,0
+C100905,58,18,annuale,43.45,0,1,1,carta di credito,199,1
+C100906,45,7,mensile,52.24,1,0,0,carta di credito,226,0
+C100907,51,50,mensile,59.28,1,1,0,bonifico,464,0
+C100908,39,2,mensile,67.78,1,1,0,addebito SEPA,389,0
+C100909,50,2,annuale,28.0,1,0,0,carta di credito,385,0
+C100910,46,18,mensile,56.78,0,0,0,carta di credito,449,0
+C100911,50,20,biennale,24.06,1,0,0,addebito SEPA,307,0
+C100912,34,22,biennale,21.1,0,0,0,bollettino postale,511,0
+C100913,18,1,mensile,56.41,1,0,0,bonifico,386,0
+C100914,70,18,mensile,41.33,0,0,0,carta di credito,216,0
+C100915,50,12,mensile,46.02,1,0,0,bollettino postale,351,0
+C100916,,6,annuale,24.05,1,0,0,bollettino postale,216,0
+C100917,42,4,biennale,27.81,1,0,0,bonifico,381,0
+C100918,76,28,mensile,66.43,0,1,0,bollettino postale,251,0
+C100919,54,2,mensile,46.33,1,0,0,bollettino postale,604,0
+C100920,39,5,annuale,26.64,0,0,0,bonifico,463,0
+C100921,39,25,annuale,21.59,0,3,0,addebito SEPA,476,0
+C100922,52,19,mensile,52.59,1,2,0,bonifico,397,0
+C100923,31,32,mensile,43.87,1,0,0,carta di credito,366,0
+C100924,49,61,mensile,47.42,0,0,0,addebito SEPA,97,0
+C100925,20,11,mensile,56.33,0,0,0,carta di credito,298,0
+C100926,33,2,mensile,41.9,1,1,0,bonifico,571,0
+C100927,44,26,annuale,21.83,1,0,0,carta di credito,101,0
+C100928,45,1,annuale,23.11,1,0,1,bollettino postale,303,0
+C100929,37,20,mensile,52.99,0,2,0,bonifico,154,0
+C100930,18,5,mensile,52.84,1,1,0,bollettino postale,270,0
+C100931,30,11,biennale,19.61,1,0,0,carta di credito,424,0
+C100932,63,10,mensile,41.05,1,0,0,carta di credito,257,0
+C100933,67,42,mensile,62.32,0,0,0,addebito SEPA,119,0
+C100934,59,4,mensile,58.5,1,1,0,bonifico,345,0
+C100935,58,65,annuale,10.33,1,0,0,bonifico,434,0
+C100936,37,1,mensile,53.03,1,1,0,bollettino postale,339,0
+C100937,36,12,mensile,52.79,1,1,0,addebito SEPA,187,0
+C100938,31,2,mensile,55.92,0,0,0,bonifico,57,0
+C100939,31,72,mensile,60.53,1,1,0,bonifico,276,0
+C100940,52,7,mensile,47.86,1,1,0,bollettino postale,4,0
+C100941,45,4,mensile,69.43,1,0,0,carta di credito,409,0
+C100942,33,42,mensile,54.0,1,5,0,bonifico,432,0
+C100943,33,50,mensile,57.14,1,0,0,bollettino postale,53,0
+C100944,53,31,annuale,32.72,1,0,0,carta di credito,419,0
+C100945,66,31,biennale,19.95,0,0,0,addebito SEPA,492,0
+C100946,18,24,annuale,31.56,1,0,0,bollettino postale,419,0
+C100947,26,12,mensile,52.55,1,0,0,carta di credito,561,0
+C100948,41,20,mensile,60.65,1,0,1,carta di credito,209,1
+C100949,46,7,mensile,47.12,1,2,0,addebito SEPA,631,1
+C100950,41,11,mensile,55.65,1,0,0,addebito SEPA,295,0
+C100951,58,10,mensile,55.88,0,0,0,bollettino postale,305,1
+C100952,39,31,mensile,53.81,1,0,0,addebito SEPA,475,0
+C100953,35,37,mensile,52.66,0,2,0,bonifico,425,0
+C100954,54,26,mensile,66.06,0,0,2,carta di credito,594,1
+C100955,52,73,mensile,50.34,1,0,0,bonifico,191,0
+C100956,58,20,biennale,20.74,1,0,0,carta di credito,326,0
+C100957,44,39,annuale,27.19,0,0,0,bollettino postale,268,0
+C100958,47,62,mensile,55.12,1,2,0,addebito SEPA,189,0
+C100959,18,12,biennale,20.17,1,1,0,carta di credito,449,0
+C100960,33,57,mensile,68.15,1,0,0,bonifico,410,0
+C100961,29,4,annuale,13.17,1,0,1,bollettino postale,310,0
+C100962,18,7,mensile,53.96,1,0,0,carta di credito,290,0
+C100963,59,1,mensile,61.12,0,0,1,addebito SEPA,257,0
+C100964,62,43,mensile,56.88,1,0,0,addebito SEPA,0,0
+C100965,64,42,annuale,44.76,1,0,0,addebito SEPA,400,0
+C100966,65,23,biennale,16.42,1,0,0,bollettino postale,274,0
+C100967,31,71,annuale,23.71,1,0,0,carta di credito,442,0
+C100968,58,34,biennale,34.71,1,0,0,bonifico,439,0
+C100969,66,14,biennale,29.87,0,0,0,addebito SEPA,284,0
+C100970,49,47,annuale,16.16,0,0,1,carta di credito,0,0
+C100971,33,76,mensile,59.62,0,0,0,carta di credito,360,0
+C100972,74,26,annuale,28.15,1,0,0,addebito SEPA,345,0
+C100973,35,48,mensile,51.28,1,0,0,carta di credito,558,1
+C100974,48,14,biennale,13.24,1,0,1,addebito SEPA,256,0
+C100975,36,104,mensile,55.04,0,1,0,addebito SEPA,410,0
+C100976,49,1,mensile,50.16,0,0,1,carta di credito,94,1
+C100977,44,4,annuale,27.07,1,0,0,bollettino postale,230,0
+C100978,45,62,mensile,46.36,0,0,0,bollettino postale,304,0
+C100979,57,1,mensile,61.51,1,2,0,carta di credito,75,0
+C100980,53,88,mensile,42.6,1,0,0,carta di credito,316,0
+C100981,36,24,mensile,44.9,1,3,0,addebito SEPA,48,0
+C100982,54,82,mensile,53.96,1,0,0,bonifico,301,0
+C100983,22,6,biennale,43.78,1,0,1,addebito SEPA,279,0
+C100984,18,9,annuale,15.04,1,2,0,carta di credito,314,0
+C100985,23,17,annuale,15.83,1,0,0,addebito SEPA,290,0
+C100986,49,15,annuale,38.46,1,1,0,carta di credito,361,0
+C100987,32,9,mensile,54.92,1,0,0,bonifico,216,0
+C100988,27,25,mensile,48.37,1,1,0,addebito SEPA,531,0
+C100989,69,14,biennale,33.16,1,0,0,bonifico,234,0
+C100990,25,27,mensile,49.71,0,0,0,addebito SEPA,302,0
+C100991,29,54,mensile,42.77,1,0,0,bollettino postale,316,0
+C100992,48,10,annuale,35.87,1,1,0,carta di credito,177,0
+C100993,51,21,mensile,53.18,0,0,0,carta di credito,166,0
+C100994,34,2,mensile,43.46,0,0,0,carta di credito,165,0
+C100995,51,11,mensile,52.01,0,0,0,bonifico,364,0
+C100996,77,33,annuale,26.43,1,0,0,addebito SEPA,397,0
+C100997,52,8,mensile,57.93,0,0,1,carta di credito,111,0
+C100998,60,66,biennale,31.21,1,1,1,addebito SEPA,261,0
+C100999,35,4,biennale,19.14,0,0,0,carta di credito,283,0
+C101000,58,12,mensile,66.33,1,0,0,bollettino postale,277,0
+C101001,31,8,mensile,44.01,1,1,0,bollettino postale,0,1
+C101002,40,65,mensile,44.53,1,0,0,addebito SEPA,583,0
+C101003,29,24,biennale,33.41,0,2,0,carta di credito,289,0
+C101004,46,22,mensile,54.0,1,0,0,bonifico,160,0
+C101005,42,34,mensile,53.66,0,0,0,carta di credito,414,0
+C101006,28,20,mensile,62.7,0,0,0,bollettino postale,340,0
+C101007,31,3,mensile,52.79,0,0,1,bollettino postale,720,0
+C101008,52,64,annuale,29.58,1,0,0,bollettino postale,392,0
+C101009,78,76,annuale,24.55,0,1,0,carta di credito,427,0
+C101010,57,17,mensile,49.14,1,0,0,bonifico,402,0
+C101011,39,169,mensile,49.41,0,0,0,carta di credito,207,0
+C101012,34,14,mensile,38.65,1,0,1,bonifico,365,0
+C101013,52,48,mensile,42.57,0,0,0,bonifico,237,0
+C101014,60,47,mensile,55.63,0,2,0,bonifico,435,0
+C101015,65,81,annuale,39.22,1,2,0,carta di credito,410,1
+C101016,70,23,mensile,58.45,1,1,0,addebito SEPA,247,0
+C101017,18,117,mensile,46.37,1,0,0,bonifico,288,0
+C101018,56,7,mensile,58.59,1,3,0,bonifico,413,0
+C101019,73,8,mensile,57.82,1,1,0,addebito SEPA,463,0
+C101020,61,70,annuale,21.8,1,2,0,bollettino postale,173,0
+C101021,21,23,biennale,18.5,1,0,0,carta di credito,30,0
+C101022,42,6,mensile,41.64,1,2,1,bonifico,27,1
+C101023,19,90,mensile,63.9,1,0,1,carta di credito,99,0
+C101024,61,37,annuale,17.85,1,0,0,carta di credito,232,0
+C101025,48,21,mensile,48.11,1,1,0,bonifico,195,0
+C101026,53,3,mensile,48.19,1,0,0,addebito SEPA,48,0
+C101027,62,11,mensile,48.96,1,0,1,bonifico,298,0
+C101028,27,16,mensile,56.47,0,0,0,bollettino postale,363,0
+C101029,41,85,mensile,35.72,1,0,0,bollettino postale,508,0
+C101030,18,7,mensile,39.37,1,0,0,bonifico,225,1
+C101031,58,62,mensile,52.29,1,0,0,bollettino postale,286,0
+C101032,46,27,annuale,18.99,1,0,0,carta di credito,82,0
+C101033,49,13,mensile,57.68,1,0,1,bollettino postale,565,1
+C101034,42,2,mensile,64.93,1,0,0,addebito SEPA,581,1
+C101035,48,110,mensile,56.11,1,0,0,carta di credito,541,0
+C101036,36,45,biennale,24.47,1,0,0,bonifico,266,0
+C101037,39,116,mensile,34.55,1,0,1,bonifico,231,0
+C101038,44,86,mensile,38.16,0,0,0,addebito SEPA,460,0
+C101039,70,14,biennale,28.19,1,1,0,carta di credito,379,0
+C101040,36,1,mensile,46.31,0,0,0,bonifico,378,0
+C101041,22,49,biennale,29.61,1,0,0,bollettino postale,236,0
+C101042,56,2,mensile,37.34,1,0,0,carta di credito,129,0
+C101043,67,107,mensile,39.09,0,0,0,carta di credito,144,0
+C101044,70,50,annuale,37.01,1,2,0,bonifico,221,1
+C101045,37,26,annuale,21.15,1,0,0,carta di credito,463,0
+C101046,35,11,mensile,44.3,1,1,0,bonifico,301,0
+C101047,43,110,mensile,54.14,0,0,0,carta di credito,517,0
+C101048,57,28,mensile,43.52,1,2,0,bollettino postale,342,0
+C101049,57,14,biennale,18.99,1,0,0,addebito SEPA,248,0
+C101050,37,36,annuale,38.85,1,1,0,carta di credito,177,0
+C101051,52,47,mensile,47.41,1,0,0,carta di credito,431,0
+C101052,36,1,annuale,19.83,1,2,0,bonifico,,0
+C101053,49,33,annuale,25.6,1,0,0,carta di credito,499,0
+C101054,60,47,mensile,50.03,1,0,0,bonifico,341,0
+C101055,51,13,annuale,35.07,0,0,0,bonifico,266,0
+C101056,47,1,mensile,58.7,1,0,0,bollettino postale,237,0
+C101057,47,81,mensile,61.42,1,0,0,bonifico,236,0
+C101058,46,8,mensile,52.82,1,0,0,carta di credito,548,0
+C101059,43,44,mensile,57.72,1,1,2,carta di credito,239,0
+C101060,55,54,mensile,50.04,0,2,0,carta di credito,200,0
+C101061,90,48,annuale,37.82,1,1,0,bollettino postale,171,0
+C101062,64,3,annuale,33.01,0,3,2,bonifico,48,1
+C101063,54,1,mensile,48.66,0,0,0,addebito SEPA,291,0
+C101064,32,54,mensile,55.51,1,0,0,carta di credito,305,0
+C101065,28,28,annuale,27.48,1,0,0,bonifico,463,0
+C101066,77,29,annuale,36.48,1,0,0,bollettino postale,401,0
+C101067,53,16,mensile,60.28,1,0,1,addebito SEPA,148,0
+C101068,46,27,mensile,38.34,1,0,0,carta di credito,431,0
+C101069,54,12,mensile,63.18,1,0,0,bollettino postale,580,0
+C101070,33,4,biennale,9.9,1,0,0,addebito SEPA,517,0
+C101071,46,3,annuale,25.51,1,1,0,bollettino postale,278,1
+C101072,46,1,mensile,56.81,1,1,2,carta di credito,348,1
+C101073,42,8,mensile,55.58,1,0,0,addebito SEPA,168,0
+C101074,42,8,biennale,21.24,1,1,0,carta di credito,118,0
+C101075,64,98,mensile,59.16,0,1,0,addebito SEPA,317,0
+C101076,37,15,mensile,60.76,0,0,1,addebito SEPA,416,0
+C101077,37,42,mensile,41.68,0,0,0,carta di credito,139,0
+C101078,57,76,mensile,50.33,1,0,0,bollettino postale,465,0
+C101079,42,66,mensile,54.37,1,1,0,bonifico,359,0
+C101080,40,9,mensile,55.42,1,0,0,bollettino postale,208,0
+C101081,18,65,mensile,52.13,0,0,0,bollettino postale,436,0
+C101082,69,57,mensile,43.98,1,0,0,bollettino postale,462,0
+C101083,44,144,mensile,61.45,0,1,0,bonifico,303,0
+C101084,42,30,annuale,35.87,1,0,0,carta di credito,0,0
+C101085,32,33,biennale,29.15,1,0,0,carta di credito,588,0
+C101086,21,41,mensile,55.37,0,0,0,carta di credito,281,0
+C101087,39,45,mensile,62.49,0,0,0,bonifico,96,0
+C101088,38,73,mensile,55.38,0,2,2,carta di credito,552,1
+C101089,31,7,mensile,53.57,1,0,0,bonifico,325,0
+C101090,25,21,mensile,58.53,1,0,1,bollettino postale,306,0
+C101091,40,7,annuale,18.77,0,0,1,carta di credito,463,0
+C101092,24,3,mensile,54.2,1,0,0,addebito SEPA,324,0
+C101093,49,42,mensile,50.29,1,1,1,addebito SEPA,232,0
+C101094,51,11,annuale,36.89,1,0,0,bonifico,129,0
+C101095,43,36,annuale,22.21,0,0,0,carta di credito,297,0
+C101096,48,9,mensile,51.15,1,0,1,addebito SEPA,306,0
+C101097,34,13,mensile,39.59,1,0,0,bollettino postale,292,0
+C101098,45,77,mensile,44.16,1,0,1,carta di credito,518,0
+C101099,54,7,mensile,42.55,1,0,0,carta di credito,363,0
+C101100,73,43,mensile,49.72,1,0,1,bollettino postale,127,0
+C101101,35,28,mensile,52.9,1,0,0,bonifico,146,0
+C101102,37,15,mensile,51.39,0,0,0,carta di credito,595,0
+C101103,57,22,mensile,62.38,1,0,0,addebito SEPA,329,0
+C101104,62,3,mensile,54.83,0,0,0,bonifico,82,1
+C101105,34,2,annuale,18.69,1,0,0,addebito SEPA,195,0
+C101106,54,32,mensile,43.63,1,0,0,addebito SEPA,,0
+C101107,66,37,annuale,38.16,1,0,0,addebito SEPA,134,0
+C101108,43,24,annuale,34.41,1,0,1,bollettino postale,482,0
+C101109,45,15,mensile,69.3,1,0,0,addebito SEPA,202,0
+C101110,53,12,annuale,34.67,0,0,0,bollettino postale,476,0
+C101111,38,17,mensile,55.49,1,0,0,carta di credito,174,0
+C101112,69,129,annuale,32.89,1,1,0,bollettino postale,17,0
+C101113,60,23,mensile,62.25,1,1,0,bollettino postale,444,0
+C101114,34,8,mensile,57.14,1,1,0,carta di credito,448,0
+C101115,40,15,mensile,57.16,0,0,1,carta di credito,430,0
+C101116,35,1,mensile,52.9,0,0,0,bollettino postale,340,0
+C101117,23,142,mensile,38.7,0,0,0,addebito SEPA,218,0
+C101118,39,31,annuale,24.67,1,0,0,carta di credito,257,0
+C101119,40,5,mensile,61.64,0,0,0,carta di credito,57,0
+C101120,51,31,annuale,28.73,0,1,0,bollettino postale,351,1
+C101121,45,40,mensile,41.69,1,0,0,bollettino postale,340,0
+C101122,53,1,mensile,39.6,0,1,0,addebito SEPA,262,0
+C101123,53,36,biennale,9.9,0,0,0,addebito SEPA,301,0
+C101124,73,67,biennale,23.86,0,1,0,bollettino postale,596,0
+C101125,18,185,mensile,44.29,1,0,0,addebito SEPA,509,0
+C101126,68,86,mensile,54.74,0,0,0,carta di credito,398,0
+C101127,59,1,mensile,45.99,0,0,0,bonifico,490,0
+C101128,35,4,mensile,49.6,0,2,0,carta di credito,57,1
+C101129,36,6,mensile,69.54,1,0,1,bonifico,313,0
+C101130,18,3,mensile,56.98,1,1,0,bollettino postale,545,0
+C101131,44,22,biennale,18.67,1,1,0,bollettino postale,217,1
+C101132,51,46,mensile,47.03,0,0,0,bollettino postale,303,0
+C101133,56,64,annuale,9.9,0,1,1,bollettino postale,384,0
+C101134,48,49,mensile,49.26,0,3,0,addebito SEPA,253,1
+C101135,31,36,biennale,26.19,1,1,0,addebito SEPA,180,0
+C101136,41,51,mensile,46.83,0,0,0,addebito SEPA,503,0
+C101137,59,138,mensile,49.76,0,0,0,addebito SEPA,267,0
+C101138,52,6,mensile,46.84,1,0,0,addebito SEPA,372,0
+C101139,54,9,mensile,42.51,1,1,0,bonifico,455,0
+C101140,55,26,annuale,30.82,0,1,0,bonifico,166,0
+C101141,56,33,mensile,50.83,1,2,0,bollettino postale,189,0
+C101142,40,41,biennale,30.16,1,0,0,bollettino postale,338,1
+C101143,63,105,biennale,25.95,1,0,0,carta di credito,442,0
+C101144,53,1,annuale,31.16,0,0,0,bollettino postale,434,0
+C101145,,50,mensile,56.22,1,0,0,bonifico,373,0
+C101146,25,10,annuale,17.74,0,0,0,bonifico,141,0
+C101147,63,84,mensile,67.39,1,1,0,addebito SEPA,330,0
+C101148,36,40,mensile,52.45,0,0,0,bollettino postale,350,1
+C101149,69,65,mensile,57.97,1,1,0,carta di credito,222,1
+C101150,46,11,annuale,24.18,1,0,0,carta di credito,361,0
+C101151,62,19,annuale,30.27,0,0,0,addebito SEPA,138,1
+C101152,56,6,annuale,32.0,1,0,0,carta di credito,240,0
+C101153,69,53,annuale,31.16,0,0,1,bollettino postale,340,1
+C101154,58,4,biennale,9.9,1,0,0,addebito SEPA,165,0
+C101155,61,20,annuale,24.23,0,0,0,bollettino postale,127,0
+C101156,52,2,biennale,15.63,1,0,0,carta di credito,238,0
+C101157,67,57,mensile,64.8,0,0,0,carta di credito,127,0
+C101158,67,11,mensile,39.82,1,1,0,carta di credito,121,0
+C101159,36,9,mensile,51.4,1,0,0,addebito SEPA,515,0
+C101160,53,71,biennale,15.21,1,0,0,bollettino postale,310,0
+C101161,48,33,mensile,41.12,0,0,0,bollettino postale,94,0
+C101162,74,69,mensile,53.7,1,0,0,bollettino postale,515,0
+C101163,45,16,biennale,16.11,1,0,0,carta di credito,227,0
+C101164,28,10,biennale,31.71,1,1,0,carta di credito,140,0
+C101165,45,2,annuale,29.43,1,0,0,carta di credito,219,0
+C101166,60,13,biennale,9.9,1,0,1,bonifico,358,0
+C101167,42,17,mensile,64.32,1,0,0,bollettino postale,132,0
+C101168,49,11,mensile,44.62,0,1,0,addebito SEPA,398,0
+C101169,49,7,mensile,49.61,1,0,0,bonifico,178,0
+C101170,21,4,mensile,46.53,1,0,0,addebito SEPA,226,0
+C101171,47,17,mensile,46.48,1,0,0,carta di credito,518,0
+C101172,73,15,mensile,58.34,1,0,1,carta di credito,442,0
+C101173,80,8,mensile,52.08,1,1,0,bonifico,80,0
+C101174,56,15,annuale,28.22,1,0,0,bollettino postale,479,0
+C101175,27,48,annuale,29.02,1,0,0,addebito SEPA,261,0
+C101176,53,1,mensile,39.78,1,0,0,bollettino postale,59,0
+C101177,41,13,mensile,47.96,0,1,0,bollettino postale,331,1
+C101178,46,44,annuale,35.5,1,0,0,bollettino postale,69,0
+C101179,29,20,mensile,47.35,1,1,0,bollettino postale,305,0
+C101180,38,58,biennale,29.29,1,0,0,carta di credito,728,0
+C101181,68,48,mensile,52.58,0,0,0,bollettino postale,259,1
+C101182,47,20,annuale,35.97,0,0,0,addebito SEPA,321,0
+C101183,61,15,mensile,61.87,1,0,0,addebito SEPA,255,0
+C101184,64,48,annuale,35.53,0,1,1,bonifico,312,0
+C101185,30,7,annuale,30.5,0,0,0,addebito SEPA,229,0
+C101186,56,46,mensile,54.89,1,1,0,bollettino postale,358,0
+C101187,20,42,mensile,57.56,0,0,1,addebito SEPA,384,0
+C101188,60,30,annuale,26.16,0,0,0,addebito SEPA,190,0
+C101189,27,5,mensile,56.15,0,1,0,bollettino postale,169,1
+C101190,18,4,annuale,14.52,0,0,0,bonifico,271,0
+C101191,55,15,biennale,15.4,1,0,0,bonifico,442,0
+C101192,18,24,biennale,25.64,1,0,0,bollettino postale,274,0
+C101193,53,6,mensile,55.42,1,0,1,addebito SEPA,402,0
+C101194,25,12,mensile,54.87,0,0,0,bollettino postale,408,0
+C101195,59,2,mensile,53.06,0,0,0,addebito SEPA,656,0
+C101196,28,6,biennale,21.23,1,4,1,bollettino postale,446,0
+C101197,39,3,mensile,51.69,0,0,2,bollettino postale,424,1
+C101198,28,24,mensile,48.1,0,0,0,carta di credito,312,0
+C101199,36,22,mensile,58.72,1,2,0,bonifico,546,0
+C101200,65,33,annuale,35.24,1,0,0,carta di credito,0,0
+C101201,40,75,annuale,20.4,1,0,0,addebito SEPA,274,0
+C101202,70,29,mensile,47.85,0,0,1,bollettino postale,87,0
+C101203,70,41,mensile,61.57,1,2,0,bollettino postale,462,0
+C101204,44,6,mensile,50.27,1,0,0,addebito SEPA,362,0
+C101205,19,24,mensile,63.78,1,1,0,addebito SEPA,192,0
+C101206,42,6,mensile,53.5,1,1,0,addebito SEPA,245,0
+C101207,18,18,biennale,28.02,1,0,0,bonifico,198,0
+C101208,18,3,annuale,24.35,1,0,0,addebito SEPA,320,0
+C101209,41,100,mensile,59.28,0,0,0,addebito SEPA,324,0
+C101210,38,7,mensile,62.77,0,0,0,bonifico,410,0
+C101211,64,18,mensile,43.26,1,1,0,bonifico,218,0
+C101212,60,5,mensile,55.93,1,1,1,bonifico,278,0
+C101213,42,7,annuale,9.9,0,1,0,bollettino postale,183,1
+C101214,37,28,mensile,38.66,1,0,0,addebito SEPA,471,0
+C101215,50,13,mensile,52.7,0,0,0,addebito SEPA,,0
+C101216,18,17,mensile,37.06,0,1,0,carta di credito,462,0
+C101217,46,49,mensile,46.03,1,0,0,bollettino postale,131,0
+C101218,83,1,mensile,57.04,1,0,0,bollettino postale,237,0
+C101219,59,74,annuale,30.04,1,0,0,addebito SEPA,141,0
+C101220,18,7,annuale,10.15,1,0,0,bollettino postale,300,0
+C101221,37,11,mensile,59.92,1,1,0,bonifico,510,0
+C101222,37,1,mensile,51.61,1,0,0,bollettino postale,677,0
+C101223,69,19,mensile,50.79,1,2,0,addebito SEPA,483,0
+C101224,61,10,mensile,57.57,1,1,0,bollettino postale,628,0
+C101225,44,3,mensile,50.28,1,0,0,bollettino postale,302,0
+C101226,35,3,annuale,41.42,0,2,0,bollettino postale,279,0
+C101227,44,7,mensile,59.18,1,0,1,carta di credito,153,0
+C101228,57,53,annuale,26.56,0,0,0,addebito SEPA,273,0
+C101229,25,7,mensile,51.95,1,0,0,bollettino postale,347,0
+C101230,31,1,mensile,49.84,1,0,0,bonifico,425,0
+C101231,33,19,mensile,47.02,1,0,0,addebito SEPA,578,1
+C101232,48,42,mensile,35.69,1,2,0,carta di credito,314,0
+C101233,34,17,mensile,41.54,0,0,1,addebito SEPA,396,1
+C101234,38,39,biennale,10.32,1,1,0,bonifico,371,0
+C101235,33,32,mensile,48.01,0,0,0,addebito SEPA,64,0
+C101236,47,171,mensile,51.55,0,0,0,bollettino postale,325,0
+C101237,73,50,mensile,52.41,0,1,0,bollettino postale,225,1
+C101238,51,34,mensile,58.03,1,0,0,carta di credito,343,0
+C101239,26,15,mensile,64.86,1,0,0,carta di credito,529,0
+C101240,41,2,annuale,35.82,1,1,0,bollettino postale,343,1
+C101241,25,22,biennale,34.22,1,0,0,carta di credito,181,0
+C101242,50,1,annuale,37.56,1,0,0,bollettino postale,256,0
+C101243,43,30,mensile,42.66,0,0,0,addebito SEPA,108,0
+C101244,58,80,mensile,54.98,0,0,0,bollettino postale,466,1
+C101245,43,169,mensile,52.51,1,0,0,bonifico,287,0
+C101246,54,68,mensile,48.08,0,0,0,bollettino postale,351,0
+C101247,40,76,mensile,44.16,0,1,0,addebito SEPA,401,0
+C101248,45,15,annuale,14.08,1,0,0,addebito SEPA,369,1
+C101249,80,7,mensile,52.22,1,0,0,bonifico,557,0
+C101250,27,44,mensile,51.14,1,0,1,bollettino postale,175,0
+C101251,42,89,mensile,38.18,0,2,0,carta di credito,135,0
+C101252,,16,mensile,34.87,0,1,0,carta di credito,505,0
+C101253,44,3,annuale,21.36,1,0,0,bollettino postale,86,0
+C101254,39,15,annuale,32.28,1,1,0,bollettino postale,337,0
+C101255,,49,annuale,31.01,1,0,0,addebito SEPA,35,0
+C101256,58,33,mensile,58.08,1,1,0,carta di credito,460,0
+C101257,25,3,mensile,50.09,1,0,0,bollettino postale,461,0
+C101258,42,3,mensile,42.8,1,2,0,bollettino postale,73,0
+C101259,57,18,mensile,50.48,1,0,0,bonifico,,0
+C101260,49,53,mensile,64.82,1,0,1,addebito SEPA,306,0
+C101261,18,15,mensile,54.81,0,0,0,carta di credito,206,0
+C101262,60,13,mensile,59.71,0,0,0,addebito SEPA,390,0
+C101263,32,3,mensile,63.87,1,0,0,bollettino postale,633,0
+C101264,51,26,mensile,45.79,1,0,0,carta di credito,370,0
+C101265,53,87,annuale,38.55,1,0,0,carta di credito,322,0
+C101266,52,10,mensile,56.04,1,0,0,bollettino postale,280,0
+C101267,60,53,mensile,63.15,0,1,0,bollettino postale,235,0
+C101268,37,161,mensile,68.35,0,0,0,addebito SEPA,463,0
+C101269,29,2,mensile,47.89,0,0,0,addebito SEPA,217,0
+C101270,52,9,mensile,40.63,1,0,0,carta di credito,427,0
+C101271,59,33,mensile,42.67,1,0,0,carta di credito,542,0
+C101272,53,56,annuale,21.59,0,1,0,carta di credito,73,0
+C101273,41,58,mensile,61.62,0,1,1,bonifico,390,0
+C101274,40,38,biennale,32.94,0,0,0,bollettino postale,186,0
+C101275,32,4,mensile,71.24,1,1,0,addebito SEPA,265,0
+C101276,26,24,biennale,24.14,1,0,0,carta di credito,284,0
+C101277,48,1,mensile,42.13,1,0,0,bonifico,183,0
+C101278,33,4,annuale,39.37,0,0,0,addebito SEPA,409,0
+C101279,34,13,annuale,21.86,1,2,0,carta di credito,232,0
+C101280,38,1,biennale,24.94,1,0,0,addebito SEPA,479,0
+C101281,38,5,mensile,50.98,1,1,0,carta di credito,124,0
+C101282,50,28,annuale,41.85,1,1,0,bollettino postale,178,0
+C101283,52,33,mensile,59.32,1,0,0,carta di credito,496,0
+C101284,50,62,mensile,60.31,1,0,1,bollettino postale,242,0
+C101285,38,23,mensile,57.39,1,0,1,bonifico,438,0
+C101286,37,17,annuale,31.56,1,0,0,bollettino postale,239,0
+C101287,62,55,mensile,59.67,1,2,0,bollettino postale,220,0
+C101288,24,71,mensile,62.58,1,0,0,bonifico,121,0
+C101289,51,9,mensile,65.15,1,1,0,carta di credito,207,0
+C101290,68,30,mensile,43.7,1,0,1,bonifico,345,0
+C101291,32,1,mensile,48.97,1,1,0,addebito SEPA,292,0
+C101292,48,4,biennale,17.22,1,0,0,carta di credito,514,0
+C101293,48,28,mensile,32.19,1,0,0,bollettino postale,118,0
+C101294,25,20,biennale,14.57,1,0,0,carta di credito,217,0
+C101295,37,35,mensile,53.21,1,0,0,carta di credito,256,0
+C101296,18,20,mensile,35.19,1,1,0,bonifico,74,0
+C101297,51,4,mensile,50.38,1,1,0,addebito SEPA,389,0
+C101298,30,25,biennale,30.3,1,0,0,bonifico,59,0
+C101299,56,5,annuale,35.73,0,0,0,bollettino postale,440,0
+C101300,48,5,biennale,26.77,0,0,0,bonifico,430,0
+C101301,29,21,mensile,48.94,1,0,0,bollettino postale,297,0
+C101302,33,53,mensile,43.8,1,1,0,carta di credito,276,0
+C101303,58,66,mensile,43.07,1,0,1,bollettino postale,368,0
+C101304,75,103,annuale,27.67,1,0,1,bollettino postale,315,0
+C101305,27,8,annuale,31.11,1,0,0,addebito SEPA,457,0
+C101306,,25,mensile,54.49,0,1,0,bonifico,409,0
+C101307,70,53,mensile,53.96,1,1,0,bollettino postale,357,0
+C101308,61,29,mensile,62.07,0,0,0,bonifico,349,0
+C101309,35,1,biennale,31.5,0,0,0,addebito SEPA,426,0
+C101310,38,15,mensile,54.46,1,0,0,carta di credito,322,0
+C101311,37,79,annuale,27.95,1,0,0,addebito SEPA,447,0
+C101312,41,41,mensile,40.46,0,1,0,carta di credito,311,0
+C101313,40,8,mensile,49.38,0,0,0,addebito SEPA,572,0
+C101314,53,35,mensile,52.53,1,0,2,bonifico,205,0
+C101315,67,10,mensile,50.73,1,1,0,carta di credito,718,0
+C101316,76,2,annuale,26.66,1,1,2,carta di credito,69,0
+C101317,41,40,annuale,32.05,1,0,0,bonifico,289,0
+C101318,50,23,biennale,23.94,1,4,0,bonifico,506,0
+C101319,62,16,biennale,36.12,1,0,0,carta di credito,298,0
+C101320,51,10,mensile,46.19,1,0,1,addebito SEPA,459,0
+C101321,50,3,biennale,27.03,1,1,0,bollettino postale,148,0
+C101322,57,13,mensile,49.48,0,0,1,bonifico,265,0
+C101323,26,33,mensile,43.74,0,1,0,addebito SEPA,230,0
+C101324,69,40,mensile,51.79,1,4,0,bonifico,166,0
+C101325,69,8,mensile,57.8,1,0,0,addebito SEPA,631,0
+C101326,25,141,annuale,21.09,1,0,0,bonifico,304,0
+C101327,70,20,biennale,27.83,1,0,0,carta di credito,502,0
+C101328,28,87,mensile,61.27,1,1,0,bollettino postale,352,0
+C101329,41,9,annuale,32.15,1,0,0,addebito SEPA,248,0
+C101330,42,101,mensile,49.28,0,0,0,bonifico,495,0
+C101331,51,9,mensile,58.25,1,0,0,bonifico,,0
+C101332,49,19,mensile,61.61,1,0,0,bollettino postale,353,0
+C101333,49,159,mensile,46.91,1,1,0,carta di credito,209,0
+C101334,67,17,mensile,58.42,0,0,1,bonifico,0,1
+C101335,67,50,mensile,43.23,1,0,0,bollettino postale,365,0
+C101336,59,4,mensile,40.59,1,0,1,addebito SEPA,275,1
+C101337,27,56,mensile,71.29,0,0,0,addebito SEPA,,0
+C101338,51,12,annuale,26.12,0,0,0,bonifico,521,0
+C101339,43,35,annuale,17.03,1,1,0,carta di credito,45,0
+C101340,42,4,mensile,49.37,1,0,0,bollettino postale,55,0
+C101341,38,85,mensile,50.91,1,0,1,bollettino postale,143,0
+C101342,40,20,mensile,44.56,0,0,0,carta di credito,197,0
+C101343,71,9,biennale,16.25,1,0,0,bollettino postale,134,0
+C101344,39,8,mensile,43.44,0,0,0,bollettino postale,107,0
+C101345,55,16,annuale,26.83,0,0,0,addebito SEPA,342,0
+C101346,51,15,mensile,53.75,1,0,0,addebito SEPA,390,0
+C101347,60,17,mensile,39.86,1,0,1,addebito SEPA,367,0
+C101348,33,3,mensile,53.73,0,0,0,bollettino postale,297,0
+C101349,22,9,mensile,38.83,0,0,0,carta di credito,597,0
+C101350,61,35,mensile,47.17,0,0,0,bollettino postale,345,0
+C101351,36,66,annuale,32.64,1,0,0,bollettino postale,392,0
+C101352,41,15,annuale,38.33,1,1,0,carta di credito,424,0
+C101353,53,24,mensile,59.38,0,0,0,carta di credito,323,0
+C101354,52,2,mensile,59.91,1,0,0,bonifico,230,0
+C101355,43,6,annuale,35.79,1,0,0,bollettino postale,141,0
+C101356,33,14,mensile,47.44,1,0,1,addebito SEPA,198,0
+C101357,29,13,mensile,46.64,1,0,1,carta di credito,436,0
+C101358,19,3,mensile,49.43,1,0,0,addebito SEPA,0,0
+C101359,30,32,mensile,43.86,1,1,0,bollettino postale,322,0
+C101360,46,25,mensile,55.52,0,0,0,addebito SEPA,325,0
+C101361,38,21,biennale,14.47,1,0,0,bollettino postale,452,0
+C101362,36,33,annuale,25.89,1,1,0,addebito SEPA,218,0
+C101363,63,2,mensile,46.52,1,1,1,bonifico,498,0
+C101364,64,9,mensile,55.82,1,0,0,carta di credito,526,0
+C101365,43,98,mensile,47.09,1,0,0,bollettino postale,426,0
+C101366,24,1,annuale,34.9,1,0,0,bollettino postale,341,0
+C101367,33,52,biennale,14.96,0,4,0,carta di credito,206,1
+C101368,69,13,biennale,24.63,1,0,0,bollettino postale,378,0
+C101369,64,42,annuale,40.46,1,0,0,bollettino postale,517,0
+C101370,36,17,mensile,53.77,1,0,0,addebito SEPA,547,0
+C101371,42,39,mensile,51.59,0,0,0,bonifico,432,0
+C101372,45,21,mensile,56.03,1,0,0,carta di credito,148,0
+C101373,25,40,biennale,24.33,1,0,0,addebito SEPA,407,0
+C101374,33,2,annuale,9.9,1,2,0,bonifico,439,0
+C101375,29,8,mensile,58.69,1,1,0,bollettino postale,404,0
+C101376,32,14,mensile,64.21,1,0,0,carta di credito,331,0
+C101377,41,10,mensile,56.65,1,0,0,bollettino postale,123,0
+C101378,29,67,biennale,21.7,1,1,0,bollettino postale,350,0
+C101379,27,56,mensile,47.32,1,0,0,bollettino postale,295,0
+C101380,57,9,mensile,37.5,1,0,0,addebito SEPA,229,0
+C101381,41,26,mensile,57.05,1,1,0,addebito SEPA,500,0
+C101382,61,7,mensile,64.84,1,1,0,addebito SEPA,146,0
+C101383,58,26,mensile,61.9,1,1,1,carta di credito,476,0
+C101384,21,81,annuale,32.51,1,0,0,bonifico,312,0
+C101385,26,75,mensile,50.49,1,0,0,addebito SEPA,257,0
+C101386,38,47,mensile,41.57,1,1,0,bollettino postale,340,0
+C101387,58,14,mensile,61.23,1,0,0,bollettino postale,80,0
+C101388,19,61,mensile,41.25,0,0,0,bonifico,389,0
+C101389,49,35,mensile,48.88,1,2,0,bonifico,243,0
+C101390,64,68,mensile,42.65,1,0,0,bonifico,345,0
+C101391,32,2,mensile,42.51,0,0,0,carta di credito,364,0
+C101392,50,24,biennale,18.34,1,0,0,addebito SEPA,452,0
+C101393,64,8,mensile,50.61,1,0,0,addebito SEPA,510,0
+C101394,59,3,annuale,31.05,1,2,0,addebito SEPA,481,1
+C101395,59,2,mensile,61.25,1,0,0,bonifico,426,0
+C101396,50,49,mensile,60.68,1,0,0,bonifico,384,0
+C101397,59,33,mensile,41.4,1,0,1,addebito SEPA,252,0
+C101398,40,68,mensile,53.85,1,0,0,carta di credito,142,0
+C101399,45,3,mensile,44.56,0,1,0,carta di credito,440,0
+C101400,51,15,mensile,51.01,0,1,0,bollettino postale,249,0
+C101401,45,7,mensile,46.9,0,0,0,bonifico,523,0
+C101402,30,25,biennale,26.42,1,0,2,bonifico,496,0
+C101403,36,11,mensile,60.33,0,0,0,carta di credito,294,0
+C101404,18,28,annuale,30.47,1,0,0,bonifico,301,0
+C101405,41,15,mensile,35.02,1,0,0,bonifico,,0
+C101406,50,20,biennale,26.04,0,0,0,bonifico,174,0
+C101407,53,3,annuale,31.66,1,0,1,bollettino postale,255,1
+C101408,51,4,biennale,28.98,0,0,0,bollettino postale,240,0
+C101409,49,15,mensile,51.29,1,1,0,carta di credito,361,0
+C101410,21,52,mensile,52.02,0,0,2,addebito SEPA,272,0
+C101411,25,94,annuale,27.34,1,0,0,bonifico,246,0
+C101412,43,21,annuale,31.77,1,1,0,carta di credito,296,0
+C101413,45,11,mensile,42.69,0,0,1,addebito SEPA,332,0
+C101414,32,24,mensile,49.75,1,0,0,carta di credito,351,0
+C101415,55,18,mensile,48.96,1,0,2,bonifico,310,0
+C101416,53,20,annuale,23.55,1,0,0,addebito SEPA,172,0
+C101417,41,19,mensile,64.98,0,0,0,addebito SEPA,511,0
+C101418,27,75,mensile,55.7,1,0,0,bollettino postale,116,0
+C101419,33,49,biennale,13.02,1,0,0,bonifico,137,0
+C101420,33,17,annuale,23.66,0,3,0,addebito SEPA,271,0
+C101421,25,26,mensile,58.22,1,2,0,bonifico,345,0
+C101422,49,43,mensile,49.34,0,0,0,carta di credito,547,0
+C101423,46,93,mensile,36.51,1,0,0,bonifico,267,0
+C101424,22,9,mensile,45.58,1,2,1,addebito SEPA,397,0
+C101425,47,8,biennale,25.57,0,0,0,addebito SEPA,198,0
+C101426,65,52,annuale,27.94,1,0,0,bollettino postale,448,0
+C101427,55,11,mensile,48.72,1,0,0,addebito SEPA,253,0
+C101428,38,19,mensile,55.33,0,0,0,bollettino postale,325,1
+C101429,63,25,mensile,44.2,1,0,0,addebito SEPA,457,0
+C101430,43,13,mensile,52.1,0,0,0,bonifico,452,0
+C101431,33,1,mensile,45.2,0,1,0,addebito SEPA,287,0
+C101432,36,34,mensile,47.78,1,2,0,carta di credito,342,0
+C101433,49,14,mensile,53.22,0,1,1,addebito SEPA,602,0
+C101434,56,4,biennale,25.26,0,0,0,bonifico,346,0
+C101435,44,52,mensile,61.5,1,0,0,bollettino postale,311,0
+C101436,56,33,biennale,23.27,1,1,0,bonifico,267,0
+C101437,52,32,mensile,44.61,1,1,0,bonifico,504,0
+C101438,60,40,mensile,58.07,1,0,0,carta di credito,563,0
+C101439,35,5,biennale,24.89,1,0,1,bonifico,491,0
+C101440,41,7,mensile,74.69,1,0,1,carta di credito,302,0
+C101441,57,10,annuale,28.87,1,0,0,carta di credito,88,0
+C101442,35,42,biennale,28.61,1,0,0,bollettino postale,428,0
+C101443,61,4,mensile,42.52,0,0,0,bonifico,304,0
+C101444,18,51,mensile,51.85,1,2,0,carta di credito,412,0
+C101445,51,22,annuale,20.38,1,0,0,bonifico,148,0
+C101446,37,20,annuale,20.51,1,0,0,addebito SEPA,355,0
+C101447,18,15,mensile,61.54,1,0,0,bollettino postale,210,0
+C101448,25,51,mensile,44.88,1,0,1,bonifico,179,0
+C101449,51,3,mensile,47.73,0,1,0,carta di credito,139,0
+C101450,60,37,biennale,23.39,1,0,0,bollettino postale,203,0
+C101451,53,43,mensile,38.82,1,0,0,addebito SEPA,461,0
+C101452,43,13,mensile,54.58,1,0,0,carta di credito,331,0
+C101453,50,20,mensile,58.6,1,1,1,bollettino postale,194,0
+C101454,63,69,biennale,32.15,0,0,0,carta di credito,331,0
+C101455,53,94,mensile,48.68,1,0,0,bonifico,463,0
+C101456,61,3,annuale,14.69,1,0,0,addebito SEPA,485,0
+C101457,33,34,annuale,19.49,1,0,0,bollettino postale,312,0
+C101458,28,3,mensile,51.86,1,0,0,addebito SEPA,776,0
+C101459,69,178,mensile,50.58,1,0,0,bonifico,266,0
+C101460,49,104,annuale,25.89,1,1,1,bollettino postale,309,0
+C101461,37,18,biennale,37.76,1,0,0,bollettino postale,396,0
+C101462,54,9,biennale,41.13,0,1,0,bollettino postale,342,0
+C101463,26,1,mensile,50.73,0,0,0,bonifico,512,0
+C101464,43,56,mensile,51.58,0,2,0,bollettino postale,117,0
+C101465,74,22,mensile,71.65,0,0,0,carta di credito,269,0
+C101466,36,121,mensile,51.77,1,0,0,addebito SEPA,410,0
+C101467,34,3,biennale,22.08,1,0,0,addebito SEPA,221,0
+C101468,,40,mensile,50.62,0,0,0,bonifico,322,0
+C101469,51,8,mensile,60.23,1,3,1,bonifico,110,1
+C101470,25,13,annuale,26.97,0,0,0,bonifico,212,0
+C101471,26,8,biennale,25.9,1,0,0,carta di credito,374,0
+C101472,41,7,mensile,62.76,1,1,0,addebito SEPA,350,0
+C101473,31,10,annuale,22.31,1,0,0,addebito SEPA,63,0
+C101474,52,15,mensile,44.62,1,1,0,addebito SEPA,414,0
+C101475,63,25,annuale,32.99,0,0,1,bollettino postale,147,0
+C101476,40,7,mensile,47.66,0,0,0,carta di credito,84,0
+C101477,57,40,mensile,61.76,1,1,0,addebito SEPA,398,0
+C101478,63,9,mensile,55.92,0,0,0,carta di credito,420,0
+C101479,60,3,mensile,58.35,0,0,0,carta di credito,442,1
+C101480,46,43,mensile,59.6,1,0,0,carta di credito,314,1
+C101481,47,37,annuale,25.05,0,2,0,bollettino postale,220,0
+C101482,37,34,mensile,51.35,1,0,0,carta di credito,262,0
+C101483,46,7,mensile,50.43,0,1,0,bonifico,394,0
+C101484,51,4,mensile,52.39,1,0,0,carta di credito,417,0
+C101485,48,34,mensile,50.36,1,0,0,addebito SEPA,77,0
+C101486,53,9,mensile,59.49,1,0,0,addebito SEPA,205,0
+C101487,69,6,mensile,43.95,1,0,0,carta di credito,370,0
+C101488,71,3,mensile,63.49,0,1,0,carta di credito,181,0
+C101489,49,3,mensile,48.98,1,1,0,bollettino postale,457,0
+C101490,51,49,mensile,58.34,0,1,0,carta di credito,240,0
+C101491,36,34,mensile,55.47,0,0,0,addebito SEPA,218,0
+C101492,41,20,mensile,32.79,1,0,0,bonifico,406,0
+C101493,47,2,mensile,43.59,1,0,0,carta di credito,223,0
+C101494,43,37,mensile,60.46,0,1,0,bollettino postale,387,1
+C101495,43,67,mensile,39.4,0,0,0,carta di credito,354,0
+C101496,56,32,mensile,65.99,0,0,0,bollettino postale,403,0
+C101497,33,63,mensile,47.82,1,0,0,bollettino postale,203,0
+C101498,53,50,mensile,50.85,1,0,0,bonifico,155,0
+C101499,62,19,annuale,15.85,1,0,1,bollettino postale,356,0
+C101500,28,5,annuale,13.38,1,0,0,carta di credito,347,0
+C101501,65,32,annuale,42.29,1,1,0,bollettino postale,344,0
+C101502,49,51,mensile,53.45,1,1,1,bollettino postale,415,0
+C101503,63,47,mensile,54.36,1,3,1,carta di credito,456,1
+C101504,32,7,biennale,18.07,1,0,0,bollettino postale,474,0
+C101505,42,3,biennale,27.54,0,0,0,carta di credito,298,0
+C101506,46,29,mensile,46.06,1,0,0,carta di credito,,0
+C101507,41,21,mensile,55.2,0,0,0,addebito SEPA,268,0
+C101508,74,43,mensile,41.14,1,2,0,carta di credito,241,0
+C101509,46,100,mensile,50.95,1,1,0,bollettino postale,301,0
+C101510,38,1,annuale,15.8,1,1,0,carta di credito,407,1
+C101511,33,18,biennale,35.41,1,0,0,carta di credito,366,0
+C101512,18,58,mensile,53.71,1,0,0,carta di credito,633,0
+C101513,44,46,mensile,40.79,1,4,0,bollettino postale,415,0
+C101514,45,33,mensile,54.95,1,0,0,carta di credito,171,0
+C101515,44,66,mensile,59.71,0,0,0,bollettino postale,350,0
+C101516,33,6,mensile,56.0,1,0,0,addebito SEPA,100,0
+C101517,41,1,mensile,57.1,0,0,0,carta di credito,194,0
+C101518,23,30,annuale,16.27,1,0,0,addebito SEPA,143,0
+C101519,56,114,annuale,18.15,0,0,1,bollettino postale,139,1
+C101520,56,19,mensile,34.85,1,1,0,carta di credito,294,0
+C101521,38,64,mensile,50.67,0,2,0,addebito SEPA,394,0
+C101522,43,2,biennale,29.09,1,0,0,bollettino postale,450,0
+C101523,70,64,mensile,39.7,1,0,0,addebito SEPA,641,0
+C101524,63,22,biennale,28.66,1,0,0,carta di credito,240,0
+C101525,38,45,mensile,53.06,1,2,1,addebito SEPA,254,0
+C101526,81,9,mensile,50.89,1,1,0,bollettino postale,,0
+C101527,35,37,mensile,47.17,1,1,0,bollettino postale,474,0
+C101528,36,10,mensile,46.81,1,2,0,bollettino postale,174,0
+C101529,48,65,mensile,43.23,0,0,0,carta di credito,441,0
+C101530,46,52,annuale,42.02,0,0,0,carta di credito,170,0
+C101531,48,45,annuale,27.76,0,1,0,carta di credito,494,0
+C101532,42,36,mensile,67.55,1,1,0,bonifico,430,0
+C101533,,46,mensile,52.67,0,0,0,bonifico,410,0
+C101534,18,90,annuale,38.52,1,0,0,addebito SEPA,481,0
+C101535,68,7,mensile,63.4,1,0,0,carta di credito,539,0
+C101536,38,37,mensile,43.76,0,1,1,bonifico,245,0
+C101537,52,60,annuale,9.9,1,0,0,bollettino postale,509,0
+C101538,67,73,mensile,55.22,0,0,0,addebito SEPA,397,0
+C101539,53,95,annuale,16.74,1,0,1,bonifico,264,1
+C101540,26,27,mensile,54.13,0,2,0,bonifico,503,1
+C101541,48,7,mensile,38.38,0,0,0,addebito SEPA,376,0
+C101542,50,19,biennale,18.96,1,0,0,bollettino postale,102,0
+C101543,41,18,mensile,59.92,0,0,0,addebito SEPA,483,0
+C101544,42,41,mensile,49.06,1,0,1,carta di credito,212,0
+C101545,33,1,mensile,50.27,1,1,0,bonifico,498,0
+C101546,45,9,mensile,44.36,0,0,0,addebito SEPA,321,0
+C101547,31,6,mensile,52.25,1,1,0,addebito SEPA,331,0
+C101548,57,6,mensile,63.36,1,0,0,bonifico,511,0
+C101549,34,33,mensile,42.16,1,1,1,bollettino postale,420,0
+C101550,50,71,mensile,62.58,1,0,0,bonifico,210,0
+C101551,76,41,mensile,59.22,1,0,0,bonifico,284,0
+C101552,33,35,mensile,53.23,1,0,0,bollettino postale,289,0
+C101553,58,19,mensile,58.46,0,0,0,bonifico,218,0
+C101554,48,84,biennale,16.68,1,1,1,bollettino postale,330,0
+C101555,57,21,mensile,53.44,0,0,0,bonifico,211,0
+C101556,70,41,annuale,32.04,1,0,0,bonifico,307,0
+C101557,62,44,biennale,22.45,0,0,0,addebito SEPA,235,0
+C101558,43,66,mensile,52.85,0,0,0,bollettino postale,380,0
+C101559,65,37,mensile,55.95,1,0,0,bollettino postale,320,0
+C101560,53,29,mensile,66.71,0,0,0,bonifico,620,0
+C101561,39,14,biennale,13.06,0,1,2,bollettino postale,396,0
+C101562,73,28,biennale,26.89,1,1,1,bonifico,52,0
+C101563,39,15,mensile,43.47,1,0,0,carta di credito,475,0
+C101564,59,49,mensile,47.69,1,5,0,addebito SEPA,462,1
+C101565,22,32,mensile,58.79,1,1,0,bonifico,388,0
+C101566,71,74,annuale,37.66,1,0,2,bonifico,230,0
+C101567,61,45,mensile,67.35,1,0,0,addebito SEPA,358,0
+C101568,43,33,annuale,33.72,0,0,1,carta di credito,562,0
+C101569,45,3,annuale,9.9,1,2,0,bollettino postale,551,0
+C101570,67,12,annuale,37.18,1,0,0,bonifico,335,0
+C101571,28,43,mensile,53.62,0,0,0,bonifico,36,0
+C101572,31,13,mensile,49.32,1,0,0,bollettino postale,576,0
+C101573,32,14,mensile,62.53,0,2,0,carta di credito,168,0
+C101574,38,6,mensile,57.12,1,1,0,carta di credito,408,1
+C101575,33,39,biennale,23.94,1,1,1,carta di credito,456,0
+C101576,35,6,mensile,47.22,1,1,1,carta di credito,252,0
+C101577,60,48,biennale,9.9,0,0,0,addebito SEPA,304,0
+C101578,48,23,mensile,51.82,0,0,0,bollettino postale,125,0
+C101579,61,15,mensile,57.32,1,1,0,addebito SEPA,401,1
+C101580,75,8,mensile,54.73,1,0,0,addebito SEPA,683,0
+C101581,46,4,mensile,51.88,1,0,0,bonifico,629,0
+C101582,59,106,annuale,37.12,0,0,0,addebito SEPA,440,0
+C101583,49,18,mensile,46.36,0,1,0,bollettino postale,351,1
+C101584,43,1,biennale,27.93,1,1,1,addebito SEPA,215,1
+C101585,54,46,annuale,40.97,1,0,0,carta di credito,389,0
+C101586,37,16,annuale,28.53,1,0,1,carta di credito,393,0
+C101587,27,11,mensile,48.5,0,1,1,bollettino postale,88,0
+C101588,41,101,mensile,53.13,1,0,1,bollettino postale,261,0
+C101589,44,169,mensile,55.71,1,1,0,bollettino postale,142,0
+C101590,43,66,biennale,20.13,1,1,1,bonifico,343,0
+C101591,51,4,biennale,30.5,1,0,0,addebito SEPA,367,0
+C101592,29,3,mensile,54.75,1,0,0,carta di credito,225,0
+C101593,27,12,biennale,28.41,1,1,0,bollettino postale,49,0
+C101594,52,84,mensile,33.33,0,0,0,bollettino postale,98,0
+C101595,56,10,annuale,40.5,1,3,0,bonifico,231,0
+C101596,60,51,mensile,67.4,0,0,0,bollettino postale,55,0
+C101597,52,11,annuale,22.08,0,0,0,carta di credito,374,0
+C101598,30,17,mensile,58.65,1,0,0,bollettino postale,278,0
+C101599,60,21,mensile,65.93,1,0,0,addebito SEPA,372,0
+C101600,75,19,mensile,53.78,0,1,0,carta di credito,470,0
+C101601,46,4,mensile,50.09,0,0,0,carta di credito,,0
+C101602,40,10,mensile,61.38,0,0,0,addebito SEPA,323,0
+C101603,49,23,mensile,42.89,0,0,0,bonifico,366,0
+C101604,47,61,mensile,43.22,1,0,0,addebito SEPA,90,0
+C101605,57,25,biennale,33.37,1,0,0,carta di credito,211,0
+C101606,49,26,biennale,12.98,0,0,0,bollettino postale,78,0
+C101607,65,17,mensile,62.28,0,0,0,addebito SEPA,232,0
+C101608,44,10,biennale,26.01,1,0,0,carta di credito,193,0
+C101609,56,39,mensile,57.64,1,0,0,carta di credito,228,0
+C101610,43,54,mensile,57.78,1,0,1,carta di credito,123,1
+C101611,18,1,mensile,50.37,1,0,0,bonifico,342,0
+C101612,52,26,mensile,58.05,1,0,0,bonifico,316,0
+C101613,25,18,biennale,21.84,0,0,0,carta di credito,86,0
+C101614,34,18,mensile,32.0,1,1,0,addebito SEPA,362,0
+C101615,43,98,mensile,51.72,1,0,0,addebito SEPA,157,0
+C101616,45,54,mensile,70.84,1,1,0,bonifico,455,0
+C101617,32,11,annuale,13.54,1,0,0,bollettino postale,159,0
+C101618,34,19,mensile,54.45,1,2,0,carta di credito,249,0
+C101619,52,3,annuale,32.74,1,0,0,carta di credito,0,0
+C101620,36,21,mensile,56.12,1,1,0,addebito SEPA,225,0
+C101621,28,40,mensile,53.19,1,0,0,carta di credito,273,0
+C101622,29,53,mensile,27.18,1,1,3,addebito SEPA,442,0
+C101623,83,32,biennale,15.9,1,0,1,bollettino postale,75,0
+C101624,18,17,mensile,57.82,0,1,0,bonifico,344,0
+C101625,25,51,mensile,58.44,0,0,0,bonifico,192,0
+C101626,35,1,mensile,57.68,1,1,1,carta di credito,457,1
+C101627,48,15,biennale,27.5,1,2,0,addebito SEPA,302,0
+C101628,47,33,mensile,53.64,0,0,0,bollettino postale,428,0
+C101629,21,7,mensile,53.73,1,0,0,carta di credito,267,1
+C101630,46,2,mensile,58.98,0,0,0,carta di credito,260,0
+C101631,43,49,mensile,38.72,1,2,0,bollettino postale,445,0
+C101632,51,1,mensile,67.89,1,0,0,carta di credito,265,0
+C101633,50,22,mensile,52.11,1,0,0,carta di credito,336,0
+C101634,44,32,annuale,38.66,1,0,0,addebito SEPA,286,0
+C101635,57,32,mensile,48.74,1,0,1,bonifico,405,0
+C101636,49,5,mensile,58.37,1,1,0,addebito SEPA,355,0
+C101637,50,48,biennale,23.87,1,1,0,carta di credito,632,0
+C101638,57,1,annuale,36.14,1,0,0,carta di credito,551,0
+C101639,38,7,biennale,26.4,1,0,0,addebito SEPA,410,0
+C101640,47,23,mensile,45.19,0,1,0,addebito SEPA,422,0
+C101641,27,13,biennale,24.46,1,0,0,bonifico,521,0
+C101642,32,4,mensile,47.62,1,0,0,bollettino postale,542,1
+C101643,47,46,mensile,56.67,1,0,0,addebito SEPA,558,0
+C101644,44,61,mensile,55.56,1,1,0,carta di credito,386,0
+C101645,27,5,mensile,43.86,0,0,1,bollettino postale,339,0
+C101646,81,3,mensile,46.26,1,0,0,bollettino postale,213,0
+C101647,18,26,mensile,53.97,1,0,0,addebito SEPA,326,0
+C101648,53,50,mensile,56.25,1,0,0,bonifico,390,0
+C101649,87,1,mensile,44.85,0,0,0,carta di credito,335,0
+C101650,32,12,annuale,27.03,1,0,0,bonifico,319,0
+C101651,59,37,mensile,56.34,1,0,0,bonifico,475,0
+C101652,67,40,annuale,19.21,1,0,0,carta di credito,381,0
+C101653,45,3,annuale,27.15,1,1,0,carta di credito,398,0
+C101654,32,88,mensile,45.08,1,0,1,bollettino postale,129,0
+C101655,56,48,mensile,51.64,0,0,0,carta di credito,241,0
+C101656,38,59,mensile,50.49,0,3,0,bollettino postale,275,1
+C101657,29,5,annuale,26.49,1,0,0,carta di credito,218,0
+C101658,76,203,mensile,50.57,1,0,0,addebito SEPA,291,0
+C101659,51,6,mensile,43.27,1,1,0,carta di credito,333,0
+C101660,57,12,mensile,55.05,0,0,0,addebito SEPA,316,0
+C101661,31,10,mensile,58.88,1,0,0,bollettino postale,450,0
+C101662,26,12,mensile,48.38,1,0,0,bonifico,290,0
+C101663,46,14,mensile,52.22,1,3,1,addebito SEPA,651,1
+C101664,58,24,biennale,9.9,1,0,0,bollettino postale,,0
+C101665,31,28,mensile,50.56,1,2,0,bollettino postale,310,0
+C101666,44,20,mensile,56.03,0,0,0,bonifico,316,0
+C101667,52,3,mensile,57.7,1,1,1,bonifico,236,0
+C101668,46,1,mensile,49.82,0,0,0,bollettino postale,259,0
+C101669,62,65,mensile,48.19,0,5,0,bonifico,182,1
+C101670,44,28,annuale,12.07,0,3,0,carta di credito,273,0
+C101671,,71,mensile,60.33,0,0,0,carta di credito,504,0
+C101672,54,70,annuale,32.39,1,1,0,carta di credito,161,0
+C101673,65,13,mensile,50.48,1,2,0,bollettino postale,274,0
+C101674,33,9,mensile,57.6,1,1,0,addebito SEPA,358,0
+C101675,47,6,mensile,62.66,0,0,0,addebito SEPA,262,0
+C101676,39,27,mensile,46.56,0,0,0,addebito SEPA,68,0
+C101677,24,15,mensile,63.12,1,0,0,bollettino postale,413,0
+C101678,21,33,annuale,40.13,1,0,2,bollettino postale,534,0
+C101679,42,38,annuale,40.24,1,1,0,bonifico,344,0
+C101680,54,9,annuale,23.81,0,1,0,bonifico,433,0
+C101681,47,99,mensile,45.33,0,0,0,addebito SEPA,523,1
+C101682,55,5,mensile,46.09,1,0,0,bollettino postale,283,0
+C101683,37,9,mensile,44.89,1,0,0,carta di credito,114,0
+C101684,48,147,mensile,56.96,1,0,1,bonifico,179,0
+C101685,30,23,annuale,39.03,1,0,1,bonifico,443,1
+C101686,49,12,mensile,55.28,1,1,0,carta di credito,600,0
+C101687,38,13,mensile,58.82,1,0,0,carta di credito,406,0
+C101688,59,65,mensile,51.69,1,0,0,bollettino postale,333,0
+C101689,46,35,mensile,39.41,1,2,0,bollettino postale,300,0
+C101690,72,4,mensile,54.43,1,0,0,addebito SEPA,212,0
+C101691,26,80,annuale,26.66,1,1,0,carta di credito,482,0
+C101692,58,49,mensile,60.33,1,0,1,addebito SEPA,267,0
+C101693,62,6,annuale,29.51,1,0,0,carta di credito,289,0
+C101694,60,16,annuale,34.81,1,0,0,bonifico,420,0
+C101695,61,27,biennale,19.56,1,2,0,addebito SEPA,412,0
+C101696,71,5,mensile,50.73,1,1,0,bollettino postale,393,1
+C101697,49,4,mensile,65.51,1,0,0,addebito SEPA,468,0
+C101698,61,46,mensile,49.81,1,1,0,bonifico,602,0
+C101699,35,35,mensile,60.74,1,1,0,addebito SEPA,399,0
+C101700,82,3,biennale,22.51,1,0,1,bonifico,217,0
+C101701,79,34,annuale,38.74,1,1,0,carta di credito,439,0
+C101702,51,17,annuale,23.97,1,1,0,addebito SEPA,332,0
+C101703,51,1,annuale,20.18,0,1,0,carta di credito,328,0
+C101704,42,1,mensile,63.96,1,0,0,carta di credito,313,1
+C101705,26,26,mensile,55.89,0,0,2,carta di credito,253,0
+C101706,23,44,mensile,50.1,1,0,0,carta di credito,251,0
+C101707,56,5,mensile,53.46,0,0,0,bollettino postale,174,0
+C101708,32,22,mensile,58.43,0,0,0,bonifico,587,0
+C101709,47,47,biennale,29.14,0,0,1,carta di credito,505,1
+C101710,48,138,mensile,56.96,0,2,0,bonifico,254,0
+C101711,18,1,mensile,44.49,0,0,1,bonifico,316,0
+C101712,32,84,mensile,48.69,1,0,1,bonifico,121,0
+C101713,56,16,annuale,30.55,1,1,0,addebito SEPA,299,0
+C101714,18,11,mensile,42.22,1,0,0,addebito SEPA,97,0
+C101715,,26,mensile,50.1,0,0,0,addebito SEPA,205,0
+C101716,35,2,mensile,48.42,1,0,1,carta di credito,246,0
+C101717,36,6,annuale,31.75,0,0,0,bonifico,256,1
+C101718,18,38,mensile,40.32,1,0,0,carta di credito,292,0
+C101719,63,12,mensile,52.7,1,1,0,addebito SEPA,230,0
+C101720,68,1,biennale,9.9,1,0,0,carta di credito,529,0
+C101721,,15,annuale,15.97,0,0,0,bollettino postale,607,0
+C101722,66,23,mensile,42.09,0,0,0,bonifico,180,0
+C101723,33,32,mensile,52.72,1,0,0,addebito SEPA,332,0
+C101724,34,13,mensile,54.15,1,1,0,addebito SEPA,215,0
+C101725,69,164,biennale,25.34,1,1,0,carta di credito,297,0
+C101726,50,12,mensile,52.07,1,0,0,bonifico,417,0
+C101727,47,73,mensile,47.74,1,1,1,bonifico,594,0
+C101728,44,7,mensile,44.61,1,0,1,bollettino postale,405,1
+C101729,18,15,annuale,34.17,1,0,0,addebito SEPA,103,0
+C101730,50,75,annuale,9.9,1,0,0,carta di credito,105,0
+C101731,54,19,mensile,57.15,0,2,1,bollettino postale,294,0
+C101732,66,27,mensile,53.46,0,0,0,bonifico,399,0
+C101733,66,7,mensile,68.67,1,1,0,addebito SEPA,415,0
+C101734,76,29,annuale,29.94,0,0,1,addebito SEPA,432,0
+C101735,31,13,mensile,50.85,1,0,0,carta di credito,285,0
+C101736,61,22,biennale,17.71,0,0,0,carta di credito,462,0
+C101737,23,2,annuale,21.92,1,0,0,addebito SEPA,0,1
+C101738,23,5,mensile,46.87,1,0,0,addebito SEPA,352,0
+C101739,57,14,biennale,27.04,1,0,0,carta di credito,109,0
+C101740,39,4,mensile,45.1,1,0,0,bonifico,396,0
+C101741,41,1,mensile,56.59,1,0,0,bonifico,271,0
+C101742,47,89,mensile,45.2,1,0,0,bonifico,475,0
+C101743,18,24,annuale,37.13,1,0,0,bollettino postale,254,0
+C101744,50,30,mensile,55.72,1,0,0,bonifico,473,0
+C101745,56,18,biennale,24.6,0,3,1,addebito SEPA,399,1
+C101746,65,1,mensile,63.55,1,0,2,bollettino postale,179,0
+C101747,58,14,mensile,62.64,1,1,0,bonifico,438,0
+C101748,46,2,mensile,59.15,1,0,0,addebito SEPA,710,0
+C101749,63,1,mensile,52.67,1,1,0,addebito SEPA,180,0
+C101750,28,32,mensile,58.45,1,2,0,bonifico,221,0
+C101751,36,29,annuale,19.19,1,1,0,bollettino postale,232,0
+C101752,36,39,annuale,30.41,1,0,1,addebito SEPA,295,0
+C101753,57,6,annuale,33.55,1,0,0,bonifico,377,0
+C101754,35,7,mensile,63.51,1,0,0,bollettino postale,68,0
+C101755,49,22,mensile,39.76,1,0,0,carta di credito,254,0
+C101756,51,23,biennale,19.36,1,0,0,addebito SEPA,0,0
+C101757,42,110,mensile,57.1,1,0,0,bollettino postale,448,0
+C101758,34,13,mensile,49.35,0,0,0,bonifico,329,0
+C101759,61,108,biennale,11.93,1,0,0,carta di credito,470,0
+C101760,42,33,biennale,25.26,1,0,0,bollettino postale,213,0
+C101761,41,37,mensile,59.05,1,0,0,carta di credito,283,0
+C101762,30,5,annuale,32.7,1,0,0,addebito SEPA,390,0
+C101763,70,12,mensile,58.62,1,0,0,bollettino postale,332,0
+C101764,48,24,mensile,54.89,0,0,0,carta di credito,273,0
+C101765,44,56,annuale,20.4,1,0,0,bollettino postale,264,0
+C101766,60,100,biennale,9.9,1,0,0,bollettino postale,373,0
+C101767,69,7,annuale,30.58,1,0,0,carta di credito,305,0
+C101768,24,3,mensile,38.62,1,4,0,carta di credito,444,1
+C101769,66,9,annuale,31.25,0,1,2,bollettino postale,367,1
+C101770,66,36,biennale,17.47,0,0,0,carta di credito,341,0
+C101771,56,29,mensile,58.8,0,0,0,bollettino postale,185,0
+C101772,52,3,annuale,19.79,0,0,0,carta di credito,350,0
+C101773,22,13,mensile,59.49,1,0,0,addebito SEPA,190,0
+C101774,56,11,biennale,23.97,1,0,0,bonifico,510,0
+C101775,19,22,mensile,52.93,1,0,0,addebito SEPA,244,1
+C101776,26,6,annuale,22.18,1,0,0,bollettino postale,521,0
+C101777,52,3,mensile,47.96,1,0,0,carta di credito,383,0
+C101778,68,65,biennale,35.62,1,1,0,bollettino postale,295,0
+C101779,36,49,mensile,44.42,1,1,0,bollettino postale,384,0
+C101780,74,28,mensile,46.64,1,0,3,bollettino postale,624,0
+C101781,37,9,biennale,24.1,1,0,0,bollettino postale,270,1
+C101782,54,18,biennale,25.37,1,0,0,bollettino postale,231,0
+C101783,75,20,annuale,24.78,1,0,0,addebito SEPA,543,0
+C101784,47,2,biennale,36.42,1,0,1,addebito SEPA,325,0
+C101785,45,71,mensile,58.97,1,0,0,bonifico,217,0
+C101786,54,42,annuale,31.03,1,0,1,carta di credito,310,0
+C101787,59,85,mensile,50.34,1,0,0,bollettino postale,246,0
+C101788,66,48,mensile,46.12,0,0,0,carta di credito,306,0
+C101789,42,14,annuale,32.27,1,0,0,addebito SEPA,199,0
+C101790,71,32,mensile,54.71,1,1,0,bonifico,219,0
+C101791,58,39,mensile,38.17,0,0,0,bonifico,387,0
+C101792,33,30,mensile,32.45,1,0,0,addebito SEPA,276,0
+C101793,53,96,mensile,41.47,1,0,0,bollettino postale,35,0
+C101794,61,1,biennale,9.9,0,3,0,bollettino postale,342,1
+C101795,50,25,annuale,30.35,0,0,0,bollettino postale,333,0
+C101796,44,15,mensile,51.5,1,0,0,bonifico,356,0
+C101797,32,15,mensile,45.24,0,0,0,carta di credito,350,0
+C101798,59,41,mensile,57.78,0,0,0,carta di credito,305,0
+C101799,42,4,annuale,25.08,1,0,0,addebito SEPA,411,1
+C101800,61,12,mensile,53.52,1,1,0,bonifico,245,0
+C101801,59,6,biennale,29.98,1,0,0,bonifico,444,0
+C101802,73,23,mensile,50.3,1,0,0,carta di credito,256,0
+C101803,58,38,mensile,57.44,0,0,0,bollettino postale,426,0
+C101804,31,9,mensile,39.24,1,0,0,addebito SEPA,360,0
+C101805,18,13,biennale,18.67,1,0,0,bonifico,86,0
+C101806,45,9,biennale,42.12,1,0,1,carta di credito,332,1
+C101807,39,9,annuale,34.01,0,1,0,carta di credito,214,0
+C101808,31,139,mensile,31.17,1,0,0,addebito SEPA,434,0
+C101809,49,23,annuale,34.23,1,1,0,addebito SEPA,293,0
+C101810,24,82,mensile,57.91,1,0,0,bollettino postale,339,0
+C101811,52,11,mensile,57.16,0,0,0,bollettino postale,302,0
+C101812,35,20,biennale,19.44,0,0,0,addebito SEPA,229,0
+C101813,30,37,mensile,61.64,1,1,0,addebito SEPA,337,1
+C101814,55,82,mensile,51.41,0,0,0,addebito SEPA,611,0
+C101815,64,22,mensile,50.11,1,0,0,bollettino postale,353,0
+C101816,48,9,annuale,21.32,1,0,0,addebito SEPA,153,0
+C101817,34,19,mensile,57.13,0,1,0,bollettino postale,329,0
+C101818,37,69,mensile,60.17,1,1,0,carta di credito,498,0
+C101819,61,7,mensile,58.02,1,0,0,bollettino postale,309,0
+C101820,47,10,biennale,23.48,1,0,0,bonifico,283,0
+C101821,35,41,mensile,61.35,1,0,0,bonifico,207,0
+C101822,71,28,annuale,24.07,1,2,0,bonifico,489,0
+C101823,21,20,biennale,22.99,1,2,0,addebito SEPA,212,0
+C101824,33,20,annuale,24.96,0,0,0,bonifico,117,0
+C101825,43,28,annuale,45.79,1,0,0,bonifico,288,0
+C101826,45,11,mensile,50.62,0,0,0,carta di credito,286,0
+C101827,34,48,mensile,31.67,1,0,0,bollettino postale,37,0
+C101828,65,59,biennale,22.87,1,0,2,bollettino postale,298,0
+C101829,61,14,biennale,26.95,1,0,0,bollettino postale,270,0
+C101830,63,1,mensile,33.87,1,1,0,bollettino postale,80,0
+C101831,49,1,biennale,17.04,1,1,0,addebito SEPA,553,0
+C101832,57,50,mensile,52.79,1,2,1,bonifico,385,0
+C101833,71,27,mensile,43.1,1,2,0,bollettino postale,445,0
+C101834,44,41,mensile,53.58,1,0,0,addebito SEPA,463,0
+C101835,37,9,mensile,57.79,1,1,2,bonifico,442,1
+C101836,42,25,mensile,42.35,1,0,0,carta di credito,0,0
+C101837,30,31,annuale,31.91,0,0,0,bollettino postale,637,0
+C101838,29,34,mensile,48.44,1,0,1,carta di credito,0,0
+C101839,18,11,mensile,54.24,1,1,0,addebito SEPA,464,0
+C101840,38,12,mensile,55.86,1,3,0,carta di credito,310,1
+C101841,73,17,mensile,38.5,0,0,0,bonifico,272,0
+C101842,57,7,biennale,28.61,0,1,0,bonifico,161,0
+C101843,38,3,annuale,39.32,1,0,1,bonifico,154,0
+C101844,67,1,mensile,48.87,1,0,0,carta di credito,459,0
+C101845,39,34,mensile,54.26,0,1,0,bollettino postale,308,1
+C101846,66,66,annuale,25.22,1,0,0,bonifico,115,0
+C101847,47,66,mensile,60.28,0,1,0,bollettino postale,386,0
+C101848,35,14,annuale,22.15,1,1,0,carta di credito,312,0
+C101849,18,28,mensile,52.7,0,0,0,bonifico,170,0
+C101850,50,24,biennale,30.33,1,1,0,bonifico,263,1
+C101851,40,6,annuale,43.96,0,0,0,bollettino postale,330,1
+C101852,44,12,biennale,22.33,1,3,0,bollettino postale,391,0
+C101853,38,54,mensile,44.64,1,0,1,bonifico,202,0
+C101854,52,14,mensile,39.04,1,0,0,bollettino postale,519,0
+C101855,45,7,annuale,29.45,1,0,0,carta di credito,326,0
+C101856,37,22,annuale,21.03,1,0,0,bollettino postale,,0
+C101857,25,1,annuale,39.54,1,0,1,bonifico,264,0
+C101858,43,8,mensile,44.67,1,1,1,bonifico,448,0
+C101859,35,1,mensile,49.33,1,0,0,addebito SEPA,241,0
+C101860,55,18,mensile,50.34,1,1,0,bonifico,282,1
+C101861,50,118,mensile,57.15,1,0,0,addebito SEPA,175,0
+C101862,48,42,mensile,40.74,1,0,0,carta di credito,224,0
+C101863,19,25,mensile,42.07,1,0,0,carta di credito,223,0
+C101864,38,10,mensile,57.74,1,0,1,carta di credito,338,0
+C101865,40,24,annuale,39.06,1,0,0,bollettino postale,250,0
+C101866,44,12,mensile,46.05,0,0,0,addebito SEPA,425,0
+C101867,29,9,biennale,35.05,1,0,0,addebito SEPA,566,1
+C101868,48,8,mensile,54.09,0,1,0,carta di credito,481,0
+C101869,51,48,annuale,25.43,1,1,0,bonifico,490,0
+C101870,59,17,mensile,63.47,1,0,0,carta di credito,257,0
+C101871,20,35,annuale,11.76,1,0,0,addebito SEPA,456,0
+C101872,40,45,annuale,16.03,1,0,0,bollettino postale,361,0
+C101873,59,3,mensile,60.6,0,0,0,bonifico,323,0
+C101874,81,86,annuale,28.66,1,0,0,bonifico,232,0
+C101875,48,6,mensile,50.37,1,0,0,addebito SEPA,368,0
+C101876,64,9,mensile,51.76,1,0,0,bollettino postale,274,0
+C101877,50,20,biennale,12.82,1,0,0,addebito SEPA,354,0
+C101878,45,94,mensile,46.05,1,0,0,addebito SEPA,352,0
+C101879,72,116,mensile,42.35,1,0,0,bonifico,468,0
+C101880,64,8,mensile,55.92,1,1,1,carta di credito,373,0
+C101881,45,16,annuale,17.93,1,1,0,bonifico,424,0
+C101882,31,29,mensile,49.54,1,0,0,carta di credito,119,0
+C101883,33,48,mensile,49.57,0,0,0,addebito SEPA,377,0
+C101884,34,5,annuale,9.9,0,1,0,addebito SEPA,338,0
+C101885,46,41,annuale,31.5,1,1,0,bollettino postale,387,0
+C101886,63,11,mensile,59.39,1,0,0,addebito SEPA,121,0
+C101887,23,88,mensile,48.36,1,0,0,bonifico,480,0
+C101888,18,34,mensile,52.49,0,0,0,bollettino postale,215,0
+C101889,68,20,mensile,57.18,0,0,1,carta di credito,314,0
+C101890,46,21,annuale,27.77,1,1,0,bonifico,342,0
+C101891,49,1,mensile,45.89,1,1,0,bonifico,328,0
+C101892,46,15,annuale,27.22,1,2,0,carta di credito,348,0
+C101893,44,55,mensile,51.34,1,1,0,addebito SEPA,580,0
+C101894,45,33,mensile,47.59,1,3,0,carta di credito,,1
+C101895,44,21,mensile,56.01,0,2,1,bollettino postale,467,0
+C101896,51,87,mensile,62.85,1,1,0,bonifico,297,0
+C101897,42,11,mensile,66.45,1,1,0,carta di credito,335,0
+C101898,36,1,mensile,56.56,1,0,0,bonifico,348,0
+C101899,54,34,annuale,32.04,1,2,0,bollettino postale,424,0
+C101900,53,34,biennale,10.39,1,0,0,bollettino postale,255,0
+C101901,50,4,annuale,12.7,1,2,0,addebito SEPA,310,0
+C101902,32,2,annuale,32.77,1,0,0,addebito SEPA,365,0
+C101903,58,15,mensile,53.05,1,1,0,bollettino postale,382,0
+C101904,18,44,biennale,20.68,1,0,1,bollettino postale,78,0
+C101905,67,13,mensile,38.34,1,0,0,bonifico,483,0
+C101906,32,15,mensile,30.93,0,0,0,bonifico,,0
+C101907,55,6,mensile,59.84,0,0,0,carta di credito,383,0
+C101908,28,93,annuale,30.79,0,0,1,bonifico,425,0
+C101909,42,96,mensile,44.7,0,1,0,bonifico,518,0
+C101910,57,81,annuale,26.26,0,1,0,bonifico,372,0
+C101911,40,52,mensile,50.98,1,0,1,addebito SEPA,403,0
+C101912,40,6,mensile,56.69,1,0,0,bonifico,159,0
+C101913,42,5,mensile,50.13,0,0,1,addebito SEPA,400,0
+C101914,36,8,annuale,18.77,1,0,0,bonifico,229,0
+C101915,32,5,mensile,57.61,1,0,0,carta di credito,267,0
+C101916,31,12,annuale,34.59,0,0,0,bollettino postale,375,0
+C101917,56,23,mensile,50.23,1,0,0,addebito SEPA,481,0
+C101918,29,58,mensile,53.21,1,0,1,addebito SEPA,278,0
+C101919,41,105,mensile,39.67,0,0,0,bonifico,412,0
+C101920,52,15,biennale,12.47,1,0,0,carta di credito,414,0
+C101921,53,75,biennale,17.44,1,0,0,bonifico,133,0
+C101922,27,89,mensile,55.36,0,0,0,bollettino postale,574,0
+C101923,30,34,mensile,54.06,1,1,2,addebito SEPA,,0
+C101924,28,90,mensile,50.64,1,0,0,bonifico,421,0
+C101925,,68,annuale,30.48,0,1,0,addebito SEPA,535,0
+C101926,22,20,mensile,50.96,1,0,0,bollettino postale,580,0
+C101927,45,3,mensile,53.59,1,0,0,bollettino postale,205,0
+C101928,64,40,mensile,51.74,1,1,0,addebito SEPA,292,0
+C101929,51,88,annuale,24.3,1,0,0,carta di credito,353,0
+C101930,30,3,annuale,37.85,1,2,0,bonifico,511,0
+C101931,40,6,mensile,56.59,0,1,0,addebito SEPA,411,0
+C101932,68,2,mensile,57.55,1,1,0,bollettino postale,0,0
+C101933,64,26,mensile,49.99,1,0,1,addebito SEPA,0,0
+C101934,50,27,mensile,50.29,0,0,2,bollettino postale,468,0
+C101935,62,69,mensile,43.99,1,4,1,carta di credito,,0
+C101936,27,1,mensile,53.48,1,1,1,carta di credito,361,0
+C101937,46,14,mensile,37.13,1,2,0,bollettino postale,243,1
+C101938,22,42,mensile,47.11,1,0,0,addebito SEPA,456,0
+C101939,27,3,mensile,36.3,0,2,0,bonifico,222,0
+C101940,46,126,mensile,51.07,1,1,0,carta di credito,436,0
+C101941,43,75,mensile,63.06,0,3,0,addebito SEPA,75,0
+C101942,52,49,mensile,53.34,1,1,0,bollettino postale,359,0
+C101943,29,65,annuale,46.22,1,0,0,carta di credito,139,0
+C101944,45,23,mensile,72.29,1,0,2,bollettino postale,202,0
+C101945,29,12,mensile,55.3,0,0,0,bonifico,,0
+C101946,59,10,mensile,58.04,0,0,0,bollettino postale,142,0
+C101947,71,1,mensile,40.83,1,0,0,carta di credito,423,0
+C101948,57,14,biennale,34.73,0,0,1,bonifico,345,0
+C101949,65,28,mensile,59.04,1,0,0,carta di credito,504,0
+C101950,40,69,mensile,61.47,0,0,0,bonifico,284,0
+C101951,59,63,biennale,19.34,1,1,0,bollettino postale,427,0
+C101952,34,1,annuale,20.83,0,3,0,bonifico,0,0
+C101953,48,9,mensile,60.01,1,0,3,bollettino postale,397,0
+C101954,28,10,annuale,22.29,1,0,0,carta di credito,596,0
+C101955,42,22,annuale,47.46,1,0,0,bonifico,277,0
+C101956,28,11,mensile,73.32,1,0,0,addebito SEPA,505,0
+C101957,,1,mensile,62.54,1,0,0,carta di credito,351,0
+C101958,33,9,mensile,62.58,1,0,0,addebito SEPA,151,0
+C101959,59,85,biennale,26.81,1,3,0,bollettino postale,113,1
+C101960,,12,mensile,43.65,0,0,0,carta di credito,0,0
+C101961,37,89,mensile,54.63,1,3,0,bollettino postale,63,0
+C101962,,13,mensile,53.08,1,0,0,bollettino postale,117,1
+C101963,18,13,mensile,46.85,1,0,0,addebito SEPA,296,0
+C101964,18,18,mensile,58.33,1,0,0,carta di credito,467,0
+C101965,59,40,biennale,21.8,0,0,0,carta di credito,298,0
+C101966,54,12,biennale,15.0,0,0,0,addebito SEPA,276,0
+C101967,35,38,annuale,30.21,0,1,0,carta di credito,610,0
+C101968,42,31,annuale,37.54,0,0,1,bollettino postale,406,0
+C101969,46,95,mensile,67.11,0,0,0,addebito SEPA,440,0
+C101970,38,3,annuale,22.3,0,0,0,addebito SEPA,199,0
+C101971,51,21,annuale,38.08,1,0,2,addebito SEPA,110,0
+C101972,65,16,mensile,56.4,1,0,0,bonifico,519,0
+C101973,34,36,mensile,39.73,0,1,0,bollettino postale,398,0
+C101974,40,1,biennale,9.9,1,0,0,bonifico,260,0
+C101975,54,66,mensile,46.97,0,0,0,carta di credito,191,0
+C101976,18,4,annuale,28.61,1,2,0,addebito SEPA,130,1
+C101977,27,2,mensile,47.2,1,1,0,carta di credito,501,0
+C101978,47,28,annuale,31.19,1,0,0,bollettino postale,155,0
+C101979,,16,mensile,52.55,0,0,0,bollettino postale,172,0
+C101980,50,163,biennale,21.61,1,0,0,carta di credito,490,0
+C101981,62,19,mensile,56.63,0,0,0,bollettino postale,405,0
+C101982,34,30,mensile,50.46,1,0,0,bollettino postale,393,0
+C101983,40,96,mensile,53.86,1,0,0,carta di credito,378,0
+C101984,55,12,mensile,43.68,0,0,0,bollettino postale,197,0
+C101985,33,9,mensile,32.43,1,0,1,bonifico,355,0
+C101986,33,23,annuale,20.08,0,0,0,bollettino postale,282,0
+C101987,23,87,mensile,57.14,0,0,0,addebito SEPA,451,0
+C101988,64,25,annuale,39.45,1,0,0,bollettino postale,282,0
+C101989,35,20,mensile,62.52,1,0,0,bollettino postale,280,0
+C101990,58,55,mensile,47.07,1,0,0,bonifico,228,0
+C101991,50,47,mensile,59.3,1,1,0,carta di credito,350,0
+C101992,50,5,mensile,54.47,0,2,0,addebito SEPA,79,0
+C101993,35,5,mensile,63.86,1,0,0,addebito SEPA,257,0
+C101994,,3,mensile,49.65,1,0,1,bollettino postale,405,0
+C101995,42,38,biennale,21.97,1,0,0,bollettino postale,274,0
+C101996,73,17,mensile,56.75,0,0,1,addebito SEPA,250,0
+C101997,45,5,mensile,50.83,1,0,0,bollettino postale,0,0
+C101998,44,20,mensile,59.79,0,0,0,addebito SEPA,205,0
+C101999,56,25,mensile,33.9,1,0,0,bonifico,119,0
