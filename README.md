@@ -35,23 +35,37 @@ scarica `dati_churn.csv` dal remote, alla versione esatta puntata da
 ## Addestramento
 
 ```bash
-uv run train.py
+uv run train
 ```
 
-Carica `dati_churn.csv`, addestra il modello e lo **registra nel Model Registry**
-come nuova versione di `churnguard`. L'esecuzione è **riproducibile**: seed fissati
-e split stratificato — due run con gli stessi parametri producono la stessa
-accuracy, sempre.
+Carica e **valida** `dati_churn.csv` (schema Pandera: un'estrazione malformata
+fallisce subito), addestra il modello e lo **registra nel Model Registry** come
+nuova versione di `churnguard`. L'esecuzione è **riproducibile**: seed fissati e
+split stratificato — due run con gli stessi parametri producono le stesse
+metriche, sempre.
+
+In uscita: accuracy **con la sua baseline** (la classe più frequente), precision,
+recall, F1 e ROC AUC. Con churn al 13%, un'accuracy dell'87% non dice nulla: la
+metrica che conta qui è la recall sulla classe churn.
 
 Gli iperparametri si passano da riga di comando:
 
 ```bash
-uv run train.py --n-estimators 100 --max-depth 5
+uv run train --n-estimators 100 --max-depth 5
 ```
+
+## Test
+
+```bash
+uv run pytest
+```
+
+Coprono lo schema dei dati (i dati sbagliati vengono respinti), le trasformazioni
+di preparazione e la conformità del CSV reale allo schema.
 
 ## Esperimenti
 
-Ogni esecuzione di `train.py` è una run MLflow: parametri, metriche, **versione dei
+Ogni esecuzione di `train` è una run MLflow: parametri, metriche, **versione dei
 dati** (md5 del puntatore DVC) e modello vengono registrati automaticamente. Per
 confrontare le run:
 
@@ -73,8 +87,8 @@ Ogni training produce una **versione registrata** del modello `churnguard`. La
 versione che serve le predizioni è quella con l'alias `@champion`:
 
 ```bash
-uv run promuovi.py       # elenca le versioni e chi è il champion
-uv run promuovi.py 2     # promuove la versione 2 a @champion
+uv run promuovi       # elenca le versioni e chi è il champion
+uv run promuovi 2     # promuove la versione 2 a @champion
 ```
 
 Il codice di produzione carica il modello **per nome e alias**, mai da un file:
@@ -90,8 +104,8 @@ alias nel registry: il codice che serve le predizioni non si tocca.
 
 | Percorso | Contenuto |
 |---|---|
-| `train.py` | Script di addestramento (registra ogni run e ogni modello) |
-| `promuovi.py` | Elenco versioni e promozione del champion nel registry |
+| `src/churnguard/` | Il pacchetto: config, dati (schema incluso), training, promozione |
+| `tests/` | Test di schema e trasformazioni (`uv run pytest`) |
 | `dati_churn.csv.dvc` | Puntatore DVC al dataset (il CSV si scarica con `dvc pull`) |
 | `notebooks/` | Analisi esplorativa originale (solo consultazione, non è codice di produzione) |
 | `pyproject.toml` + `uv.lock` | Dipendenze del progetto, bloccate |
@@ -104,8 +118,11 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
 
 ## Limiti noti
 
-- L'unica metrica calcolata è l'accuracy, fuorviante con classi sbilanciate (churn ~13%)
-- Le soglie di pulizia dati non sono motivate né coperte da test
-- Tutto il codice vive in un unico script, senza test automatici
+- **Il modello attuale è inservibile**: recall ≈ 0.006 con i parametri storici —
+  su ~150 clienti che disdicono, ne trova 1. Le versioni scelte finora
+  massimizzavano un'accuracy indistinguibile dalla baseline. Serve gestire lo
+  sbilanciamento delle classi (es. `class_weight`) e scegliere la soglia in base
+  ai costi di business.
+- Training e test si lanciano a mano: nessuna pipeline né CI che li imponga.
 
 Questi limiti verranno affrontati nelle prossime iterazioni.

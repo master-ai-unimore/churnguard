@@ -14,11 +14,35 @@ import argparse
 import mlflow
 import mlflow.sklearn
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score
+from sklearn.metrics import (
+    accuracy_score,
+    f1_score,
+    precision_score,
+    recall_score,
+    roc_auc_score,
+)
 from sklearn.model_selection import train_test_split
 
 from churnguard import data
 from churnguard.config import ESPERIMENTO, MODELLO_REGISTRATO, SEED, TEST_SIZE
+
+
+def valuta(modello, X_test, y_test) -> dict[str, float]:
+    """Metriche per classi sbilanciate: con churn al 13%, l'accuracy da sola mente.
+
+    baseline_accuracy è l'accuracy del "modello" che predice sempre la classe
+    più frequente: ogni metrica va letta rispetto a questo zero.
+    """
+    pred = modello.predict(X_test)
+    prob = modello.predict_proba(X_test)[:, 1]
+    return {
+        "accuracy": accuracy_score(y_test, pred),
+        "baseline_accuracy": max(y_test.mean(), 1 - y_test.mean()),
+        "precision": precision_score(y_test, pred, zero_division=0),
+        "recall": recall_score(y_test, pred),
+        "f1": f1_score(y_test, pred),
+        "roc_auc": roc_auc_score(y_test, prob),
+    }
 
 
 def main() -> None:
@@ -57,8 +81,8 @@ def main() -> None:
         )
         modello.fit(X_train, y_train)
 
-        accuratezza = accuracy_score(y_test, modello.predict(X_test))
-        mlflow.log_metric("accuracy", accuratezza)
+        metriche = valuta(modello, X_test, y_test)
+        mlflow.log_metrics(metriche)
         info = mlflow.sklearn.log_model(
             modello,
             name="modello",
@@ -66,7 +90,8 @@ def main() -> None:
             registered_model_name=MODELLO_REGISTRATO,
         )
 
-        print(f"accuracy: {accuratezza:.4f}")
+        for nome, valore in metriche.items():
+            print(f"{nome}: {valore:.4f}")
         print(f"registrato: '{MODELLO_REGISTRATO}' v{info.registered_model_version}")
 
 
