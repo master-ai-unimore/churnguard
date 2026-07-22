@@ -36,12 +36,27 @@ def carica_dati(percorso=PERCORSO_DATI) -> pd.DataFrame:
     return SCHEMA_GREZZO.validate(pd.read_csv(percorso))
 
 
+def featurizza(df: pd.DataFrame) -> pd.DataFrame:
+    """Dalle colonne grezze alle feature del modello.
+
+    UNICA per training e serving: il training/serving skew — la stessa
+    preparazione riscritta in due posti, in due modi — è uno dei bug più cari
+    del ML in produzione. Le categorie sono fisse: anche una riga singola
+    produce tutte le colonne dummy, nello stesso ordine del training.
+    """
+    df = df.copy()
+    df["contratto_mensile"] = (df["tipo_contratto"] == "mensile").astype(int)
+    df["metodo_pagamento"] = pd.Categorical(
+        df["metodo_pagamento"], categories=sorted(PAGAMENTI)
+    )
+    df = pd.get_dummies(df, columns=["metodo_pagamento"])
+    return df.drop(columns=["tipo_contratto"])
+
+
 def prepara_dati(df: pd.DataFrame) -> pd.DataFrame:
     df = df.dropna()
-    df = df[df["canone_mensile"] < CANONE_MASSIMO].copy()
-    df["contratto_mensile"] = (df["tipo_contratto"] == "mensile").astype(int)
-    df = pd.get_dummies(df, columns=["metodo_pagamento"])
-    return df.drop(columns=["tipo_contratto", "id_cliente"])
+    df = df[df["canone_mensile"] < CANONE_MASSIMO]
+    return featurizza(df).drop(columns=["id_cliente"])
 
 
 def versione_dati() -> str:

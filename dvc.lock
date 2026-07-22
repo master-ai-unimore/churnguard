@@ -9,8 +9,8 @@ stages:
       size: 277157
     - path: src/churnguard/data.py
       hash: md5
-      md5: 1ad84120487dc0498f548132fe11130c
-      size: 2184
+      md5: 7521e34fc6c1fc4284d01e46a2486512
+      size: 2763
     - path: src/churnguard/prepara.py
       hash: md5
       md5: a1dc3946cdeed0485efaf0c604e4ad28

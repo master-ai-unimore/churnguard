@@ -93,6 +93,22 @@ def test_prepara_rimuove_colonne_non_predittive():
     assert "tipo_contratto" not in df.columns
 
 
+def test_featurizza_riga_singola_come_il_training():
+    """Anti-skew: una riga singola (serving) produce le stesse colonne,
+    nello stesso ordine, di un batch con tutte le categorie (training)."""
+    batch = frame(
+        *(
+            cliente(id_cliente=f"C{i}", metodo_pagamento=mp)
+            for i, mp in enumerate(data.PAGAMENTI)
+        )
+    )
+    singola = frame(cliente())
+    assert (
+        data.featurizza(singola).columns.tolist()
+        == data.featurizza(batch).columns.tolist()
+    )
+
+
 # --- Il dataset vero rispetta lo schema ---
 
 
