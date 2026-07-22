@@ -1,0 +1,12 @@
+[project]
+name = "churnguard"
+version = "0.1.0"
+description = "Predizione del churn clienti TelcoNova"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+]
+
+[tool.uv]
+package = false
