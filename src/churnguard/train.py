@@ -1,53 +1,24 @@
 """Addestramento del modello churn, con tracking degli esperimenti (MLflow).
 
 Ogni esecuzione è una run tracciata: parametri, metriche, versione dei dati e
-modello finiscono in mlruns/ (interfaccia web: `uv run mlflow ui`). Gli
-iperparametri si passano da riga di comando, così run diverse si confrontano
-nella UI invece che negli appunti:
+modello finiscono nel tracking locale (interfaccia web: `uv run mlflow ui`) e il
+modello viene registrato nel Model Registry. Gli iperparametri si passano da
+riga di comando:
 
-    uv run train.py                                   # parametri di default
-    uv run train.py --n-estimators 100 --max-depth 5
+    uv run train
+    uv run train --n-estimators 100 --max-depth 5
 """
 
 import argparse
-from pathlib import Path
 
 import mlflow
 import mlflow.sklearn
-import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 from sklearn.model_selection import train_test_split
 
-SEED = 42
-TEST_SIZE = 0.25
-CARTELLA_PROGETTO = Path(__file__).parent
-PERCORSO_DATI = CARTELLA_PROGETTO / "dati_churn.csv"
-PERCORSO_PUNTATORE_DVC = CARTELLA_PROGETTO / "dati_churn.csv.dvc"
-ESPERIMENTO = "churnguard"
-MODELLO_REGISTRATO = "churnguard"
-
-
-def versione_dati() -> str:
-    """L'md5 del dataset, letto dal puntatore DVC.
-
-    Loggarlo nella run lega l'esperimento alla versione esatta dei dati che
-    l'ha prodotto: "con quali dati era stato addestrato?" smette di essere
-    una domanda senza risposta.
-    """
-    for riga in PERCORSO_PUNTATORE_DVC.read_text().splitlines():
-        if "md5:" in riga:
-            return riga.split("md5:")[1].strip()
-    return "sconosciuta"
-
-
-def prepara_dati(df: pd.DataFrame) -> pd.DataFrame:
-    # Stesse scelte del notebook; le soglie andranno motivate e coperte da test.
-    df = df.dropna()
-    df = df[df["canone_mensile"] < 100]
-    df["contratto_mensile"] = (df["tipo_contratto"] == "mensile").astype(int)
-    df = pd.get_dummies(df, columns=["metodo_pagamento"])
-    return df.drop(columns=["tipo_contratto", "id_cliente"])
+from churnguard import data
+from churnguard.config import ESPERIMENTO, MODELLO_REGISTRATO, SEED, TEST_SIZE
 
 
 def main() -> None:
@@ -57,7 +28,7 @@ def main() -> None:
     ap.add_argument("--min-samples-leaf", type=int, default=2)
     args = ap.parse_args()
 
-    df = prepara_dati(pd.read_csv(PERCORSO_DATI))
+    df = data.prepara_dati(data.carica_dati())
     X = df.drop(columns=["churn"])
     y = df["churn"]
     X_train, X_test, y_train, y_test = train_test_split(
@@ -75,7 +46,7 @@ def main() -> None:
                 "test_size": TEST_SIZE,
             }
         )
-        mlflow.set_tag("versione_dati_md5", versione_dati())
+        mlflow.set_tag("versione_dati_md5", data.versione_dati())
 
         modello = RandomForestClassifier(
             n_estimators=args.n_estimators,

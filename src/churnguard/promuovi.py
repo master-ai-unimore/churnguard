@@ -1,7 +1,7 @@
 """Model Registry: elenca le versioni registrate e promuove il champion.
 
-    uv run promuovi.py          # elenca le versioni e chi è il champion
-    uv run promuovi.py 2        # promuove la versione 2 a @champion
+    uv run promuovi          # elenca le versioni e chi è il champion
+    uv run promuovi 2        # promuove la versione 2 a @champion
 
 Il codice che serve le predizioni carica sempre "models:/churnguard@champion":
 promuovere una nuova versione — o tornare di corsa alla precedente — è un cambio
