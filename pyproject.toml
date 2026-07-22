@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Predizione del churn clienti TelcoNova"
 requires-python = ">=3.11"
 dependencies = [
+    "mlflow>=3.16.0",
     "pandas>=2.2",
     "scikit-learn>=1.5",
 ]
