@@ -4,11 +4,13 @@ version = "0.1.0"
 description = "Predizione del churn clienti TelcoNova"
 requires-python = ">=3.11"
 dependencies = [
+    "fastapi>=0.115",
     "mlflow>=3.16.0",
     "pandas>=2.2",
     "pandera>=0.26",
     "pyyaml>=6",
     "scikit-learn>=1.5",
+    "uvicorn>=0.32",
 ]
 
 [project.scripts]
@@ -17,6 +19,7 @@ train = "churnguard.train:main"
 valuta = "churnguard.valuta:main"
 promuovi = "churnguard.promuovi:main"
 gate = "churnguard.gate:main"
+servi = "churnguard.api:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -28,5 +31,6 @@ packages = ["src/churnguard"]
 [dependency-groups]
 dev = [
     "dvc>=3.67.1",
+    "httpx>=0.28",
     "pytest>=8",
 ]
