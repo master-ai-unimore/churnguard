@@ -129,11 +129,35 @@ modello = mlflow.sklearn.load_model("models:/churnguard@champion")
 Promuovere una nuova versione — o fare rollback alla precedente — è un cambio di
 alias nel registry: il codice che serve le predizioni non si tocca.
 
+## Servizio di predizione
+
+```bash
+uv run servi
+```
+
+Avvia l'API su http://127.0.0.1:8000 (documentazione interattiva su `/docs`).
+Il modello si carica **una volta all'avvio**, dal registry, per alias: dopo una
+promozione o un rollback basta riavviare il servizio.
+
+```bash
+curl -X POST http://127.0.0.1:8000/predizioni \
+  -H "Content-Type: application/json" \
+  -d '{"eta": 30, "mesi_contratto": 2, "tipo_contratto": "mensile",
+       "canone_mensile": 55.0, "servizio_fibra": 0, "num_reclami": 5,
+       "ritardi_pagamento": 3, "metodo_pagamento": "bollettino postale",
+       "minuti_mensili": 120}'
+# → {"churn_previsto": true, "probabilita_churn": 0.6206}
+```
+
+L'input è validato (Pydantic rispecchia lo schema dei dati: categoria
+sconosciuta o campo mancante → 422) e viene featurizzato con la **stessa
+funzione del training**: niente training/serving skew.
+
 ## Struttura
 
 | Percorso | Contenuto |
 |---|---|
-| `src/churnguard/` | Il pacchetto: config, dati (schema incluso), stadi della pipeline, promozione |
+| `src/churnguard/` | Il pacchetto: config, dati e schema, stadi della pipeline, promozione, API |
 | `tests/` | Test di schema e trasformazioni (`uv run pytest`) |
 | `dvc.yaml` + `dvc.lock` | La pipeline: stadi, dipendenze, output |
 | `params.yaml` | Iperparametri, versionati con git |
@@ -156,7 +180,8 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
   massimizzavano un'accuracy indistinguibile dalla baseline. Serve gestire lo
   sbilanciamento delle classi (es. `class_weight`) e scegliere la soglia in base
   ai costi di business.
-- Il modello si consulta solo da Python: nessun servizio di predizione per gli
-  altri sistemi aziendali.
+- L'API gira solo sulla macchina di sviluppo: nessun container, nessun deploy.
+- Nessuna osservabilità: non sappiamo cosa il modello predice in produzione,
+  né se i dati che riceve somigliano ancora a quelli del training.
 
 Questi limiti verranno affrontati nelle prossime iterazioni.
