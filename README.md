@@ -177,6 +177,25 @@ Dettagli che contano:
 - l'immagine (~1.2GB) si può dimagrire parecchio per la produzione
   (es. `mlflow-skinny`): qui vince la semplicità didattica.
 
+## Monitoraggio
+
+Le etichette vere (chi ha *davvero* disdetto) arrivano con mesi di ritardo: in
+produzione le metriche non possono fare da allarme. Le **distribuzioni dei dati
+in ingresso** invece si confrontano subito:
+
+```bash
+uv run dvc pull                      # scarica anche dati_correnti.csv
+uv run monitora dati_correnti.csv    # confronto con i dati di training
+```
+
+Genera `report_drift.html` (Evidently), stampa lo score di drift per colonna ed
+esce con **codice 1** se la quota di colonne driftate supera la soglia (default
+30%): il monitoraggio è un test che gira sui dati di produzione, pronto per
+essere schedulato e agganciato all'alerting.
+
+`dati_correnti.csv` è l'estrazione più recente dalla produzione, versionata con
+DVC come i dati di training.
+
 ## Struttura
 
 | Percorso | Contenuto |
@@ -188,7 +207,7 @@ Dettagli che contano:
 | `metriche.json` | Metriche dell'ultima valutazione (confrontabili con `dvc metrics diff`) |
 | `dati/`, `artefatti/` | Output intermedi della pipeline (gestiti da DVC, fuori da git) |
 | `Dockerfile` + `.dockerignore` | L'immagine del servizio di predizione |
-| `dati_churn.csv.dvc` | Puntatore DVC al dataset (il CSV si scarica con `dvc pull`) |
+| `*.csv.dvc` | Puntatori DVC ai dataset — training e produzione (`dvc pull`) |
 | `notebooks/` | Analisi esplorativa originale (solo consultazione, non è codice di produzione) |
 | `pyproject.toml` + `uv.lock` | Dipendenze del progetto, bloccate |
 | `mlflow.db` + `mlruns/` | Tracking + Model Registry MLflow locali (non versionati) |
@@ -207,7 +226,7 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
   ai costi di business.
 - Il rilascio è tutto-o-niente: nessuna strategia graduale (canary, shadow),
   nessun rollback automatico.
-- Nessuna osservabilità: non sappiamo cosa il modello predice in produzione,
-  né se i dati che riceve somigliano ancora a quelli del training.
+- Il monitoraggio si lancia a mano: nessuna schedulazione né alerting
+  automatico — e l'ultimo report dice che **c'è drift in corso**.
 
 Questi limiti verranno affrontati nelle prossime iterazioni.
