@@ -8,10 +8,10 @@ import mlflow.sklearn
 import pytest
 from fastapi.testclient import TestClient
 
-from churnguard.api import URI_CHAMPION, app
+from churnguard.api import URI_MODELLO, app
 
 try:
-    mlflow.sklearn.load_model(URI_CHAMPION)
+    mlflow.sklearn.load_model(URI_MODELLO)
     CHAMPION_DISPONIBILE = True
 except Exception:
     CHAMPION_DISPONIBILE = False

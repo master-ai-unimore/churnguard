@@ -6,8 +6,15 @@ del training. Promuovere un nuovo champion (o fare rollback) non tocca questo
 codice: basta riavviare il servizio.
 
     uv run servi     # http://127.0.0.1:8000 — documentazione interattiva su /docs
+
+Configurazione via ambiente (per container e deploy):
+    CHURNGUARD_MODELLO  URI del modello (default: models:/churnguard@champion;
+                        nel container: il percorso del modello cotto nell'immagine)
+    CHURNGUARD_HOST     interfaccia di ascolto (default: 127.0.0.1;
+                        nel container: 0.0.0.0)
 """
 
+import os
 from contextlib import asynccontextmanager
 from typing import Literal
 
@@ -18,7 +25,7 @@ from pydantic import BaseModel, Field
 
 from churnguard.data import featurizza
 
-URI_CHAMPION = "models:/churnguard@champion"
+URI_MODELLO = os.environ.get("CHURNGUARD_MODELLO", "models:/churnguard@champion")
 SOGLIA = 0.5
 
 stato = {}
@@ -27,7 +34,7 @@ stato = {}
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Il modello si carica una volta all'avvio, non a ogni richiesta.
-    stato["modello"] = mlflow.sklearn.load_model(URI_CHAMPION)
+    stato["modello"] = mlflow.sklearn.load_model(URI_MODELLO)
     yield
     stato.clear()
 
@@ -58,7 +65,7 @@ class Predizione(BaseModel):
 
 @app.get("/salute")
 def salute() -> dict:
-    return {"stato": "ok", "modello": URI_CHAMPION}
+    return {"stato": "ok", "modello": URI_MODELLO}
 
 
 @app.post("/predizioni")
@@ -74,7 +81,11 @@ def predici(cliente: Cliente) -> Predizione:
 def main() -> None:
     import uvicorn
 
-    uvicorn.run("churnguard.api:app", host="127.0.0.1", port=8000)
+    uvicorn.run(
+        "churnguard.api:app",
+        host=os.environ.get("CHURNGUARD_HOST", "127.0.0.1"),
+        port=8000,
+    )
 
 
 if __name__ == "__main__":
