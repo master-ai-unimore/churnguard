@@ -1,0 +1,32 @@
+stages:
+  prepara:
+    cmd: python -m churnguard.prepara
+    deps:
+      - dati_churn.csv
+      - src/churnguard/data.py
+      - src/churnguard/prepara.py
+    params:
+      - prepara
+    outs:
+      - dati/train.csv
+      - dati/test.csv
+
+  addestra:
+    cmd: python -m churnguard.train
+    deps:
+      - dati/train.csv
+      - src/churnguard/train.py
+    params:
+      - addestra
+    outs:
+      - artefatti/versione_modello.json
+
+  valuta:
+    cmd: python -m churnguard.valuta
+    deps:
+      - dati/test.csv
+      - artefatti/versione_modello.json
+      - src/churnguard/valuta.py
+    metrics:
+      - metriche.json:
+          cache: false

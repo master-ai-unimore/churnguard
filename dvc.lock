@@ -1,0 +1,72 @@
+schema: '2.0'
+stages:
+  prepara:
+    cmd: python -m churnguard.prepara
+    deps:
+    - path: dati_churn.csv
+      hash: md5
+      md5: ce8bbfff3a06b65d9ba28ac84083e9e4
+      size: 277157
+    - path: src/churnguard/data.py
+      hash: md5
+      md5: 1ad84120487dc0498f548132fe11130c
+      size: 2184
+    - path: src/churnguard/prepara.py
+      hash: md5
+      md5: a1dc3946cdeed0485efaf0c604e4ad28
+      size: 957
+    params:
+      params.yaml:
+        prepara:
+          test_size: 0.25
+    outs:
+    - path: dati/test.csv
+      hash: md5
+      md5: 389c87ea4744c0103be40536f424b9b8
+      size: 63428
+    - path: dati/train.csv
+      hash: md5
+      md5: 77e248bc34f2f907aa5e0b08ec550598
+      size: 189853
+  addestra:
+    cmd: python -m churnguard.train
+    deps:
+    - path: dati/train.csv
+      hash: md5
+      md5: 77e248bc34f2f907aa5e0b08ec550598
+      size: 189853
+    - path: src/churnguard/train.py
+      hash: md5
+      md5: b894b6373874df7be83cbf972c9d1251
+      size: 1793
+    params:
+      params.yaml:
+        addestra:
+          n_estimators: 340
+          max_depth: 17
+          min_samples_leaf: 2
+    outs:
+    - path: artefatti/versione_modello.json
+      hash: md5
+      md5: c115e035605e9e262d4553afd82f56ba
+      size: 95
+  valuta:
+    cmd: python -m churnguard.valuta
+    deps:
+    - path: artefatti/versione_modello.json
+      hash: md5
+      md5: c115e035605e9e262d4553afd82f56ba
+      size: 95
+    - path: dati/test.csv
+      hash: md5
+      md5: 389c87ea4744c0103be40536f424b9b8
+      size: 63428
+    - path: src/churnguard/valuta.py
+      hash: md5
+      md5: 16ef24ccb8ee4f11f350f4bfc0310d07
+      size: 1960
+    outs:
+    - path: metriche.json
+      hash: md5
+      md5: 412b48dc21cf78984fb85f1a30919011
+      size: 198
