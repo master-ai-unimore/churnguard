@@ -16,6 +16,7 @@ prepara = "churnguard.prepara:main"
 train = "churnguard.train:main"
 valuta = "churnguard.valuta:main"
 promuovi = "churnguard.promuovi:main"
+gate = "churnguard.gate:main"
 
 [build-system]
 requires = ["hatchling"]
