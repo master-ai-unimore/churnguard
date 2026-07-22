@@ -17,6 +17,21 @@ del lockfile (`uv.lock`): stesso ambiente su ogni macchina, oggi e tra un anno.
 In alternativa, con pip: `python -m venv .venv && .venv/bin/pip install -e .`
 (senza lockfile: versioni non garantite).
 
+## Dati
+
+Il dataset non vive in git: è versionato con [DVC](https://dvc.org). Dopo il clone:
+
+```bash
+uv run dvc pull
+```
+
+scarica `dati_churn.csv` dal remote, alla versione esatta puntata da
+`dati_churn.csv.dvc` — git versiona il **puntatore**, DVC il **contenuto**.
+
+> In questo progetto didattico il remote è una cartella dentro il repository
+> (`remote-dvc/`) che simula lo storage aziendale: in azienda al suo posto
+> trovereste S3, GCS o Azure Blob — cambia solo l'URL nella config.
+
 ## Addestramento
 
 ```bash
@@ -32,7 +47,7 @@ producono la stessa accuracy, sempre.
 | Percorso | Contenuto |
 |---|---|
 | `train.py` | Script di addestramento (unico entry point) |
-| `dati_churn.csv` | Estrazione clienti (versionamento dati: in arrivo) |
+| `dati_churn.csv.dvc` | Puntatore DVC al dataset (il CSV si scarica con `dvc pull`) |
 | `notebooks/` | Analisi esplorativa originale (solo consultazione, non è codice di produzione) |
 | `pyproject.toml` + `uv.lock` | Dipendenze del progetto, bloccate |
 | `modelli/` | Modelli addestrati (non versionati in git) |
@@ -46,6 +61,6 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
 
 - L'unica metrica calcolata è l'accuracy, fuorviante con classi sbilanciate (churn ~13%)
 - Le soglie di pulizia dati non sono motivate né coperte da test
-- I dati non sono versionati, il modello non è tracciato
+- Gli esperimenti non sono tracciati e il modello addestrato non è versionato
 
 Questi limiti verranno affrontati nelle prossime iterazioni.
