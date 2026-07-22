@@ -9,3 +9,4 @@ __pycache__/
 # Modelli addestrati: sono artefatti, non codice (vedi pillola 8: Model Registry)
 modelli/
 *.pkl
+/dati_churn.csv

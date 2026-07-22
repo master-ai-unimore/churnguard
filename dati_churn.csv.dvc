@@ -1,0 +1,5 @@
+outs:
+- md5: ce8bbfff3a06b65d9ba28ac84083e9e4
+  size: 277157
+  hash: md5
+  path: dati_churn.csv

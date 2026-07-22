@@ -1,0 +1,4 @@
+[core]
+    remote = condiviso
+['remote "condiviso"']
+    url = ../remote-dvc
