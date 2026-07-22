@@ -25,11 +25,12 @@ jobs:
       - name: Installa l'ambiente
         run: uv sync
 
+      - name: Scarica i dati (DVC)
+        # Prima dei test: uno dei test valida il CSV reale contro lo schema
+        run: uv run dvc pull
+
       - name: Test
         run: uv run pytest
-
-      - name: Scarica i dati (DVC)
-        run: uv run dvc pull
 
       - name: Esegui la pipeline
         run: uv run dvc repro
