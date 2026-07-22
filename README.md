@@ -32,27 +32,36 @@ scarica `dati_churn.csv` dal remote, alla versione esatta puntata da
 > (`remote-dvc/`) che simula lo storage aziendale: in azienda al suo posto
 > trovereste S3, GCS o Azure Blob — cambia solo l'URL nella config.
 
-## Addestramento
+## Pipeline
+
+Preparazione → addestramento → valutazione, orchestrate da DVC:
 
 ```bash
-uv run train
+uv run dvc repro
 ```
 
-Carica e **valida** `dati_churn.csv` (schema Pandera: un'estrazione malformata
-fallisce subito), addestra il modello e lo **registra nel Model Registry** come
-nuova versione di `churnguard`. L'esecuzione è **riproducibile**: seed fissati e
-split stratificato — due run con gli stessi parametri producono le stesse
-metriche, sempre.
+Gli stadi sono dichiarati in `dvc.yaml`: **prepara** (valida i dati contro lo
+schema Pandera, trasforma, fissa lo split stratificato) → **addestra** (nuova
+versione registrata del modello) → **valuta** (metriche sul test set →
+`metriche.json`).
 
-In uscita: accuracy **con la sua baseline** (la classe più frequente), precision,
-recall, F1 e ROC AUC. Con churn al 13%, un'accuracy dell'87% non dice nulla: la
-metrica che conta qui è la recall sulla classe churn.
+DVC riesegue **solo gli stadi i cui input sono cambiati**: toccare un
+iperparametro salta la preparazione dei dati; non toccare nulla non riesegue
+niente; tornare a una configurazione già vista ripristina i risultati dalla
+cache in meno di un secondo.
 
-Gli iperparametri si passano da riga di comando:
+Gli iperparametri vivono in **`params.yaml`**, versionato con git: cambiare un
+parametro è un commit, non un appunto. Metriche correnti e confronto con
+l'ultimo commit:
 
 ```bash
-uv run train --n-estimators 100 --max-depth 5
+uv run dvc metrics show
+uv run dvc metrics diff
 ```
+
+Le metriche includono l'accuracy **con la sua baseline** (la classe più
+frequente), precision, recall, F1 e ROC AUC: con churn al 13%, la metrica che
+conta è la recall sulla classe churn.
 
 ## Test
 
@@ -65,8 +74,9 @@ di preparazione e la conformità del CSV reale allo schema.
 
 ## Esperimenti
 
-Ogni esecuzione di `train` è una run MLflow: parametri, metriche, **versione dei
-dati** (md5 del puntatore DVC) e modello vengono registrati automaticamente. Per
+Ogni ri-addestramento della pipeline crea una run MLflow: parametri, metriche,
+**versione dei dati** (md5 del puntatore DVC) e modello vengono registrati
+automaticamente. Per
 confrontare le run:
 
 ```bash
@@ -104,8 +114,12 @@ alias nel registry: il codice che serve le predizioni non si tocca.
 
 | Percorso | Contenuto |
 |---|---|
-| `src/churnguard/` | Il pacchetto: config, dati (schema incluso), training, promozione |
+| `src/churnguard/` | Il pacchetto: config, dati (schema incluso), stadi della pipeline, promozione |
 | `tests/` | Test di schema e trasformazioni (`uv run pytest`) |
+| `dvc.yaml` + `dvc.lock` | La pipeline: stadi, dipendenze, output |
+| `params.yaml` | Iperparametri, versionati con git |
+| `metriche.json` | Metriche dell'ultima valutazione (confrontabili con `dvc metrics diff`) |
+| `dati/`, `artefatti/` | Output intermedi della pipeline (gestiti da DVC, fuori da git) |
 | `dati_churn.csv.dvc` | Puntatore DVC al dataset (il CSV si scarica con `dvc pull`) |
 | `notebooks/` | Analisi esplorativa originale (solo consultazione, non è codice di produzione) |
 | `pyproject.toml` + `uv.lock` | Dipendenze del progetto, bloccate |
@@ -123,6 +137,7 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
   massimizzavano un'accuracy indistinguibile dalla baseline. Serve gestire lo
   sbilanciamento delle classi (es. `class_weight`) e scegliere la soglia in base
   ai costi di business.
-- Training e test si lanciano a mano: nessuna pipeline né CI che li imponga.
+- La pipeline gira solo in locale: nessuna CI che imponga test e metriche
+  sulle pull request.
 
 Questi limiti verranno affrontati nelle prossime iterazioni.
