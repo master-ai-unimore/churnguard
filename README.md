@@ -153,6 +153,30 @@ L'input è validato (Pydantic rispecchia lo schema dei dati: categoria
 sconosciuta o campo mancante → 422) e viene featurizzato con la **stessa
 funzione del training**: niente training/serving skew.
 
+## Container
+
+L'immagine del servizio è **autosufficiente**: modello, codice e dipendenze
+bloccate viaggiano insieme — stesso comportamento ovunque giri.
+
+```bash
+uv run mlflow artifacts download -u models:/churnguard@champion -d artefatti/champion
+docker build -t churnguard .
+docker run --rm -p 8000:8000 churnguard
+```
+
+Il champion viene esportato dal registry e **cotto nell'immagine alla build**:
+a runtime il container non dipende da niente. In alternativa, la variabile
+`CHURNGUARD_MODELLO` può puntare al registry di un tracking server condiviso:
+stessa immagine, modello risolto al deploy.
+
+Dettagli che contano:
+
+- il layer delle dipendenze si ricostruisce solo se cambiano
+  `pyproject.toml`/`uv.lock`: quando cambia solo il codice la build è veloce;
+- `.dockerignore` tiene dati, tracking e storia git fuori dal contesto di build;
+- l'immagine (~1.2GB) si può dimagrire parecchio per la produzione
+  (es. `mlflow-skinny`): qui vince la semplicità didattica.
+
 ## Struttura
 
 | Percorso | Contenuto |
@@ -163,6 +187,7 @@ funzione del training**: niente training/serving skew.
 | `params.yaml` | Iperparametri, versionati con git |
 | `metriche.json` | Metriche dell'ultima valutazione (confrontabili con `dvc metrics diff`) |
 | `dati/`, `artefatti/` | Output intermedi della pipeline (gestiti da DVC, fuori da git) |
+| `Dockerfile` + `.dockerignore` | L'immagine del servizio di predizione |
 | `dati_churn.csv.dvc` | Puntatore DVC al dataset (il CSV si scarica con `dvc pull`) |
 | `notebooks/` | Analisi esplorativa originale (solo consultazione, non è codice di produzione) |
 | `pyproject.toml` + `uv.lock` | Dipendenze del progetto, bloccate |
@@ -180,7 +205,8 @@ del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
   massimizzavano un'accuracy indistinguibile dalla baseline. Serve gestire lo
   sbilanciamento delle classi (es. `class_weight`) e scegliere la soglia in base
   ai costi di business.
-- L'API gira solo sulla macchina di sviluppo: nessun container, nessun deploy.
+- Il rilascio è tutto-o-niente: nessuna strategia graduale (canary, shadow),
+  nessun rollback automatico.
 - Nessuna osservabilità: non sappiamo cosa il modello predice in produzione,
   né se i dati che riceve somigliano ancora a quelli del training.
 
