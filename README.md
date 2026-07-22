@@ -1,26 +1,51 @@
-# churn
+# ChurnGuard
 
-Analisi churn clienti TelcoNova — passaggio di consegne.
+Predizione del churn clienti per TelcoNova: identifica i clienti a rischio disdetta
+per le campagne di retention del marketing.
 
-Ciao, sono Luca. Da lunedì non sarò più in azienda, vi lascio qui il lavoro sul
-modello churn per il marketing (lo chiedeva Federica, sa lei il contesto).
+## Setup
 
-- `analisi_churn.ipynb` — il notebook con tutto (caricamento dati, modello, salvataggio)
-- `dati_churn.csv` — l'estrazione dei clienti che mi ha girato il DBA a marzo (credo)
-- il modello salvato (`modello_finale_v3_DEFINITIVO_ok.pkl`) ce l'ho sul laptop,
-  se serve rilanciate il notebook che lo rigenera uguale
+Serve [uv](https://docs.astral.sh/uv/). Poi:
 
-Per farlo girare: serve Python con le solite librerie (pandas ecc.), io usavo
-l'Anaconda che avevo già installato. Accuracy 0.88, il marketing era contento.
+```bash
+uv sync
+```
 
-Non ho fatto in tempo a vedere la parte di messa in produzione, IT diceva di
-sentirli a settembre. In bocca al lupo!
+Questo crea l'ambiente virtuale e installa le dipendenze **esattamente** alle versioni
+del lockfile (`uv.lock`): stesso ambiente su ogni macchina, oggi e tra un anno.
 
-Luca
+In alternativa, con pip: `python -m venv .venv && .venv/bin/pip install -e .`
+(senza lockfile: versioni non garantite).
 
----
+## Addestramento
 
-> **Nota per gli studenti del modulo "MLOps e Gestione di Progetti IA"**: questo
-> repository è materiale didattico. L'azienda, le persone e i dati sono fittizi
-> (dataset sintetico). Il vostro compito, nel corso del modulo, è trasformare
-> questo progetto nello stato in cui l'avreste voluto trovare.
+```bash
+uv run train.py
+```
+
+Carica `dati_churn.csv`, addestra il modello e lo salva in `modelli/churn_rf.pkl`.
+L'esecuzione è **riproducibile**: seed fissati e split stratificato — due run
+producono la stessa accuracy, sempre.
+
+## Struttura
+
+| Percorso | Contenuto |
+|---|---|
+| `train.py` | Script di addestramento (unico entry point) |
+| `dati_churn.csv` | Estrazione clienti (versionamento dati: in arrivo) |
+| `notebooks/` | Analisi esplorativa originale (solo consultazione, non è codice di produzione) |
+| `pyproject.toml` + `uv.lock` | Dipendenze del progetto, bloccate |
+| `modelli/` | Modelli addestrati (non versionati in git) |
+
+## Storia del progetto
+
+Il progetto nasce dal notebook di un collega non più in azienda: lo stato originale
+del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
+
+## Limiti noti
+
+- L'unica metrica calcolata è l'accuracy, fuorviante con classi sbilanciate (churn ~13%)
+- Le soglie di pulizia dati non sono motivate né coperte da test
+- I dati non sono versionati, il modello non è tracciato
+
+Questi limiti verranno affrontati nelle prossime iterazioni.
