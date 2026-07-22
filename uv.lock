@@ -504,6 +504,7 @@ dependencies = [
     { name = "mlflow" },
     { name = "pandas" },
     { name = "pandera" },
+    { name = "pyyaml" },
     { name = "scikit-learn" },
 ]
 
@@ -518,6 +519,7 @@ requires-dist = [
     { name = "mlflow", specifier = ">=3.16.0" },
     { name = "pandas", specifier = ">=2.2" },
     { name = "pandera", specifier = ">=0.26" },
+    { name = "pyyaml", specifier = ">=6" },
     { name = "scikit-learn", specifier = ">=1.5" },
 ]
 

@@ -1,0 +1,7 @@
+prepara:
+  test_size: 0.25
+
+addestra:
+  n_estimators: 340
+  max_depth: 17
+  min_samples_leaf: 2
