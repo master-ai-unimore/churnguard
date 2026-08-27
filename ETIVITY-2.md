@@ -30,11 +30,11 @@ rara. Il più semplice è un parametro del `RandomForestClassifier` — cercate
 ## I passi
 
 ```bash
-# 1. Fork del repo su GitHub, poi:
-git clone <il-tuo-fork> && cd churnguard
+# 1. Clone del repo del corso (siete collaborator: niente fork)
+git clone <url-repo-del-corso> && cd <nome-repo>
 uv sync && uv run dvc pull
 
-# 2. Branch di lavoro
+# 2. Branch di lavoro (mai su main: è protetto)
 git switch -c fix/recall-<tuocognome>
 
 # 3. La modifica, poi:
@@ -42,7 +42,7 @@ uv run dvc repro          # riesegue solo gli stadi necessari
 uv run gate origin/main   # deve dire "gate superato"
 uv run pytest             # devono restare verdi
 
-# 4. Commit di params.yaml + dvc.lock + metriche.json, push, PR
+# 4. Commit di params.yaml + dvc.lock + metriche.json, push del branch, PR
 ```
 
 ## Cosa deve contenere la descrizione della PR
