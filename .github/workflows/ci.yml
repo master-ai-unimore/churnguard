@@ -15,19 +15,21 @@ jobs:
       pull-requests: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Serve tutta la storia: metriche e parametri si confrontano con origin/main
           fetch-depth: 0
 
-      - uses: astral-sh/setup-uv@v5
+      - uses: astral-sh/setup-uv@v6
 
       - name: Installa l'ambiente
         run: uv sync
 
-      - name: Scarica i dati (DVC)
-        # Prima dei test: uno dei test valida il CSV reale contro lo schema
-        run: uv run dvc pull
+      - name: Scarica i dati sorgente (DVC)
+        # Solo i dataset grezzi, e prima dei test (uno valida il CSV contro lo
+        # schema). Gli output derivati NON si scaricano: la pipeline li rigenera
+        # — così la CI non dipende da ciò che l'autore della PR ha in cache.
+        run: uv run dvc pull dati_churn.csv dati_correnti.csv
 
       - name: Test
         run: uv run pytest
