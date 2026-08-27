@@ -45,17 +45,18 @@ stages:
           n_estimators: 340
           max_depth: 17
           min_samples_leaf: 2
+          class_weight: balanced
     outs:
     - path: artefatti/versione_modello.json
       hash: md5
-      md5: c115e035605e9e262d4553afd82f56ba
+      md5: 15ae8306caa550938abf2519cc4d6def
       size: 95
   valuta:
     cmd: python -m churnguard.valuta
     deps:
     - path: artefatti/versione_modello.json
       hash: md5
-      md5: c115e035605e9e262d4553afd82f56ba
+      md5: 15ae8306caa550938abf2519cc4d6def
       size: 95
     - path: dati/test.csv
       hash: md5
@@ -68,5 +69,5 @@ stages:
     outs:
     - path: metriche.json
       hash: md5
-      md5: 412b48dc21cf78984fb85f1a30919011
-      size: 198
+      md5: 48f84be1187dd14948e08a7edb0adf2d
+      size: 208
