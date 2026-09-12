@@ -216,6 +216,8 @@ DVC come i dati di training.
 
 Il progetto nasce dal notebook di un collega non più in azienda: lo stato originale
 del passaggio di consegne è al tag `pillola-01` (`git checkout pillola-01`).
+Ogni tag `pillola-NN` è uno stato riproducibile del percorso: checkout,
+`uv sync`, `uv run dvc pull`, e la demo di quella pillola si rifà identica.
 
 ## Limiti noti
 
